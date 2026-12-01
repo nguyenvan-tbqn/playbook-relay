@@ -1,27 +1,27 @@
 {
   "stats": {
-    "total_items": 15095,
-    "skills": 11818,
-    "agents": 1777,
-    "commands": 1089,
+    "total_items": 15114,
+    "skills": 11836,
+    "agents": 1779,
+    "commands": 1088,
     "rules": 411,
     "repositories": 169,
     "by_domain": {
       "ai-llm-gemini": 741,
-      "backend-api-data": 1275,
+      "backend-api-data": 1282,
       "business-growth-agency": 849,
       "cloud-devops-infra": 1000,
       "embedded-iot-hardware": 33,
-      "frontend-ui-design": 813,
+      "frontend-ui-design": 814,
       "game-dev": 402,
       "meta-orchestration": 386,
       "office-docs-workspace": 278,
       "saas-integrations": 1664,
       "science-data-quant": 367,
-      "sdlc-engineering": 5145,
+      "sdlc-engineering": 5151,
       "search-research": 149,
-      "security-audit": 1261,
-      "system-architecture": 732
+      "security-audit": 1263,
+      "system-architecture": 735
     },
     "by_repo": {
       "anthropics/skills": {
@@ -295,7 +295,7 @@
         "rules": 0
       },
       "PostHog/skills": {
-        "skills": 291,
+        "skills": 294,
         "agents": 0,
         "commands": 0,
         "rules": 0
@@ -367,7 +367,7 @@
         "rules": 0
       },
       "Integralist/agent-skills": {
-        "skills": 80,
+        "skills": 81,
         "agents": 2,
         "commands": 0,
         "rules": 0
@@ -453,7 +453,7 @@
       "garrytan/gstack": {
         "skills": 63,
         "agents": 0,
-        "commands": 0,
+        "commands": 1,
         "rules": 0
       },
       "JuliusBrussee/caveman": {
@@ -565,7 +565,7 @@
         "rules": 0
       },
       "sickn33/agentic-awesome-skills": {
-        "skills": 3176,
+        "skills": 3191,
         "agents": 0,
         "commands": 98,
         "rules": 0
@@ -817,9 +817,9 @@
         "rules": 0
       },
       "coderabbitai/skills": {
-        "skills": 5,
-        "agents": 2,
-        "commands": 2,
+        "skills": 4,
+        "agents": 4,
+        "commands": 0,
         "rules": 0
       },
       "petrkindlmann/qa-skills": {
@@ -1108,7 +1108,7 @@
     },
     "system-architecture": {
       "label": "System Design, Architecture, Upgrades & Migrations",
-      "count": 732,
+      "count": 735,
       "top_skills": [
         {
           "id": "skill:shadcn-ui/ui/migrate-radix-to-base",
@@ -1267,7 +1267,7 @@
     },
     "frontend-ui-design": {
       "label": "Frontend, UI/UX, WordPress, Mobile & Video",
-      "count": 813,
+      "count": 814,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/frontend-design",
@@ -1320,7 +1320,7 @@
     },
     "backend-api-data": {
       "label": "Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB)",
-      "count": 1275,
+      "count": 1282,
       "top_skills": [
         {
           "id": "skill:obsidianmd/obsidian-skills/obsidian-bases",
@@ -1532,7 +1532,7 @@
     },
     "security-audit": {
       "label": "Security Auditing, Pentest/CTF Labs & Guardrails",
-      "count": 1261,
+      "count": 1263,
       "top_skills": [
         {
           "id": "skill:cloudflare/security-audit-skill/security-audit",
@@ -1585,7 +1585,7 @@
     },
     "sdlc-engineering": {
       "label": "SDLC, Code Review, QA Testing, System Checks & Debugging",
-      "count": 5145,
+      "count": 5151,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/academy-guide",

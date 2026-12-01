@@ -53,7 +53,7 @@
         ".claude-plugin"
       ],
       "summary": "Official Claude Code commands, hooks examples, and enterprise configuration presets.",
-      "revision": "b3b8f8301ce4e7031c189d95ec774c104c95791b",
+      "revision": "73c7bd6fae369805f1298a1c590d9ce16a330850",
       "license": "custom"
     },
     {
@@ -81,7 +81,7 @@
       "authority": "official-google",
       "trust_tier": 1,
       "summary": "Official Agent Skills for Google products & technologies (GCP, BigQuery, GKE, Cloud Run, AlloyDB, Gemini, Ads, Analytics).",
-      "revision": "5e628abcabc61e880079e09c443f8fa897e8ab7d",
+      "revision": "68ec117a0c01581e96b1afe948d6548e283f1a91",
       "license": "Apache-2.0"
     },
     {
@@ -205,7 +205,7 @@
         "/README.md"
       ],
       "summary": "Vercel's open agent skills ecosystem CLI & find-skills discovery skill.",
-      "revision": "1a088deadd043fe344fc15c262cd2d2e7153feb7",
+      "revision": "6de9f49a6025650df82d05dabae7a0a5c3f254ad",
       "license": "MIT"
     },
     {
@@ -253,7 +253,7 @@
       "authority": "official-openai",
       "trust_tier": 1,
       "summary": "Official OpenAI Agents SDK (Python) plus 18 engineering verification & release workflow skills.",
-      "revision": "5f8efbd3f6f7f44d6d11f4fbd1b8b437d512fad7",
+      "revision": "923d35eca0b9a52f3c9dc824070d0e608e4167cc",
       "license": "MIT"
     },
     {
@@ -455,7 +455,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Prisma ORM, schema design, v7 migration, and Prisma Postgres performance skills.",
-      "revision": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+      "revision": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
       "license": "MIT"
     },
     {
@@ -575,7 +575,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official PostHog product analytics, feature flags, session replay, experiments, and LLM analytics skills.",
-      "revision": "e1fb14727fd2db74cd3c5f6eb5b61c9ca947e58d",
+      "revision": "e994f6e143f49c963fe3d7d4a028b0cdced28ddc",
       "license": "MIT"
     },
     {
@@ -700,7 +700,7 @@
         "/README.md"
       ],
       "summary": "Context7 skills & docs-researcher agent for querying live, up-to-date documentation of any library or technology.",
-      "revision": "4bd22b292aa48f37fb5789a36b4575bbc5cedf48",
+      "revision": "51ccead2e791f5276438e7483903351785074cec",
       "license": "MIT"
     },
     {
@@ -736,7 +736,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "81 structured engineering, deep research, architecture decision, and codebase investigation skills.",
-      "revision": "4850e357440ca88b22cbee4c64ae732771d4655e",
+      "revision": "7980daebd4d04908cbc151e6e196485c1302cb20",
       "license": "MIT"
     },
     {
@@ -849,7 +849,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "UI/UX Pro Max design intelligence skill suite for web, mobile, banner design, design systems, and styling.",
-      "revision": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "revision": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
       "license": "MIT"
     },
     {
@@ -924,7 +924,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Garry Tan's startup & engineering workflow stack (autoplan, QA, design-review, ship, guard, benchmark, devex-review).",
-      "revision": "187e78bf354537191d01ea2cf9ef30facea35a25",
+      "revision": "e394c3f54081e6eeb7b73d5dec6b59f349a9a62b",
       "license": "MIT"
     },
     {
@@ -990,7 +990,7 @@
         "/README.md"
       ],
       "summary": "928 skills, 433 agents & 348 commands across full-stack engineering, DevOps, AI, database, and performance.",
-      "revision": "432f9980c15afc47ac0d71a5873e2f1fce996312",
+      "revision": "c7f288da88abab61042c9f583fb232f039dca877",
       "license": "MIT"
     },
     {
@@ -1165,7 +1165,7 @@
         "/AGENTS.md"
       ],
       "summary": "3,176 reusable community AI agent skills (formerly Antigravity Awesome Skills).",
-      "revision": "9dc56ec0f7bfa736d80e78f53e0d31d7692c2808",
+      "revision": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
       "license": "MIT"
     },
     {
@@ -1189,7 +1189,7 @@
       "authority": "curated-catalog",
       "trust_tier": 3,
       "summary": "Curated resource registry of top Claude Code hooks, slash commands, workflows, and plugins.",
-      "revision": "f43c3942eeb066f23f23bb1bdfcc446a7b365eaf",
+      "revision": "b7e89a832153c67e27f6ae74b347614ed366d5e3",
       "license": "CC-BY-NC"
     },
     {
@@ -1277,7 +1277,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Pre-indexed code knowledge graph reducing agent token burn and redundant file reads on Claude Code, Codex & Gemini.",
-      "revision": "305cf0f4dc74bf0b1793527ea8988ba5c545a167",
+      "revision": "0abcff93829acf782654abf05681dedf8e392715",
       "license": "MIT"
     },
     {
@@ -1361,7 +1361,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Usage and token cost analyzer across Claude Code, Codex CLI, and OpenCode sessions.",
-      "revision": "a856d6e14234f3b4faa57228b5b296decc2a515b",
+      "revision": "8d483cdcd2fb59d3178ef49681a8053dcd0f41b8",
       "license": "MIT"
     },
     {
@@ -1433,7 +1433,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Ghost-token auditor, compaction survival, fleet auditing & context-decay prevention skills for Claude Code & Codex.",
-      "revision": "b8e71dafecf554d6b3fd89a1c1ecaa63ce5892ca",
+      "revision": "622ad74584d21e407f6c5b5c67caabb4e988e46a",
       "license": "custom"
     },
     {
@@ -1457,7 +1457,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Symbol-level AST MCP server fetching exact functions/types & auditing CLAUDE.md token budgets.",
-      "revision": "d3bd81828ad754ebf1cde17890be7daca17517c4",
+      "revision": "99fc32b3dfb6a71002b12e32911bc0bd6a9d4b78",
       "license": "MIT"
     },
     {
@@ -1550,7 +1550,7 @@
         "/README.md"
       ],
       "summary": "Aqua Security Trivy comprehensive vulnerability (CVE), container, Kubernetes, IaC misconfiguration, secret & SBOM scanner.",
-      "revision": "3485811d90375450bfcced7afd3a1b85b34f5476",
+      "revision": "c0c0dd272bb640cf7509dc0d7133653b66191185",
       "license": "Apache-2.0"
     },
     {
@@ -1602,7 +1602,7 @@
         "/README.md"
       ],
       "summary": "Static Infrastructure-as-Code (Terraform, Kubernetes, Dockerfile, CloudFormation, GitHub Actions) policy & misconfiguration checker.",
-      "revision": "f77bbb866c03b9f554fa634ffa7a633c3aea48c6",
+      "revision": "e03636b3ef721791280ce0770f501e76785f0d08",
       "license": "Apache-2.0"
     },
     {
@@ -1618,7 +1618,7 @@
         "/README.md"
       ],
       "summary": "Automated property-based API functional & contract testing engine from OpenAPI, GraphQL, and gRPC specifications.",
-      "revision": "eacbee4252ed80157aaefe2237d721b1c9216b36",
+      "revision": "a96d88577dd5a08124f3fe7f0f0e004aa78ce33d",
       "license": "MIT"
     },
     {
@@ -1702,7 +1702,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official CodeRabbit skills, agents & commands for automated AI code review, diff analysis, and PR quality gates.",
-      "revision": "d1e320adc399cb0869a2ddd1dbe1c0168da460d5",
+      "revision": "de4b11b778c76e77fc27872e7ae7a656e6943a3b",
       "license": "MIT"
     },
     {

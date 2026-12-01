@@ -1,28 +1,28 @@
 {
   "version": "1.0.0",
   "stats": {
-    "total_items": 15095,
-    "skills": 11818,
-    "agents": 1777,
-    "commands": 1089,
+    "total_items": 15114,
+    "skills": 11836,
+    "agents": 1779,
+    "commands": 1088,
     "rules": 411,
     "repositories": 169,
     "by_domain": {
       "ai-llm-gemini": 741,
-      "backend-api-data": 1275,
+      "backend-api-data": 1282,
       "business-growth-agency": 849,
       "cloud-devops-infra": 1000,
       "embedded-iot-hardware": 33,
-      "frontend-ui-design": 813,
+      "frontend-ui-design": 814,
       "game-dev": 402,
       "meta-orchestration": 386,
       "office-docs-workspace": 278,
       "saas-integrations": 1664,
       "science-data-quant": 367,
-      "sdlc-engineering": 5145,
+      "sdlc-engineering": 5151,
       "search-research": 149,
-      "security-audit": 1261,
-      "system-architecture": 732
+      "security-audit": 1263,
+      "system-architecture": 735
     },
     "by_repo": {
       "anthropics/skills": {
@@ -296,7 +296,7 @@
         "rules": 0
       },
       "PostHog/skills": {
-        "skills": 291,
+        "skills": 294,
         "agents": 0,
         "commands": 0,
         "rules": 0
@@ -368,7 +368,7 @@
         "rules": 0
       },
       "Integralist/agent-skills": {
-        "skills": 80,
+        "skills": 81,
         "agents": 2,
         "commands": 0,
         "rules": 0
@@ -454,7 +454,7 @@
       "garrytan/gstack": {
         "skills": 63,
         "agents": 0,
-        "commands": 0,
+        "commands": 1,
         "rules": 0
       },
       "JuliusBrussee/caveman": {
@@ -566,7 +566,7 @@
         "rules": 0
       },
       "sickn33/agentic-awesome-skills": {
-        "skills": 3176,
+        "skills": 3191,
         "agents": 0,
         "commands": 98,
         "rules": 0
@@ -818,9 +818,9 @@
         "rules": 0
       },
       "coderabbitai/skills": {
-        "skills": 5,
-        "agents": 2,
-        "commands": 2,
+        "skills": 4,
+        "agents": 4,
+        "commands": 0,
         "rules": 0
       },
       "petrkindlmann/qa-skills": {
@@ -28126,7 +28126,7 @@
       "type": "skill",
       "name": "google-cloud-networking-observability",
       "slug": "google-cloud-networking-observability",
-      "description": "Investigates Google Cloud networking issues by analyzing GCP logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, VPC Flow Logs (traffic analysis, packet drops, Private Service Connect, serverless egress, or cost estimation), Firewall Rules Logging, Cloud NAT, Cloud IDS and Firew",
+      "description": "Investigates Google Cloud networking issues by analyzing Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, VPC Flow Logs (traffic analysis, packet drops, Private Service Connect, serverless egress, or cost estimation), Firewall Rules Logging, Cloud NAT, Cloud IDS ",
       "domain": "security-audit",
       "repo": "google/skills",
       "group": "official-google",
@@ -53962,93 +53962,79 @@
       "extras": []
     },
     {
-      "id": "agent:coderabbitai/skills/autofix",
+      "id": "agent:coderabbitai/skills/coderabbit-autofix",
       "type": "agent",
-      "name": "autofix",
-      "slug": "autofix",
-      "description": "Prepares CodeRabbit autofix. Collects unresolved CodeRabbit review threads on the current pull request, checks them against the local code, and returns a fix plan with proposed diffs. Never edits, commits, pushes, or posts.",
+      "name": "coderabbit-autofix",
+      "slug": "coderabbit-autofix",
+      "description": "Validates and applies authorized fixes from existing CodeRabbit findings, runs relevant checks and returns changes and remaining findings to the caller. Does not start a new review.",
       "domain": "sdlc-engineering",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
       "authority": "official-tech",
       "trust_tier": 1,
       "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/agents/autofix.md",
+      "path": "sources/review-qa-checks/coderabbit-skills/agents/coderabbit-autofix.md",
       "tools": []
     },
     {
-      "id": "agent:coderabbitai/skills/code-reviewer",
+      "id": "agent:coderabbitai/skills/coderabbit-config",
       "type": "agent",
-      "name": "code-reviewer",
-      "slug": "code-reviewer",
-      "description": "Reviews local code through the installed CodeRabbit CLI, returning original finding severities and suggested fixes. Use for a thorough review before a commit or pull request.",
+      "name": "coderabbit-config",
+      "slug": "coderabbit-config",
+      "description": "Checks CodeRabbit readiness and inspects, validates or changes configuration within the caller's authorized scope. Returns sign-in, consent and user decisions to the caller.",
       "domain": "sdlc-engineering",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
       "authority": "official-tech",
       "trust_tier": 1,
       "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/agents/code-reviewer.md",
+      "path": "sources/review-qa-checks/coderabbit-skills/agents/coderabbit-config.md",
       "tools": []
     },
     {
-      "id": "cmd:coderabbitai/skills/review",
-      "type": "command",
-      "name": "review",
-      "slug": "review",
-      "description": "description = \"Run CodeRabbit AI code review on your changes\"",
+      "id": "agent:coderabbitai/skills/coderabbit-review",
+      "type": "agent",
+      "name": "coderabbit-review",
+      "slug": "coderabbit-review",
+      "description": "Runs CodeRabbit reviews or checks existing PR feedback and returns findings and proposed fixes to the caller. Does not edit code, publish changes, or present review cards.",
       "domain": "sdlc-engineering",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
       "authority": "official-tech",
       "trust_tier": 1,
       "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/commands/coderabbit/review.toml"
+      "path": "sources/review-qa-checks/coderabbit-skills/agents/coderabbit-review.md",
+      "tools": []
     },
     {
-      "id": "cmd:coderabbitai/skills/setup",
-      "type": "command",
-      "name": "setup",
-      "slug": "setup",
-      "description": "Connect CodeRabbit MCP for remote tools and set up the standalone CLI for local reviews. The connector and CLI use separate sign-ins.",
-      "domain": "sdlc-engineering",
+      "id": "agent:coderabbitai/skills/coderabbit-secure",
+      "type": "agent",
+      "name": "coderabbit-secure",
+      "slug": "coderabbit-secure",
+      "description": "Investigates and prioritizes CodeRabbit Deep Scan findings and performs explicitly authorized follow-up. Returns scan, finding and fix-task status to the caller without exposing secrets.",
+      "domain": "security-audit",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
       "authority": "official-tech",
       "trust_tier": 1,
       "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/commands/setup.md"
+      "path": "sources/review-qa-checks/coderabbit-skills/agents/coderabbit-secure.md",
+      "tools": []
     },
     {
-      "id": "skill:coderabbitai/skills/autofix",
+      "id": "skill:coderabbitai/skills/coderabbit-autofix",
       "type": "skill",
-      "name": "autofix",
-      "slug": "autofix",
-      "description": "Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly",
+      "name": "coderabbit-autofix",
+      "slug": "coderabbit-autofix",
+      "description": "Apply fixes from existing CodeRabbit PR feedback or saved review findings. Use when the user asks to autofix or address CodeRabbit findings; use coderabbit-review for a new review or a review-and-fix cycle.",
       "domain": "sdlc-engineering",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
       "authority": "official-tech",
       "trust_tier": 1,
       "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/skills/autofix/SKILL.md",
-      "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/autofix",
-      "extras": []
-    },
-    {
-      "id": "skill:coderabbitai/skills/code-review",
-      "type": "skill",
-      "name": "code-review",
-      "slug": "code-review",
-      "description": "Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security revi",
-      "domain": "sdlc-engineering",
-      "repo": "coderabbitai/skills",
-      "group": "review-qa-checks",
-      "authority": "official-tech",
-      "trust_tier": 1,
-      "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/skills/code-review/SKILL.md",
-      "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/code-review",
+      "path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-autofix/SKILL.md",
+      "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-autofix",
       "extras": [
         "references"
       ]
@@ -54058,7 +54044,7 @@
       "type": "skill",
       "name": "coderabbit-config",
       "slug": "coderabbit-config",
-      "description": "Create, update, or validate CodeRabbit repository configuration through the official CLI. Use for .coderabbit.yaml or .coderabbit.yml setup, review-style changes, path guidance, and configuration validation requests.",
+      "description": "Set up or reconnect CodeRabbit, check account and local review readiness, configure inline review cards, and create, update or validate repository settings. Use for onboarding, authentication diagnosis, review styles and path guidance.",
       "domain": "sdlc-engineering",
       "repo": "coderabbitai/skills",
       "group": "review-qa-checks",
@@ -54067,7 +54053,27 @@
       "stars": 231,
       "path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-config/SKILL.md",
       "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-config",
-      "extras": []
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:coderabbitai/skills/coderabbit-review",
+      "type": "skill",
+      "name": "coderabbit-review",
+      "slug": "coderabbit-review",
+      "description": "Review code changes with CodeRabbit, inspect existing PR feedback or saved findings, and apply independently validated fixes when requested. Use for local code reviews, CodeRabbit PR comments, and review-and-fix workflows.",
+      "domain": "sdlc-engineering",
+      "repo": "coderabbitai/skills",
+      "group": "review-qa-checks",
+      "authority": "official-tech",
+      "trust_tier": 1,
+      "stars": 231,
+      "path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-review/SKILL.md",
+      "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-review",
+      "extras": [
+        "references"
+      ]
     },
     {
       "id": "skill:coderabbitai/skills/coderabbit-secure",
@@ -54083,24 +54089,6 @@
       "stars": 231,
       "path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-secure/SKILL.md",
       "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-secure",
-      "extras": [
-        "references"
-      ]
-    },
-    {
-      "id": "skill:coderabbitai/skills/coderabbit-setup",
-      "type": "skill",
-      "name": "coderabbit-setup",
-      "slug": "coderabbit-setup",
-      "description": "Set up CodeRabbit for local CLI reviews, optional inline review cards, and the host's configured remote MCP tools. Use for onboarding, reconnection, or diagnosing separate MCP and CLI sign-ins.",
-      "domain": "sdlc-engineering",
-      "repo": "coderabbitai/skills",
-      "group": "review-qa-checks",
-      "authority": "official-tech",
-      "trust_tier": 1,
-      "stars": 231,
-      "path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-setup/SKILL.md",
-      "dir_path": "sources/review-qa-checks/coderabbit-skills/skills/coderabbit-setup",
       "extras": [
         "references"
       ]
@@ -56506,7 +56494,7 @@
       "type": "skill",
       "name": "debugging-experiments",
       "slug": "debugging-experiments",
-      "description": "Debug and support PostHog Experiments (A/B tests) for a customer looking at their own results. Use whenever an experiment support ticket is pasted or a customer asks a results question, most commonly \"why aren't my exposures even?\", \"why is one variant getting no traffic?\", \"why am I missing / seeing too few exposures?",
+      "description": "Debug PostHog Experiments (A/B tests) when the results look wrong. Use for a results question, most commonly \"why aren't my exposures even?\", \"why is one variant getting no traffic?\", \"why am I missing / seeing too few exposures?\", \"why does the bias banner show?\", or \"why don't PostHog's numbers match my SQL?\". Pulls ",
       "domain": "sdlc-engineering",
       "repo": "PostHog/skills",
       "group": "official-tech",
@@ -56541,7 +56529,7 @@
       "type": "skill",
       "name": "debugging-surveys",
       "slug": "debugging-surveys",
-      "description": "Diagnose PostHog Surveys configuration and responses across all five SDKs (web/posthog-js, iOS, Android, Flutter, React Native). Use whenever a Surveys support ticket is pasted (\"survey not showing\", \"fewer responses than expected\", \"responses disappeared\", \"responses are incomplete\", \"only the first question was answe",
+      "description": "Diagnose PostHog Surveys configuration and responses across all five SDKs (web/posthog-js, iOS, Android, Flutter, React Native). Use when a survey misbehaves (\"survey not showing\", \"fewer responses than expected\", \"responses disappeared\", \"responses are incomplete\", \"only the first question was answered\", \"the user say",
       "domain": "sdlc-engineering",
       "repo": "PostHog/skills",
       "group": "official-tech",
@@ -58686,6 +58674,24 @@
       "extras": []
     },
     {
+      "id": "skill:posthog/skills/investigating-web-vitals",
+      "type": "skill",
+      "name": "investigating-web-vitals",
+      "slug": "investigating-web-vitals",
+      "description": "Finds the pages that are slow on Core Web Vitals (LCP, INP, CLS, FCP) from the `$web_vitals` event, tells a real regression from percentile noise, dates when a page got slower, and names the likely cause and fix. Use when the user asks \"which pages are slow?\", \"why is LCP / INP / CLS bad on this page?\", \"did a deploy o",
+      "domain": "security-audit",
+      "repo": "PostHog/skills",
+      "group": "official-tech",
+      "authority": "official-tech",
+      "trust_tier": 1,
+      "stars": 81,
+      "path": "sources/official-tech/posthog-skills/skills/omnibus/investigating-web-vitals/SKILL.md",
+      "dir_path": "sources/official-tech/posthog-skills/skills/omnibus/investigating-web-vitals",
+      "extras": [
+        "references"
+      ]
+    },
+    {
       "id": "skill:posthog/skills/linking-errors-to-traces",
       "type": "skill",
       "name": "linking-errors-to-traces",
@@ -59002,7 +59008,7 @@
       "type": "skill",
       "name": "migrating-from-customer-io",
       "slug": "migrating-from-customer-io",
-      "description": "Move Customer.io automations into PostHog as draft workflows. Read each automation with the Customer.io MCP or CLI, preview the import with workflows-import-customerio (dry_run), then import and walk the user through what needs their input. Use when asked to migrate, move, switch, copy or import from Customer.io (custo",
+      "description": "Move Customer.io automations into PostHog as draft workflows, and transactional messages into transactional templates. Read each automation with the Customer.io MCP or CLI, preview the import with workflows-import-customerio (dry_run), then import and walk the user through what needs their input. Use when asked to migr",
       "domain": "system-architecture",
       "repo": "PostHog/skills",
       "group": "official-tech",
@@ -59882,7 +59888,7 @@
       "type": "skill",
       "name": "signals-scout-business-metrics",
       "slug": "signals-scout-business-metrics",
-      "description": "Signals scout for the business data in the data warehouse. Watches the project's approved, warehouse-backed data catalog metrics, each at its own grain (daily, weekly, monthly, quarterly), for steps and drifts against a seasonality-matched baseline, then runs a key driver analysis to name the segments that explain each",
+      "description": "Signals scout for the business data in the data warehouse. Watches the project's approved, warehouse-backed data catalog metrics, each at its own grain (daily, weekly, monthly, quarterly), for steps and drifts against a seasonality-matched baseline, then runs a key driver analysis to name the segments or the few accoun",
       "domain": "sdlc-engineering",
       "repo": "PostHog/skills",
       "group": "official-tech",
@@ -60394,9 +60400,7 @@
       "stars": 81,
       "path": "sources/official-tech/posthog-skills/skills/omnibus/signals-scout-web-vitals/SKILL.md",
       "dir_path": "sources/official-tech/posthog-skills/skills/omnibus/signals-scout-web-vitals",
-      "extras": [
-        "references"
-      ]
+      "extras": []
     },
     {
       "id": "skill:posthog/skills/signals-scout-workflows",
@@ -60460,6 +60464,40 @@
       "stars": 81,
       "path": "sources/official-tech/posthog-skills/skills/omnibus/suggesting-path-cleaning-rules/SKILL.md",
       "dir_path": "sources/official-tech/posthog-skills/skills/omnibus/suggesting-path-cleaning-rules",
+      "extras": []
+    },
+    {
+      "id": "skill:posthog/skills/supporting-experiment-tickets",
+      "type": "skill",
+      "name": "supporting-experiment-tickets",
+      "slug": "supporting-experiment-tickets",
+      "description": "Handle a PostHog Experiments support ticket as PostHog staff. Use when an experiment support ticket is pasted (\"exposures aren't even\", \"one variant has no traffic\", \"too few exposures\", \"the numbers don't match my SQL\") and the answer is a written reply to the customer. Covers how to parse the ticket, how to confirm t",
+      "domain": "backend-api-data",
+      "repo": "PostHog/skills",
+      "group": "official-tech",
+      "authority": "official-tech",
+      "trust_tier": 1,
+      "stars": 81,
+      "path": "sources/official-tech/posthog-skills/skills/omnibus/supporting-experiment-tickets/SKILL.md",
+      "dir_path": "sources/official-tech/posthog-skills/skills/omnibus/supporting-experiment-tickets",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:posthog/skills/supporting-survey-tickets",
+      "type": "skill",
+      "name": "supporting-survey-tickets",
+      "slug": "supporting-survey-tickets",
+      "description": "Handle a PostHog Surveys support ticket as PostHog staff. Use when a Surveys support ticket is pasted (\"survey not showing\", \"fewer responses than expected\", \"responses are incomplete\") and the answer is a written reply to the customer. Covers how to parse the ticket, which staff access to use and in what order, and th",
+      "domain": "sdlc-engineering",
+      "repo": "PostHog/skills",
+      "group": "official-tech",
+      "authority": "official-tech",
+      "trust_tier": 1,
+      "stars": 81,
+      "path": "sources/official-tech/posthog-skills/skills/omnibus/supporting-survey-tickets/SKILL.md",
+      "dir_path": "sources/official-tech/posthog-skills/skills/omnibus/supporting-survey-tickets",
       "extras": []
     },
     {
@@ -76319,6 +76357,20 @@
       "extras": [
         "references"
       ]
+    },
+    {
+      "id": "cmd:garrytan/gstack/gstack-setup",
+      "type": "command",
+      "name": "gstack-setup",
+      "slug": "gstack-setup",
+      "description": "Install or repair gstack's compiled tools and skills in the user's Claude skills directory using their normal gstack state root.",
+      "domain": "sdlc-engineering",
+      "repo": "garrytan/gstack",
+      "group": "top-frameworks",
+      "authority": "top-framework",
+      "trust_tier": 2,
+      "stars": 143131,
+      "path": "sources/top-frameworks/gstack/plugins/gstack/commands/gstack-setup.md"
     },
     {
       "id": "skill:garrytan/gstack/autoplan",
@@ -156519,6 +156571,24 @@
       ]
     },
     {
+      "id": "skill:integralist/agent-skills/conventions-make",
+      "type": "skill",
+      "name": "conventions-make",
+      "slug": "conventions-make",
+      "description": "MANDATORY for any work on Makefiles (Makefile, *.mk). Load this before editing, reviewing, or creating any Makefile or *.mk file. House Makefile conventions covering structure, help targets, noun-first target grouping, variables, tool management, CI targets, and checkmake linting.",
+      "domain": "sdlc-engineering",
+      "repo": "Integralist/agent-skills",
+      "group": "search-research",
+      "authority": "top-framework",
+      "trust_tier": 2,
+      "stars": 31,
+      "path": "sources/search-research/integralist-agent-skills/.agents/skills/conventions-make/SKILL.md",
+      "dir_path": "sources/search-research/integralist-agent-skills/.agents/skills/conventions-make",
+      "extras": [
+        "references"
+      ]
+    },
+    {
       "id": "skill:integralist/agent-skills/conventions-markdown",
       "type": "skill",
       "name": "conventions-markdown",
@@ -156655,7 +156725,7 @@
       "type": "skill",
       "name": "domain-modeling",
       "slug": "domain-modeling",
-      "description": "Build and sharpen a project's domain model. Use when creating or editing a `GLOSSARY.md`, updating a legacy `CONTEXT.md`, or writing an ADR, even when the request is simply to write or update the file; when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision; or when",
+      "description": "Build and sharpen a project's domain model. Use when creating or editing a `GLOSSARY.md`, updating a legacy `CONTEXT.md`, or writing an ADR, even when the request is simply to write or update the file; when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision; when au",
       "domain": "system-architecture",
       "repo": "Integralist/agent-skills",
       "group": "search-research",
@@ -178575,6 +178645,24 @@
       "extras": []
     },
     {
+      "id": "skill:sickn33/agentic-awesome-skills/ast-grep-codemods",
+      "type": "skill",
+      "name": "ast-grep-codemods",
+      "slug": "ast-grep-codemods",
+      "description": "Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules.",
+      "domain": "sdlc-engineering",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/ast-grep-codemods/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/ast-grep-codemods",
+      "extras": [
+        "references"
+      ]
+    },
+    {
       "id": "skill:sickn33/agentic-awesome-skills/astro",
       "type": "skill",
       "name": "astro",
@@ -179582,6 +179670,24 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/axonx/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/axonx",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/axum-development",
+      "type": "skill",
+      "name": "axum-development",
+      "slug": "axum-development",
+      "description": "Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless oneshot tests.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/axum-development/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/axum-development",
       "extras": [
         "references"
       ]
@@ -182430,6 +182536,24 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/binary-diff/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/binary-diff",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/biome-toolchain",
+      "type": "skill",
+      "name": "biome-toolchain",
+      "slug": "biome-toolchain",
+      "description": "Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware checks.",
+      "domain": "system-architecture",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/biome-toolchain/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/biome-toolchain",
       "extras": [
         "references"
       ]
@@ -191823,6 +191947,24 @@
       "extras": []
     },
     {
+      "id": "skill:sickn33/agentic-awesome-skills/duckdb-analytics",
+      "type": "skill",
+      "name": "duckdb-analytics",
+      "slug": "duckdb-analytics",
+      "description": "Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/duckdb-analytics/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/duckdb-analytics",
+      "extras": [
+        "references"
+      ]
+    },
+    {
       "id": "skill:sickn33/agentic-awesome-skills/duotone-design",
       "type": "skill",
       "name": "duotone-design",
@@ -192116,6 +192258,22 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/ecommerce-listing-image-set/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/ecommerce-listing-image-set",
+      "extras": []
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/edgrapi",
+      "type": "skill",
+      "name": "edgrapi",
+      "slug": "edgrapi",
+      "description": "Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/edgrapi/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/edgrapi",
       "extras": []
     },
     {
@@ -196324,6 +196482,24 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/geoffrey-hinton/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/geoffrey-hinton",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/geospatial-python",
+      "type": "skill",
+      "name": "geospatial-python",
+      "slug": "geospatial-python",
+      "description": "Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector clips.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/geospatial-python/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/geospatial-python",
       "extras": [
         "references"
       ]
@@ -202124,6 +202300,22 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/knowledge-base/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/knowledge-base",
+      "extras": []
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/korean-text-qa",
+      "type": "skill",
+      "name": "korean-text-qa",
+      "slug": "korean-text-qa",
+      "description": "Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats.",
+      "domain": "sdlc-engineering",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/korean-text-qa/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/korean-text-qa",
       "extras": []
     },
     {
@@ -210981,7 +211173,7 @@
       "type": "skill",
       "name": "pixeltable",
       "slug": "pixeltable",
-      "description": "Build Pixeltable apps for multimodal RAG, video and image search, audio transcription, agent memory, embeddings stored with the data, incremental pipelines, dataset versioning, and tool-calling agents.",
+      "description": "Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents.",
       "domain": "ai-llm-gemini",
       "repo": "sickn33/agentic-awesome-skills",
       "group": "curated-catalogs",
@@ -212699,6 +212891,24 @@
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/proof-kb/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/proof-kb",
       "extras": []
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/property-based-testing",
+      "type": "skill",
+      "name": "property-based-testing",
+      "slug": "property-based-testing",
+      "description": "Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI seeds.",
+      "domain": "sdlc-engineering",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/property-based-testing/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/property-based-testing",
+      "extras": [
+        "references"
+      ]
     },
     {
       "id": "skill:sickn33/agentic-awesome-skills/protect-mcp-governance",
@@ -215258,6 +215468,24 @@
       "extras": []
     },
     {
+      "id": "skill:sickn33/agentic-awesome-skills/rust-migration",
+      "type": "skill",
+      "name": "rust-migration",
+      "slug": "rust-migration",
+      "description": "Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback.",
+      "domain": "system-architecture",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/rust-migration/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/rust-migration",
+      "extras": [
+        "references"
+      ]
+    },
+    {
       "id": "skill:sickn33/agentic-awesome-skills/rust-pro",
       "type": "skill",
       "name": "rust-pro",
@@ -215369,6 +215597,24 @@
       "stars": 50633,
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/saascity-launch-audit/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/saascity-launch-audit",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/safari-extension-expert",
+      "type": "skill",
+      "name": "safari-extension-expert",
+      "slug": "safari-extension-expert",
+      "description": "Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test native messaging.",
+      "domain": "sdlc-engineering",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/safari-extension-expert/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/safari-extension-expert",
       "extras": [
         "references"
       ]
@@ -218753,6 +218999,22 @@
       "extras": []
     },
     {
+      "id": "skill:sickn33/agentic-awesome-skills/socialmediascraper-request-planning",
+      "type": "skill",
+      "name": "socialmediascraper-request-planning",
+      "slug": "socialmediascraper-request-planning",
+      "description": "Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credits.",
+      "domain": "sdlc-engineering",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/socialmediascraper-request-planning/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/socialmediascraper-request-planning",
+      "extras": []
+    },
+    {
       "id": "skill:sickn33/agentic-awesome-skills/soft-pastel",
       "type": "skill",
       "name": "soft-pastel",
@@ -219221,6 +219483,42 @@
       "path": "sources/curated-catalogs/agentic-awesome-skills/skills/sql-sentinel/SKILL.md",
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/sql-sentinel",
       "extras": []
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/sqlalchemy-alembic",
+      "type": "skill",
+      "name": "sqlalchemy-alembic",
+      "slug": "sqlalchemy-alembic",
+      "description": "Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs.",
+      "domain": "system-architecture",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/sqlalchemy-alembic/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/sqlalchemy-alembic",
+      "extras": [
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/sqlite-development",
+      "type": "skill",
+      "name": "sqlite-development",
+      "slug": "sqlite-development",
+      "description": "Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/sqlite-development/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/sqlite-development",
+      "extras": [
+        "references"
+      ]
     },
     {
       "id": "skill:sickn33/agentic-awesome-skills/sqlmap-database-pentesting",
@@ -220658,6 +220956,22 @@
       "extras": []
     },
     {
+      "id": "skill:sickn33/agentic-awesome-skills/tapline-search-api",
+      "type": "skill",
+      "name": "tapline-search-api",
+      "slug": "tapline-search-api",
+      "description": "Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY is set.",
+      "domain": "backend-api-data",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/tapline-search-api/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/tapline-search-api",
+      "extras": []
+    },
+    {
       "id": "skill:sickn33/agentic-awesome-skills/task-intelligence",
       "type": "skill",
       "name": "task-intelligence",
@@ -220691,6 +221005,24 @@
       "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/tastegate",
       "extras": [
         "scripts",
+        "references"
+      ]
+    },
+    {
+      "id": "skill:sickn33/agentic-awesome-skills/tauri-development",
+      "type": "skill",
+      "name": "tauri-development",
+      "slug": "tauri-development",
+      "description": "Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app.",
+      "domain": "frontend-ui-design",
+      "repo": "sickn33/agentic-awesome-skills",
+      "group": "curated-catalogs",
+      "authority": "curated-catalog",
+      "trust_tier": 3,
+      "stars": 50633,
+      "path": "sources/curated-catalogs/agentic-awesome-skills/skills/tauri-development/SKILL.md",
+      "dir_path": "sources/curated-catalogs/agentic-awesome-skills/skills/tauri-development",
+      "extras": [
         "references"
       ]
     },

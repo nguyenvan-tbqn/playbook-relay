@@ -1,6 +1,6 @@
 # Specialist Agents & Subagents Directory
 
-> **1777 canonical specialist agents** from Anthropic Official, Agency Agents, ECC, VoltAgent Subagents, wshobson/agents, Trail of Bits, Addy Osmani, Firebase, and Caveman.
+> **1779 canonical specialist agents** from Anthropic Official, Agency Agents, ECC, VoltAgent Subagents, wshobson/agents, Trail of Bits, Addy Osmani, Firebase, and Caveman.
 
 To inspect an agent prompt: `playbook-relay show <agent-id>`
 To install an agent into Antigravity / Claude Code / Gemini CLI: `playbook-relay install <agent-id> --target all`
@@ -309,7 +309,7 @@ To install an agent into Antigravity / Claude Code / Gemini CLI: `playbook-relay
 - **`agent:davila7/claude-code-templates/unity-game-developer`** (davila7/claude-code-templates) — Expert Unity game developer specializing in C# scripting, 3D graphics, mobile optimization, and complete game developmen
 - **`agent:davila7/claude-code-templates/unreal-engine-developer`** (davila7/claude-code-templates) — Expert Unreal Engine developer specializing in C++ programming, Blueprint visual scripting, and AAA game development. Ha
 
-## Security Auditing, Pentest/CTF Labs & Guardrails (237 agents)
+## Security Auditing, Pentest/CTF Labs & Guardrails (238 agents)
 
 - **`agent:anthropics/claude-plugins-official/attack-surface-redactor`** (anthropics/claude-plugins-official) — Restricted agent dispatched by the attack-surface-analysis skill to replace the credential values in a finished attack s
 - **`agent:anthropics/claude-plugins-official/attack-surface-stage`** (anthropics/claude-plugins-official) — Runs one stage of an attack surface analysis end to end and returns that stage's report as its final message, for the se
@@ -351,9 +351,9 @@ To install an agent into Antigravity / Claude Code / Gemini CLI: `playbook-relay
 - **`agent:github/awesome-copilot/trojan-skill-hunter.agent`** (github/awesome-copilot) — Audits agent, skill, instruction, hook, and MCP-config contributions for hidden prompt injection, tool poisoning, unicod
 - **`agent:github/awesome-copilot/wg-code-sentinel.agent`** (github/awesome-copilot) — Ask WG Code Sentinel to review your code for security issues.
 - **`agent:trailofbits/skills/0-preflight`** (trailofbits/skills) — Performs preflight validation, config merging, TU enumeration, and work directory setup for zeroize-audit. Produces merg
-- *...and 197 more (run `playbook-relay search --type agent --domain security-audit`)*
+- *...and 198 more (run `playbook-relay search --type agent --domain security-audit`)*
 
-## SDLC, Code Review, QA Testing, System Checks & Debugging (578 agents)
+## SDLC, Code Review, QA Testing, System Checks & Debugging (579 agents)
 
 - **`agent:anthropics/claude-cookbooks/code-reviewer`** (anthropics/claude-cookbooks) — Performs thorough code reviews for the Notebooks in the Cookbook repo, focusing on Python/Jupyter best practices, and pr
 - **`agent:anthropics/claude-plugins-official/agent-creator`** (anthropics/claude-plugins-official) — Use this agent when the user asks to "create an agent", "generate an agent", "build a new agent", "make me an agent that
@@ -395,7 +395,7 @@ To install an agent into Antigravity / Claude Code / Gemini CLI: `playbook-relay
 - **`agent:github/awesome-copilot/devils-advocate.agent`** (github/awesome-copilot) — I play the devil's advocate to challenge and stress-test your ideas by finding flaws, risks, and edge cases
 - **`agent:github/awesome-copilot/devtools-regression-investigator.agent`** (github/awesome-copilot) — Browser regression specialist for reproducing broken user flows, collecting console and network evidence, and narrowing 
 - **`agent:github/awesome-copilot/diffblue-cover.agent`** (github/awesome-copilot) — Expert agent for creating unit tests for java applications using Diffblue Cover.
-- *...and 538 more (run `playbook-relay search --type agent --domain sdlc-engineering`)*
+- *...and 539 more (run `playbook-relay search --type agent --domain sdlc-engineering`)*
 
 ## Office Documents & Google Workspace (6 agents)
 
