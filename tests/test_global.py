@@ -251,7 +251,7 @@ class GlobalInstallTests(unittest.TestCase):
 
     def test_uninstall_removes_router_symlink_but_not_user_files(self):
         item = make_item(self.source, "alpha")
-        router = make_item(self.source, "skills-hub-router", repo="hub/token-suite")
+        router = make_item(self.source, "playbook-relay-router", repo="hub/token-suite")
         router["id"] = hub.ROUTER_ID
         self.install([item, router], tools="claude")
         mine = self.home / ".claude/skills/mine"
@@ -259,7 +259,7 @@ class GlobalInstallTests(unittest.TestCase):
         hub_global.uninstall_global()
         self.assertTrue(mine.is_dir())
         self.assertFalse((self.home / ".claude/skills/alpha").exists())
-        self.assertFalse((self.home / ".claude/skills/skills-hub-router").is_symlink())
+        self.assertFalse((self.home / ".claude/skills/playbook-relay-router").is_symlink())
         self.assertFalse(hub_global.state_file().exists())
 
 

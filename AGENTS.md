@@ -9,7 +9,7 @@ This repository unifies official and top-starred skill/agent/token/review/QA rep
 ## Active vs On-Demand Token-Optimal Architecture
 
 - Hub-wide install is user-level: `playbook-relay install-global` once, `playbook-relay update` after changes. Projects are never modified; they are owned by each AI tool.
-- Keep active startup context ultra-lean via `core-lean` + `skills-hub-router` (only essential workflows + token-efficiency discipline loaded upfront; switchable anytime via `playbook-relay activate`).
+- Keep active startup context ultra-lean via `core-lean` + `playbook-relay-router` (only essential workflows + token-efficiency discipline loaded upfront; switchable anytime via `playbook-relay activate`).
 - Everything is indexed in:
   - `catalog/INDEX_MAP.md` (~23 KB) & `catalog/index_map.json` (~47 KB) — read instead of `catalog/catalog.json` (10+ MB).
   - `catalog/hub_index.db` — local SQLite **FTS5 (BM25) + TF-IDF Cosine Sparse Vector** hybrid index (queries in <30 ms).

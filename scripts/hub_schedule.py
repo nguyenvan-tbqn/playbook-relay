@@ -103,6 +103,8 @@ def install(day: str, hour: int, dry_run: bool) -> list[str]:
     line = cron_line(day, hour)
     if dry_run:
         return ["crontab line:", f"  {line}"]
+    if relay_private.env("PLAYBOOK_RELAY_HOME", "HUB_HOME"):
+        return ["Rehearsal HOME: the real crontab was not changed.", "crontab line:", f"  {line}"]
     kept = [l for l in _crontab().splitlines() if not _is_ours(l)]
     subprocess.run(["crontab", "-"], input="\n".join(kept + [line]) + "\n", text=True, check=True)
     return [f"crontab updated (every {day} at {hour:02d}:00)", f"Report is written to {report_path()}"]
@@ -118,6 +120,8 @@ def remove() -> list[str]:
                 subprocess.run(["launchctl", "bootout", f"gui/{os.getuid()}", str(plist_path())], capture_output=True)
             plist_path().unlink()
             out.append("launchd agent removed")
+    elif relay_private.env("PLAYBOOK_RELAY_HOME", "HUB_HOME"):
+        return ["Rehearsal HOME: the real crontab was not changed."]
     elif shutil.which("crontab"):
         current = _crontab()
         if any(_is_ours(l) for l in current.splitlines()):

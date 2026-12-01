@@ -1,5 +1,5 @@
 ---
-name: skills-hub-router
+name: playbook-relay-router
 description: >-
   Route any engineering, AI/Gemini/Claude/GPT, token-optimization, context-engineering, search/research,
   science/quant, embedded/Linux/K8s, tech discovery, upgrades/migrations, system architecture,

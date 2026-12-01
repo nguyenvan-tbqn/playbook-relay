@@ -585,7 +585,7 @@ def collect_local_skills(directory: Path, seen_ids: set[str] | None = None) -> l
         return found
     for sd in sorted(directory.iterdir()):
         skill_md = sd / "SKILL.md"
-        if not sd.is_dir() or sd.name == "skills-hub-router" or not skill_md.is_file():
+        if not sd.is_dir() or sd.name == "playbook-relay-router" or not skill_md.is_file():
             continue
         meta, body = parse_frontmatter(skill_md.read_text(encoding="utf-8", errors="ignore"))
         name = str(meta.get("name") or sd.name).strip()

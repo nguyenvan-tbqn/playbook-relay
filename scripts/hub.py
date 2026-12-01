@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG_PATH = ROOT / "catalog" / "catalog.json"
 PACKS_PATH = ROOT / "packs" / "packs.json"
 MANIFEST_PATH = ROOT / "sources-manifest.json"
-ROUTER_ID = "skill:hub/token-suite/skills-hub-router"
+ROUTER_ID = "skill:hub/token-suite/playbook-relay-router"
 
 # Bilingual Vietnamese + English keyword expansion for `recommend`
 VI_EN_SYNONYMS: dict[str, list[str]] = {
@@ -1503,7 +1503,7 @@ def activate_packs(
 
     requested = [it for it in resolved if item_filter is None or item_filter(it)]
     ensure_repos({it["repo"] for it in requested if str(it.get("path", "")).startswith("sources/")})  # fresh clones hold no upstream
-    if deploy_router and not any(it["slug"] == "skills-hub-router" and it["type"] == "skill" for it in requested):
+    if deploy_router and not any(it["slug"] == "playbook-relay-router" and it["type"] == "skill" for it in requested):
         router = resolve_router()
         if router is not None:
             requested.append(router)
@@ -1516,11 +1516,11 @@ def activate_packs(
 
 
 def resolve_router() -> dict[str, Any] | None:
-    relative = "skills/skills-hub-router/SKILL.md"
+    relative = "skills/playbook-relay-router/SKILL.md"
     if not (ROOT / relative).is_file():
         return None
     return {
-        "id": ROUTER_ID, "type": "skill", "slug": "skills-hub-router",
+        "id": ROUTER_ID, "type": "skill", "slug": "playbook-relay-router",
         "repo": "hub/token-suite", "path": relative, "dir_path": str(Path(relative).parent),
         "description": "Find Hub skills, agents, commands and packs.",
     }
@@ -1891,6 +1891,9 @@ def install_global_cli() -> Path | None:
     if relay_private.env("PLAYBOOK_RELAY_HOME", "HUB_HOME"):
         return None  # a rehearsal HOME must never change the real PATH
     for candidate_dir in (Path("/opt/homebrew/bin"), Path.home() / ".local" / "bin", Path("/usr/local/bin")):
+        in_home = candidate_dir == Path.home() / ".local" / "bin"
+        if not candidate_dir.exists() and not in_home:
+            continue  # never invent /opt/homebrew/bin or /usr/local/bin (a root shell on Linux would create a dead directory)
         parent = candidate_dir if candidate_dir.exists() else candidate_dir.parent
         if not os.access(parent, os.W_OK):
             continue
