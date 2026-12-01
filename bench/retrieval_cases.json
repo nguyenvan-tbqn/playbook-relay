@@ -1,0 +1,113 @@
+{
+ "note": "Retrieval-only cases (no model call). 'acceptable' is a regex over skill ids judged fitting by a human; '^$' means nothing in the library should be injected. 'keywords' is what an AI would pass to plan after distilling the request, written by hand without looking at engine output.",
+ "cases": [
+  {
+   "id": "vercel-env",
+   "prompt": "Can you help me deploy my React app to Vercel and set up environment variables?",
+   "acceptable": "vercel",
+   "keywords": "vercel deploy react environment variables"
+  },
+  {
+   "id": "go-handlers",
+   "prompt": "I want to write unit tests for my Go HTTP handlers, where do I start?",
+   "acceptable": "golang|go-test|go-testing|go-patterns|\\bgo\\b",
+   "keywords": "go golang http handler unit test"
+  },
+  {
+   "id": "fastapi-auth",
+   "prompt": "How should I structure a FastAPI project with authentication and a database?",
+   "acceptable": "fastapi",
+   "keywords": "fastapi authentication database project structure"
+  },
+  {
+   "id": "terraform-s3",
+   "prompt": "Write Terraform to create an S3 bucket with versioning and encryption.",
+   "acceptable": "terraform",
+   "keywords": "terraform s3 bucket versioning encryption"
+  },
+  {
+   "id": "k8s-crashloop",
+   "prompt": "My Kubernetes pod is stuck in CrashLoopBackOff. How do I debug it?",
+   "acceptable": "kubernetes|k8s|kubectl",
+   "keywords": "kubernetes crashloopbackoff pod debug"
+  },
+  {
+   "id": "react-rerender",
+   "prompt": "Why does my React component re-render so often and how can I stop it?",
+   "acceptable": "react",
+   "keywords": "react rerender performance"
+  },
+  {
+   "id": "jwt-auth",
+   "prompt": "Implement JWT authentication with refresh tokens in a Node API.",
+   "acceptable": "jwt|auth",
+   "keywords": "jwt authentication refresh token node"
+  },
+  {
+   "id": "pdf-extract",
+   "prompt": "Extract the tables from a PDF file into a spreadsheet.",
+   "acceptable": "pdf|xlsx|spreadsheet",
+   "keywords": "pdf extract tables spreadsheet"
+  },
+  {
+   "id": "git-conflict",
+   "prompt": "I have a bad merge conflict in git, how do I resolve it safely?",
+   "acceptable": "git|merge|conflict",
+   "keywords": "git merge conflict resolve"
+  },
+  {
+   "id": "playwright-e2e",
+   "prompt": "Write end-to-end tests for my checkout flow with Playwright.",
+   "acceptable": "playwright|e2e",
+   "keywords": "playwright end-to-end tests checkout"
+  },
+  {
+   "id": "mcp-server",
+   "prompt": "Build an MCP server that exposes my internal API as tools.",
+   "acceptable": "mcp",
+   "keywords": "mcp server build tools"
+  },
+  {
+   "id": "gcp-cloudrun",
+   "prompt": "Deploy a container to Google Cloud Run with a custom domain.",
+   "acceptable": "cloud-?run",
+   "keywords": "google cloud run deploy custom domain"
+  },
+  {
+   "id": "redis-cache",
+   "prompt": "Add Redis caching to my API and handle cache invalidation.",
+   "acceptable": "redis|cach",
+   "keywords": "redis cache invalidation api"
+  },
+  {
+   "id": "vi-docker",
+   "prompt": "viết Dockerfile tối ưu cho ứng dụng Python",
+   "acceptable": "docker",
+   "keywords": "dockerfile python optimize"
+  },
+  {
+   "id": "vi-test",
+   "prompt": "viết unit test cho hàm xử lý thanh toán",
+   "acceptable": "test",
+   "keywords": "unit test payment function"
+  },
+  {
+   "id": "no-match-pizza",
+   "prompt": "What is the best pizza topping for a birthday party?",
+   "acceptable": "^$",
+   "keywords": "pizza topping birthday party"
+  },
+  {
+   "id": "no-match-poem",
+   "prompt": "Write a poem about autumn leaves falling in a quiet town.",
+   "acceptable": "^$",
+   "keywords": "poem autumn leaves"
+  },
+  {
+   "id": "no-match-trivia",
+   "prompt": "Who won the football world cup in 1998 and by what score?",
+   "acceptable": "^$",
+   "keywords": "football world cup 1998 score"
+  }
+ ]
+}

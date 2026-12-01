@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "packs": {
+    "core-lean": {
+      "name": "Core Ultra-Lean (Token-Optimal Default)",
+      "description": "Minimum-token everyday engineering & token-efficiency starter (~78% fewer SKILL tokens than full core). Loads remaining 13,000+ skills on-demand via `./hub recommend --toon` and `./hub show --outline`.",
+      "items": [
+        "skill:hub/token-suite/auto-prompt-refiner",
+        "skill:hub/token-suite/ask-first-never-assume",
+        "skill:hub/token-suite/human-in-the-loop-mcp",
+        "skill:github/awesome-copilot/first-ask",
+        "skill:multica-ai/andrej-karpathy-skills/karpathy-guidelines",
+        "skill:obra/superpowers/brainstorming",
+        "skill:obra/superpowers/systematic-debugging",
+        "skill:obra/superpowers/test-driven-development",
+        "skill:obra/superpowers/verification-before-completion",
+        "skill:addyosmani/agent-skills/security-and-hardening",
+        "skill:juliusbrussee/caveman/caveman",
+        "skill:alexgreensh/token-optimizer/token-optimizer",
+        "skill:muratcankoylan/agent-skills-for-context-engineering/context-optimization",
+        "agent:anthropics/claude-plugins-official/code-architect",
+        "agent:anthropics/claude-plugins-official/code-reviewer"
+      ]
+    }
+  }
+}

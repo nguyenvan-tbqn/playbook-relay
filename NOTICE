@@ -1,0 +1,21 @@
+PlaybookRelay
+Copyright 2026 Travis Nguyen and PlaybookRelay contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). That license covers the PlaybookRelay
+source code in this repository only.
+
+Third-party content
+-------------------
+PlaybookRelay indexes, and on request downloads, skills, agents, commands and rules published by other projects
+(listed in sources-manifest.json, with the locked revision and the license detected for each). That content is NOT
+part of this repository and is NOT covered by the license above. Each upstream project keeps its own license and
+copyright. `playbook-relay licenses` reports the detected license for every upstream repository, and `playbook-relay
+show <id>` prints the license of the item you are reading.
+
+catalog/ contains short descriptions and metadata extracted from those projects so that search works offline.
+Some upstream projects use copyleft, non-commercial or custom licenses, or publish no license at all. Check the
+upstream license before redistributing or using their content commercially. Copyleft licenses in the index include
+GPL, LGPL and AGPL (for example AGPL-3.0 for some prompt-tooling repositories); using such content in a network
+service or a distributed product can carry obligations.
+
+Names and marks of third-party projects belong to their respective owners.

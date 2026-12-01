@@ -1,0 +1,44 @@
+# Upstream git clones are tracked via sources-manifest.json and scripts/sync-sources.sh
+sources/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+tmp/
+catalog/hub_index.db
+catalog/*.db.tmp
+
+# Local locks and staging created by the Hub
+.hub-install.lock
+.hub-sync.lock
+.hub-stage-*/
+catalog/.hub-index.lock
+catalog/.hub-index-*/
+
+# Generated per-tool installs of the hub into itself (symlinks) and global-install bookkeeping
+/.claude/
+/.agents/
+/.gemini/
+/.codex/
+/.cursor/
+/.windsurf/
+/.opencode/
+/.roo/
+/.clinerules/
+/.github/skills/
+/.github/agents/
+.hub-state.json
+.hub-global-state.json
+.hub-global.lock
+.hub-learning.jsonl
+.hub-learning.tmp
+.hub-update-report.txt
+.github/copilot-instructions.md
+/private/
+.playbook-relay-global.json
+.playbook-relay-global.lock
+.playbook-relay-learning.jsonl
+.playbook-relay-update-report.txt
+.playbook-relay-hook-state.json
+bench/results/latest.json
+.playbook-relay-learning.tmp

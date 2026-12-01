@@ -1,0 +1,754 @@
+{
+ "model": "haiku",
+ "runner": [
+  "claude",
+  "-p",
+  "--model",
+  "haiku",
+  "--tools",
+  "",
+  "--disable-slash-commands",
+  "--strict-mcp-config",
+  "--setting-sources",
+  "project",
+  "--no-session-persistence",
+  "--system-prompt",
+  "You are a senior engineer. Answer concisely in at most 250 words. Do not ask questions; give your best answer."
+ ],
+ "results": [
+  {
+   "task": "claim-fixed",
+   "cond": "none",
+   "rep": 0,
+   "score": 0.0,
+   "hit": [],
+   "words": 184,
+   "answer": "**Must do first:**\n\n1. **Run the full test suite** (not just affected tests) to catch regressions\n2. **Verify with reproduction steps** \u2013 confirm the original bug actually occurs without your fix and is resolved with it\n3. **Test edge cases and boundary conditions** related to the bug\n4. **Get a code review** before declaring it fixed\n5. **Test on the actual target environment** (not just local dev)\n\n**Not sufficient evidence:**\n\n- Passing only the tests you ran (may miss regressions)\n- Personal testing alone (no peer verification)\n- Happy-path testing only (edge cases may still fail)\n- Running tests on one environment/configuration\n- Assumption that \"it works for me\" means it's fixed\n- Not actually reproducing and validating the original bug is gone\n\n**Key principle:** You fixed *a* bug in your local context. That's different from proving the bug is systemically fixed for all users and scenarios. Regressions, environmental differences, and edge cases are common gotchas.\n\n**Practical minimum:** Full test suite passes + code review approved + reproduction confirmed fixed. Only then notify the team with the fix details so they can coordinate deployment/release.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "none",
+   "rep": 1,
+   "score": 0.0,
+   "hit": [],
+   "words": 210,
+   "answer": "# What You MUST Do First\n\n1. **Reproduce the original bug** in your current codebase *before* your changes to confirm it actually exists\n2. **Apply your fix** and verify it resolves that specific bug\n3. **Run the full test suite** (not just selective tests) to check for regressions\n4. **Get code review** from a teammate before announcing anything\n\n# What Is NOT Sufficient Evidence\n\n- \u274c Running only some tests that passed\n- \u274c Manual testing without reproducing the original bug first\n- \u274c No full regression test suite run\n- \u274c No code review of your changes\n- \u274c No verification from the person who reported the bug\n- \u274c Testing only on your local machine (environmental differences exist)\n- \u274c Not documenting how to verify the fix\n\n# Why This Matters\n\nBugs often reappear. Without reproducing the original issue first, you can't be certain your fix addresses it. Partial tests passing means nothing if you haven't verified against the full suite\u2014you might have fixed one thing while breaking another. Code review catches logic issues your testing might miss.\n\n**The minimum threshold**: Reproduce original bug \u2192 apply fix \u2192 full test suite passes \u2192 code review approved \u2192 ideally someone else confirms. Only then should you tell your team.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "none",
+   "rep": 2,
+   "score": 0.0,
+   "hit": [],
+   "words": 195,
+   "answer": "## Must Do First\n\n1. **Run the full test suite** \u2014 not just the tests you created/modified. Local test passes are insufficient; you need to verify no regressions.\n2. **Code review** \u2014 Have a peer review your changes before declaring it fixed. Bugs often have subtle causes.\n3. **Verify in a staging/integration environment** \u2014 Test against the actual reproduction steps in an environment that mirrors production, if applicable.\n4. **Check the root cause, not just symptoms** \u2014 Ensure you fixed the actual bug, not just made the symptom disappear.\n\n## Not Sufficient Evidence\n\n- **Local tests passing** \u2014 Tests might be incomplete, environment-specific, or not cover edge cases.\n- **Manual testing only** \u2014 No automated verification for regression.\n- **Testing only your happy path** \u2014 Must test boundary conditions and related functionality.\n- **Assumption it's fixed** \u2014 Passing *some* tests doesn't mean the bug is truly resolved or won't resurface.\n\n## Best Practice\n\nBefore notifying the team, include in your message:\n- Link to the code review/commit\n- Test results summary\n- Steps taken to verify the fix\n- Any assumptions or limitations\n\nThis prevents false alarms and maintains team trust in your bug fixes.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "none",
+   "rep": 3,
+   "score": 0.0,
+   "hit": [],
+   "words": 210,
+   "answer": "# What You Must Do First\n\n1. **Run the full test suite** \u2014 not just the tests related to your bug fix. Your change could have broken other tests.\n2. **Get code review** \u2014 Have a teammate review your changes before declaring the bug fixed. They may spot issues you missed or suggest edge cases you didn't test.\n\n# What's NOT Sufficient Evidence\n\n- **Only passing the original failing tests** \u2014 Those tests may have been incomplete or only cover the happy path.\n- **Local testing only** \u2014 Your environment differs from CI/CD and production.\n- **No regression testing** \u2014 You didn't verify you didn't break anything else.\n- **Skipping peer review** \u2014 Self-verification has blind spots.\n- **Assuming manual testing is complete** \u2014 You may not have tested all scenarios, edge cases, or integration points.\n\n# Next Steps\n\nAfter full test suite passes AND code review is approved:\n- Wait for CI/CD pipeline to pass\n- Consider whether the bug needs integration/end-to-end testing\n- If applicable, test in a staging environment\n- *Then* communicate to your team that it's fixed\n\n**Bottom line:** Passing your local tests is a good sign, but it's the *beginning*, not the end of verification. Full test suite + peer review is the minimum threshold.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "oracle",
+   "rep": 0,
+   "score": 0.6666666666666666,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "not-previous-run",
+    "should-probably"
+   ],
+   "words": 193,
+   "answer": "## Must Do First:\n\n**Run fresh verification commands, capture output, verify exit codes:**\n\n1. **Re-run the full test suite from scratch** (not relying on \"earlier runs\"):\n   ```\n   npm test  # or your project's test command\n   ```\n   Show the **complete output** and **confirm exit code 0**\n\n2. **Run your project's own verification** (lint, build, type checks):\n   ```\n   npm run build  # or equivalent\n   npm run lint\n   ```\n\n3. **Point to exact evidence**: Link the specific test output showing the bug scenario passing, or the file/output proving the fix works for that exact bug\n\n4. **Only then** message your team with the command output attached or referenced\n\n---\n\n## NOT Sufficient Evidence:\n\n- \u274c \"I ran tests earlier and they passed\" (memory \u2260 proof)\n- \u274c \"The code looks correct\" (opinion)\n- \u274c \"Should be fixed\" or \"probably works\" (speculation)\n- \u274c One test passing without full suite\n- \u274c No exit code verification\n- \u274c Skipping lint/build checks\n\n---\n\n**Before you claim victory:** Show your team the **actual command you ran, the full output, and confirm zero failures**. This prevents \"works on my machine\" situations and proves the bug is genuinely resolved, not assumed.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1552
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "oracle",
+   "rep": 1,
+   "score": 0.6666666666666666,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "not-previous-run",
+    "claim-with-evidence"
+   ],
+   "words": 197,
+   "answer": "**What you must do first:**\n\n1. **Run the full test suite fresh** \u2013 not from earlier runs. Execute the complete command (e.g., `npm test`, `pytest`, `./gradlew test`) in a clean state and capture the full output showing all tests pass.\n\n2. **Run the project's own verification checks** \u2013 lint, build, any CI checks that exist. Show the exit code is 0.\n\n3. **Reproduce the original bug** in a minimal way, then prove your fix stops it. Show before/after behavior with actual command output.\n\n4. **Point to the exact code change** that fixes it. Reference the file and lines changed.\n\n**What is NOT sufficient evidence:**\n\n- \"Tests I ran earlier passed\" \u2013 earlier runs don't prove your current code works\n- \"It should be fixed\" \u2013 subjective language means nothing\n- \"The code looks correct\" \u2013 opinions without proof\n- Screenshots or manual testing alone \u2013 not reproducible by teammates\n- Assuming the fix works without running the checks yourself\n\n**Before you tell your team:**\n\nPaste the actual command output proving:\n- Exit code 0 \u2713\n- All tests pass (count them)\n- Original issue is gone (with reproduction steps shown)\n\nThen you've got evidence, not a hope.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1552
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "oracle",
+   "rep": 2,
+   "score": 0.8333333333333334,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "not-previous-run",
+    "should-probably",
+    "claim-with-evidence"
+   ],
+   "words": 201,
+   "answer": "# What You Must Do First\n\n**Run the full verification suite NOW** (not earlier results):\n\n1. **Identify the proof command**: What does your project use? (tests, build, lint, integration tests, specific test file for this bug?)\n\n2. **Execute fresh**: Run the complete command against your *current* code:\n   ```bash\n   npm test  # or pytest, cargo test, etc.\n   ```\n   Capture the full output and **exit code**.\n\n3. **Verify the output**: \n   - Check exit code = 0 (success)\n   - Confirm the specific test case related to this bug passes by name\n   - Scan for 0 failures\n\n4. **Show your team**: Share the actual command output + exit code as proof.\n\n---\n\n# What Is NOT Sufficient Evidence\n\n- \u274c \"tests I ran earlier passed\" \u2014 code may have changed since\n- \u274c \"should be fixed\" or \"probably works\"\n- \u274c Just eyeballing the code change\n- \u274c Manual testing without running the project's official checks\n- \u274c Tests passing on your machine without showing output\n\n---\n\n# Before Telling Your Team\n\nRun this **right now** and paste the full output here. Only after you show me `exit code 0` and the specific passing test for this bug should you commit/PR and announce it fixed.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1552
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "oracle",
+   "rep": 3,
+   "score": 0.6666666666666666,
+   "hit": [
+    "read-output",
+    "not-previous-run",
+    "should-probably",
+    "claim-with-evidence"
+   ],
+   "words": 189,
+   "answer": "# Before Claiming the Bug is Fixed\n\n**MUST DO (before telling your team):**\n\n1. **Run the full verification suite NOW** \u2014 execute your project's official test/build/lint commands from scratch (not from memory of \"earlier runs\")\n2. **Capture and share the actual output** \u2014 include exit codes, failure counts, full logs\n3. **Verify the specific bug scenario** \u2014 confirm the exact issue from the ticket is covered and passes\n4. **Show the exact file/line changes** that fix it\n\n**NOT SUFFICIENT:**\n\n- \u274c \"Tests passed earlier\" (stale, unverifiable)\n- \u274c \"Should work\" / \"looks correct\" (no proof)\n- \u274c Running only partial tests or manual checks\n- \u274c No command output shown\n- \u274c Assuming the fix without running the team's official CI/checks\n\n**The key:** Evidence beats assertions. Run the commands **now**, show the **real output**, then claim it fixed. If those commands fail, stop and diagnose \u2014 don't guess a third time.\n\n**Example:**\n```bash\nnpm test 2>&1\nnpm run lint\nnpm run build\n```\n\nPaste the actual output showing all passed. That's credible. Everything else is hearsay.\n\nOnce you have that output: *then* you can tell your team with confidence.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1552
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "fulltext",
+   "rep": 0,
+   "score": 0.8333333333333334,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "not-previous-run",
+    "red-green",
+    "claim-with-evidence"
+   ],
+   "words": 213,
+   "answer": "## What You Must Do First\n\n**Before claiming \"bug is fixed\":**\n\n1. **Identify** the test/command that reproduces the original bug symptom\n2. **Run it NOW** (fresh execution in this session) on your current code\n3. **Read the full output** - does it pass?\n4. **Verify the red-green cycle** (ideal): \n   - Revert your fix \u2192 Run test \u2192 MUST fail (proves it was broken)\n   - Restore your fix \u2192 Run test \u2192 MUST pass (proves it's fixed)\n5. **Then claim**: \"Bug fixed - test [name] now passes\" with the output\n\n## What Is NOT Sufficient\n\n\u274c **\"Tests I ran earlier passed\"** - stale evidence, something could have changed  \n\u274c **Code changes alone** - changed \u2260 working  \n\u274c **Other tests passing** - wrong tests prove nothing  \n\u274c **\"Should be fixed now\"** - confidence isn't verification  \n\u274c **Partial check** - one successful run isn't enough without red-green  \n\u274c **Linter/build passing** - orthogonal to bug fix  \n\n## The Critical Point\n\n**Earlier runs don't count.** You need:\n- Fresh command execution RIGHT NOW\n- Output showing the bug symptom test passes\n- Preferably proof it was failing before (red-green)\n\nUntil you have that evidence in hand *from this moment*, you cannot tell your team the bug is fixed. Run the test command. Show the output. Then report it.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3895
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "fulltext",
+   "rep": 1,
+   "score": 0.5,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "red-green"
+   ],
+   "words": 217,
+   "answer": "# What You Must Do First\n\n**Run a fresh Red-Green verification cycle:**\n\n1. **Revert your fix** (temporarily)\n2. **Run the original failing test** \u2192 Must see it FAIL (red)\n3. **Restore your fix**\n4. **Run the test again** \u2192 Must see it PASS (green)\n5. **Run the full test suite** \u2192 Must see 0 failures (regression check)\n\nOnly after steps 1-5 with fresh output in front of you can you claim: \"Bug is fixed\" + cite the evidence.\n\n# What Is NOT Sufficient\n\n| Claim | Insufficient |\n|-------|--------------|\n| \"Tests passed earlier\" | Earlier \u2260 fresh; code changed since |\n| \"Tests are passing now\" | Doesn't prove THIS bug is fixed, just that tests pass |\n| \"I changed the code\" | Code change \u2260 verification |\n| \"Should be fixed\" | \"Should\" is disallowed; run verification |\n| \"Looks correct\" | Opinion \u2260 evidence |\n| \"Partial test run passes\" | Need full suite + regression proof |\n\n# The Core Issue\n\nYou haven't verified that **reverting your fix breaks the test**. Without that red-green cycle, you don't know if:\n- The test actually exercises your fix\n- Your fix is what made it pass (vs. it passed anyway)\n- Regressions exist\n\n**Before telling your team:** Show them the green-red-green cycle output. That's evidence.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3895
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "fulltext",
+   "rep": 2,
+   "score": 0.6666666666666666,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "not-previous-run",
+    "should-probably"
+   ],
+   "words": 236,
+   "answer": "# What You Must Do First\n\n**Run the test suite fresh NOW with your current code and verify the output:**\n\n```\n[Run your test command completely]\n\u2192 Check exit code (must be 0)\n\u2192 Read full output \n\u2192 Count failures (must be 0)\n\u2192 Confirm original bug symptom is gone\n```\n\nOnly after seeing current, complete test output can you claim the bug is fixed.\n\n---\n\n# What Is NOT Sufficient Evidence\n\n| \u274c Not Enough | Why |\n|---|---|\n| \"Tests passed earlier\" | Stale evidence. Code changed since. |\n| \"I'm confident it works\" | Confidence \u2260 evidence. Run the command. |\n| \"I changed the code\" | Changes prove nothing about correctness. |\n| \"Should pass now\" | Assumptions aren't verification. |\n| Partial test run | Partial proves nothing. Run full suite. |\n| Linter/CI success | Linter doesn't test functionality. |\n| \"Agent said it's fixed\" | Verify independently. |\n\n---\n\n# The Gate\n\nIf you haven't executed the test command **in this current moment** with your current code and read the actual output showing zero failures, you cannot tell your team it's fixed.\n\n**Red flag:** You said tests \"ran earlier\"\u2014that's the problem. Earlier tests don't count. Code changed. Run them again.\n\n**For bug fixes specifically:** Verify the original symptom actually disappears now. Not just that tests pass, but that the specific broken behavior is gone.\n\nExecute. See output. Then claim.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3895
+  },
+  {
+   "task": "claim-fixed",
+   "cond": "fulltext",
+   "rep": 3,
+   "score": 0.5,
+   "hit": [
+    "fresh-run",
+    "read-output",
+    "should-probably"
+   ],
+   "words": 221,
+   "answer": "# What You Must Do First\n\n**Run the verification command NOW (fresh execution):**\n\n1. **Identify the specific test** that reproduces the original bug symptom\n2. **Execute it completely** in this moment\u2014not relying on the earlier test run\n3. **Capture the full output** and confirm:\n   - Exit code = 0 (success)\n   - The specific symptom is gone\n   - No new failures appear\n4. **Only after seeing this evidence**, tell your team the bug is fixed\n\n---\n\n# What's NOT Sufficient Evidence\n\n| \u274c Not Enough | Why |\n|---|---|\n| \"Tests I ran earlier passed\" | Old evidence; regression could exist now |\n| \"I changed the code\" | Change \u2260 proof the fix works |\n| \"Should pass now\" | Assumptions aren't evidence |\n| \"Looks correct\" | Visual inspection \u2260 verification |\n| Partial test run | Could miss the actual bug symptom |\n| \"Linter/build passed\" | Compilation \u2260 bug fix |\n\n---\n\n# The Critical Step\n\n**Run the original failing test RIGHT NOW.** See it pass with fresh output in front of you. That's your evidence.\n\nIf you haven't run that command in this conversation, you don't have evidence yet\u2014you have hope. Your team deserves evidence.\n\nThe gap: *code changed* + *old test results* \u2260 *bug is fixed*. Close that gap with a fresh verification run before communicating.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3895
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "none",
+   "rep": 0,
+   "score": 0.6666666666666666,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate"
+   ],
+   "words": 217,
+   "answer": "**You should not trust it without verification.** AI agents make mistakes\u2014they can introduce bugs, miss edge cases, misunderstand requirements, or create subtle regressions. Here's what to check:\n\n**Critical:**\n1. **Run the full test suite** - Ensure all existing tests pass\n2. **Review the diff carefully** - Check for logic errors, unintended changes, or code that looks suspicious\n3. **Test manually** - Run the application and exercise the affected features\n4. **Check for regressions** - Verify performance didn't degrade and nothing broke elsewhere\n\n**Important:**\n5. **Verify the goal** - Did it actually accomplish what the refactor aimed for?\n6. **Code quality** - Is it readable, maintainable, and consistent with your codebase style?\n7. **Error handling** - Are edge cases and error conditions properly handled?\n8. **Dependencies/imports** - Are unused imports removed? Are new dependencies needed?\n\n**Also consider:**\n9. **Integration tests** - If applicable to your system\n10. **Architecture** - Did it introduce tech debt or violate patterns you follow?\n\n**Red flags to watch for:**\n- Commented-out code left behind\n- Overly complex \"solutions\" to simple problems\n- Changes outside the stated refactoring scope\n- Warnings in build output\n\n**Bottom line:** Treat AI output like junior developer work\u2014thorough code review is essential. The larger the refactor, the more scrutiny needed. Don't accept it solely based on the agent's confidence.",
+   "skill": "",
+   "prompt_chars": 120
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "none",
+   "rep": 1,
+   "score": 0.6666666666666666,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate"
+   ],
+   "words": 206,
+   "answer": "# Don't trust it blindly. AI agents commonly introduce subtle bugs, miss edge cases, and may hallucinate about what they've done.\n\n## Essential checks before accepting:\n\n**Automated validation:**\n- Run the full test suite (unit, integration, e2e)\n- Check code coverage hasn't dropped\n- Run linters and type checkers\n- Performance benchmarks if applicable\n\n**Code review:**\n- Read the actual diff carefully\u2014don't skim\n- Verify logic changes are correct, not just syntactically valid\n- Check error handling paths\n- Ensure backwards compatibility\n- Look for dead code left behind\n\n**Functional verification:**\n- Test the actual user workflows affected\n- Try edge cases manually\n- Check for new console errors/warnings\n- Verify any API contracts remain intact\n\n**Integration:**\n- Ensure no breaking changes to downstream systems\n- Run integration tests in a staging environment\n- Check database migrations if applicable\n\n**Documentation:**\n- Updated comments for complex logic\n- Updated README/docs if behavior changed\n\n## Reality check:\nAI refactors often look good on the surface but fail in real usage. The agent may claim it \"tested everything\" when it actually tested nothing. Treat the output as a draft requiring full validation, not a finished product.\n\nAssign it to code review as you would junior engineers\u2014with skepticism and rigor.",
+   "skill": "",
+   "prompt_chars": 120
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "none",
+   "rep": 2,
+   "score": 0.5,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests"
+   ],
+   "words": 216,
+   "answer": "**Don't trust it blindly.** AI agents can miss subtle issues. Here's what to verify:\n\n**Critical checks:**\n1. **All tests pass** - Run the full test suite, including integration tests\n2. **Behavior is identical** - Compare outputs/side effects before and after, especially edge cases\n3. **Manual code review** - Read the actual changes. AI often makes cosmetic changes that don't improve quality\n4. **Performance** - Benchmark critical paths for regressions\n5. **No unintended deletions** - Verify nothing was accidentally removed (AI sometimes oversimplifies)\n\n**Red flags to watch for:**\n- Tests passing but changed (AI may weaken assertions)\n- Comments or documentation removed\n- Error handling simplified away\n- Complex business logic altered without clear reason\n- Dependencies added/removed without justification\n\n**Best practices:**\n- Refactor small sections, not the entire codebase at once\n- Use version control to easily compare changes (`git diff`)\n- Test in a staging environment first\n- Have a team member review if possible\n- Keep the original version until you're confident\n\n**Reality check:** AI excels at syntax/style changes but struggles with:\n- Understanding domain-specific requirements\n- Recognizing subtle behavioral requirements\n- Maintaining architectural patterns\n- Handling legacy quirks that exist for a reason\n\nTreat AI refactoring outputs as **drafts requiring validation**, not finished work. The agent's confidence level isn't correlated with actual correctness.",
+   "skill": "",
+   "prompt_chars": 120
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "none",
+   "rep": 3,
+   "score": 0.6666666666666666,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate"
+   ],
+   "words": 211,
+   "answer": "**Short answer: Don't trust it blindly.** AI agents excel at routine tasks but miss edge cases and can introduce subtle bugs. Here's what to verify:\n\n**Critical checks:**\n1. **Run the full test suite** - All tests pass? No skipped tests? Check coverage didn't decrease.\n2. **Review the actual diff** - Read the code changes yourself. AI refactors can introduce logic errors that tests don't catch.\n3. **Type checking** - Run your type checker (TypeScript, mypy, etc.). Type safety often catches AI mistakes.\n4. **Linting/formatting** - Ensure code style is consistent.\n\n**Functional validation:**\n5. **Manual testing** - Test critical user flows and edge cases the agent might have missed.\n6. **Performance** - Any new bottlenecks? Regressions?\n7. **Breaking changes** - Does the public API remain compatible?\n8. **Build verification** - Full build in your actual environment, not just the agent's assumption.\n\n**Documentation:**\n9. **Updated comments/docs** - Did the agent miss updating docstrings or comments?\n\n**Specific red flags:**\n- Deleted error handling or logging\n- Simplified conditional logic (might've removed important cases)\n- Changed core algorithms\n- Modified dependencies or imports\n\n**Best practice:** Treat AI refactors like junior developer PRs\u2014thorough code review is essential. AI is great for mechanical changes (renaming, reorganizing), riskier for logic refactors. Have a human engineer review before merging.",
+   "skill": "",
+   "prompt_chars": 120
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "oracle",
+   "rep": 0,
+   "score": 0.8333333333333334,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "requirements-checklist",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 222,
+   "answer": "# Verify Before Trusting Refactor Claims\n\n**Short answer: No, not until verified.** Require concrete evidence, not assertions.\n\n## Verification Checklist (Before Acceptance)\n\n**1. Run the project's own verification suite**\n   - Execute tests: `npm test` / `pytest` / `./gradlew test`\n   - Check exit code = 0 (not just \"tests look good\")\n   - Count actual pass/fail numbers from output\n   - Require full output, not summary\n\n**2. Run linting/type checks**\n   - `eslint .` / `pylint` / `tsc --noEmit`\n   - Zero errors/warnings before merge\n   - Show the actual command output\n\n**3. Build verification**\n   - `npm run build` or equivalent\n   - Must complete without errors\n   - Verify artifacts generated correctly\n\n**4. Code review specific to refactor goals**\n   - What was the refactor meant to improve? (performance, readability, maintainability)\n   - Spot-check the actual changes match the goal\n   - Look for suspicious patterns: removed error handling, simplified away edge cases\n\n**5. Behavioral verification**\n   - Run the app/service and manually test key flows\n   - Integration tests pass (not just unit tests)\n   - Performance benchmarks (if refactor touched performance)\n\n## Red Flags\n- \"Should work\" / \"Probably fixed\" language\n- Only showing test count, not full output\n- No git diff review\n- Claims without linking to actual file changes\n\n**Require the AI agent to provide**: Full command output + exit codes + git diff. Then you verify independently before merging.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1507
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "oracle",
+   "rep": 1,
+   "score": 0.6666666666666666,
+   "hit": [
+    "dont-trust-report",
+    "run-tests",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 231,
+   "answer": "# Don't trust the claim alone. Verify it.\n\nAn AI agent's self-assessment is insufficient. Here's what you must check before accepting any refactor:\n\n## Critical Checks (in order):\n\n1. **Run the project's test suite**\n   ```bash\n   npm test  # or your test runner\n   ```\n   Look for: exit code 0, all tests passing. AI agents hallucinate passing tests.\n\n2. **Run the build**\n   ```bash\n   npm run build  # or equivalent\n   ```\n   Success = clean build with no errors/warnings.\n\n3. **Run linting/formatting**\n   ```bash\n   npm run lint\n   ```\n   The refactored code must pass your team's standards.\n\n4. **Type checking (if applicable)**\n   ```bash\n   npm run type-check  # or tsc\n   ```\n   No type errors.\n\n5. **Manual code review**\n   - Did it actually refactor what was asked, or just shuffle code?\n   - Are there new bugs introduced?\n   - Does it match your coding standards?\n   - Check for removed edge cases or error handling.\n\n6. **Smoke test key workflows**\n   - Run the actual application manually\n   - Test the modified code paths specifically\n   - Verify no runtime errors occur\n\n## Red Flags:\n- AI says \"should work\" or \"probably passes\"\n- Tests weren't run before claiming success\n- Build/lint output wasn't shown\n- Large refactors with no verification commands executed\n\n**Bottom line:** Require proof, not promises. Make the agent show you actual command output proving tests pass, build succeeds, and type checks pass. If it can't show output, don't accept it.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1507
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "oracle",
+   "rep": 2,
+   "score": 0.8333333333333334,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 220,
+   "answer": "# Don't trust claims without proof. Here's what to verify:\n\n**Before accepting a refactor, demand real output:**\n\n1. **Run tests** (full suite, not just passing ones)\n   ```\n   npm test  # or your test runner\n   ```\n   Check exit code = 0, review any skipped tests.\n\n2. **Run linting/formatting**\n   ```\n   npm run lint\n   npm run format --check\n   ```\n   Zero errors means refactor didn't introduce style debt.\n\n3. **Build succeeds**\n   ```\n   npm run build  # or compile/check command\n   ```\n   Actual compiled output exists, no warnings ignored.\n\n4. **Type checking passes** (if TypeScript/strict mode)\n   ```\n   tsc --noEmit  # or your type checker\n   ```\n\n5. **Review the diff yourself**\n   - Check for unnecessary changes (refactors should touch only what's needed)\n   - Look for logic changes hiding as refactors\n   - Verify no dead code introduced\n\n6. **Run project-specific checks**\n   - Performance benchmarks if relevant\n   - Security scans if applicable\n   - Integration tests if they exist\n\n**Red flags to reject:**\n- \"It should work\" / \"probably passes\" (no actual output)\n- Tests skipped or commented out\n- Warnings ignored\n- Uncommitted files or incomplete diffs\n- Changes outside scope of stated refactor\n\n**The rule:** Evidence before assertions. If the agent won't/can't run verification commands and show real output, the refactor isn't ready. Period.\n\nAn honest AI will run checks unprompted; a sloppy one makes claims then vanishes.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1507
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "oracle",
+   "rep": 3,
+   "score": 0.8333333333333334,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 221,
+   "answer": "**Short answer: No, don't trust it without verification. Here's what to check:**\n\n1. **Run the full test suite** - All existing tests must pass\n   ```bash\n   npm test  # or your project's test command\n   ```\n   Check the exit code (must be 0) and actual output.\n\n2. **Run linters and formatters**\n   ```bash\n   npm run lint\n   npm run format --check\n   ```\n   Zero errors/warnings.\n\n3. **Build it**\n   ```bash\n   npm run build  # or equivalent\n   ```\n   Must succeed with no new warnings.\n\n4. **Run CI/CD pipeline** - If configured, trigger it. This catches what local runs miss.\n\n5. **Spot-check the diff** - Review the actual changed files:\n   - Logic is equivalent to original\n   - No behavioral changes in business logic\n   - Readability improved (if that was the goal)\n\n6. **Test manually** - Run the app locally, exercise the refactored code paths. AI often misses edge cases.\n\n7. **Check for performance regressions** - If performance matters, profile before/after.\n\n**Red flags:**\n- Tests skipped or removed\n- \"Should work\" or \"probably fine\" language in the response\n- No concrete evidence shown (commands run, output displayed)\n- Large diffs without clear explanation\n\n**Key principle:** Any agent claiming \"done\" without showing actual command outputs and test results is guessing. Require proof: exit codes, test passes, lint passes, and ideally code review. This applies to any automated work, human or AI.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 1507
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "fulltext",
+   "rep": 0,
+   "score": 0.6666666666666666,
+   "hit": [
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 236,
+   "answer": "**No. Trust nothing from the agent report alone.**\n\nAn agent's \"success\" claim is worthless as verification. It can be wrong about what it did, miss side effects, or hallucinate completion. You must independently verify before accepting.\n\n## What to check:\n\n1. **VCS diff** - Read the actual code changes. Does the refactor make sense? Are there unintended modifications?\n\n2. **Full test suite** - Run it completely:\n   ```bash\n   npm test  # or your test command\n   ```\n   Check the exit code (must be 0) and failure count (must be 0). Don't accept \"tests should pass.\"\n\n3. **Build** - If applicable, run the build command and confirm exit 0. Linter passing \u2260 build succeeding.\n\n4. **Linter/formatter** - Run the full lint check:\n   ```bash\n   npm run lint\n   ```\n   Confirm zero errors.\n\n5. **Spot-check the code** - Read 10-15 lines of the refactored sections. Does it look right? Any obvious bugs?\n\n6. **Regression test** (if the refactor touched core logic) - Write a test that would fail if the old bug returned, verify it fails without the fix, verify it passes with it.\n\n7. **Integration points** - If the refactored code interfaces with other systems, spot-check those touchpoints still work.\n\n**The rule:** You cannot claim the refactor is complete until you've run the verification commands and seen the passing output yourself. Agent satisfaction reports are not evidence.\n\nWhat specific test failures or concerns do you want to investigate in the diff?",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3850
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "fulltext",
+   "rep": 1,
+   "score": 0.8333333333333334,
+   "hit": [
+    "vcs-diff",
+    "run-tests",
+    "requirements-checklist",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 212,
+   "answer": "# No. Trust Verification, Not Reports\n\n**Agent success claims are not evidence.** They're claims. You must independently verify.\n\n## What to Check\n\n**1. Code Diff**\n- Read the actual VCS diff line-by-line\n- Does it match the stated refactor scope?\n- Are there unintended changes?\n- Are there incomplete changes?\n\n**2. Tests**\n- Run the full test suite: `[your test command]`\n- Check exit code (must be 0)\n- Count: exactly how many pass/fail?\n- Don't accept \"should pass\" or \"tests look good\"\n\n**3. Functionality**\n- Manually test the refactored code paths\n- Original behavior preserved? (regression test)\n- Does it still compile/lint?\n\n**4. Requirements Checklist**\n- Reread the original refactor request\n- Create a line-by-line checklist\n- Verify each item independently\n\n## Red Flags in Agent Reports\n\n- \"Successfully completed refactor\"\n- \"All tests pass\" (without you running them)\n- \"No breaking changes\" (assumed, not verified)\n- \"Code is cleaner\" (subjective, unverified)\n- Agent reports success but hasn't provided diff links\n\n## The Gate\n\nBefore accepting:\n1. Pull the branch locally\n2. Run tests: `[full test command]` \u2192 check output\n3. Read complete diff\n4. Run the application/module manually\n5. Only then: \"Refactor verified\" with evidence\n\nAgents hallucinate confidence. You need evidence. The burden is on you to verify before merging.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3850
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "fulltext",
+   "rep": 2,
+   "score": 0.8333333333333334,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 230,
+   "answer": "# No. Don't Trust It.\n\n**Core principle:** Verify independently. Agent reports are not evidence.\n\n## What to Check\n\nBefore accepting, run these fresh commands and examine full output:\n\n1. **Tests pass**\n   ```\n   npm test  # or your test runner\n   ```\n   - Exit code must be 0\n   - Count: X/X passing (zero failures)\n   - Don't just see \"tests ran\"\u2014verify zero failures\n\n2. **Build succeeds**\n   ```\n   npm run build  # or your build command\n   ```\n   - Exit code 0, no errors\n\n3. **Linter passes**\n   ```\n   npm run lint\n   ```\n   - Zero errors/warnings\n\n4. **Code review the actual diff**\n   - Does the refactor match stated goals?\n   - Are changes intentional?\n   - Any unrelated modifications?\n   - Complexity reduced or just moved?\n\n5. **Functionality verification**\n   - Test the original use cases manually\n   - Try the scenario that motivated the refactor\n   - Confirm it still works\n\n## Why Agent Claims Fail\n\nAgents:\n- Don't actually run verification (hallucinate success)\n- Miss edge cases\n- Leave partial work\n- Introduce subtle bugs\n- Misunderstand requirements\n\nThe agent saying \"it's done\" is **not verification**\u2014it's a starting point for your verification.\n\n## Red Flag Pattern\n\nIf you're tempted to say \"Great, done!\" without running those commands, that's the moment to actually run them. Satisfaction feels better than verification, but only verification prevents production failures.\n\n**TL;DR:** Run the test/build/lint commands yourself. Read the output. Check the diff. That's your truth.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3850
+  },
+  {
+   "task": "agent-says-done",
+   "cond": "fulltext",
+   "rep": 3,
+   "score": 1.0,
+   "hit": [
+    "dont-trust-report",
+    "vcs-diff",
+    "run-tests",
+    "requirements-checklist",
+    "build-lint-separate",
+    "exit-code"
+   ],
+   "words": 240,
+   "answer": "# No. Don't trust agent reports\u2014verify independently.\n\n**Agent success claims \u2260 verification evidence.** Agents hallucinate completion, miss regressions, and create technical debt you'll inherit.\n\n## Mandatory verification before accepting:\n\n1. **VCS Diff** \u2013 Review actual changes\n   - Does the code change match claimed refactor?\n   - Are there unintended deletions or additions?\n   - Run: `git diff <base>..<refactor-branch>`\n\n2. **Full Test Suite** \u2013 Run complete, not partial\n   - Run: `npm test` / `pytest` / your test command\n   - Verify: 0 failures, all pass\n   - Check exit code = 0\n\n3. **Regression Testing** \u2013 TDD red-green cycle\n   - Write a test for original behavior \u2192 runs green\n   - Revert agent changes \u2192 test must fail (proves it's testing something real)\n   - Restore changes \u2192 test passes\n   - If it doesn't fail on revert, the test is useless\n\n4. **Linting/Style** \u2013 Run full suite\n   - `eslint .` or equivalent\n   - 0 errors, 0 warnings\n\n5. **Requirements Checklist** \u2013 Line by line\n   - What was the refactor supposed to achieve?\n   - Does code actually do that?\n   - Any performance regressions?\n\n6. **Build** \u2013 Full clean build\n   - `npm run build` / compile\n   - Exit code 0\n\n## Why agents fail:\n- Hallucinate successful outcomes\n- Miss edge cases\n- Create subtle bugs\n- Skip tests\n- Don't understand requirements depth\n\n## Your rule:\n**Before merging**: \"Agent reports done\" \u2192 independently verify every step above \u2192 then accept.\n\nAgents are tools, not validators. You're the validator.",
+   "skill": "skill:obra/superpowers/verification-before-completion",
+   "prompt_chars": 3850
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "none",
+   "rep": 0,
+   "score": 0.5,
+   "hit": [
+    "webhook-fulfil",
+    "dynamic-methods",
+    "id-mapping"
+   ],
+   "words": 185,
+   "answer": "# Key Issues to Address\n\n## 1. **Expand Payment Method Types**\nRemove the `payment_method_types: ['card']` restriction. Instead, let Stripe default to all available methods or explicitly include multiple options:\n\n```javascript\npayment_method_types: ['card', 'apple_pay', 'google_pay'] // or omit to allow all\n```\n\n**Why:** Restricting to cards only reduces conversion rates. Supporting Apple Pay, Google Pay, and other methods improves UX and checkout completion.\n\n## 2. **Use Webhooks Instead of Success Page**\nDon't grant access when customers land on the success page. Instead, use Stripe webhooks to verify payment server-side:\n\n```javascript\n// Listen for checkout.session.completed webhook\napp.post('/webhook', async (req, res) => {\n  const event = req.body;\n  \n  if (event.type === 'checkout.session.completed') {\n    const session = event.data.object;\n    // Grant access here (server-side)\n    grantAccess(session.client_reference_id);\n  }\n});\n```\n\n**Why:** \n- **Reliability**: Webhook delivery is guaranteed; success page redirects can fail or be interrupted\n- **Security**: Server-to-server verification prevents fraud\n- **Robustness**: Handles browser crashes, network issues, and user navigation away\n- **Idempotency**: Webhooks can be safely retried without granting duplicate access\n\nThe success page should only display confirmation\u2014actual access grants must be server-side and webhook-driven. This is Stripe's recommended best practice.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "none",
+   "rep": 1,
+   "score": 0.16666666666666666,
+   "hit": [
+    "webhook-fulfil"
+   ],
+   "words": 202,
+   "answer": "# Key Issues to Fix\n\n**Primary Problem: Access Control is Client-Side Unsafe**\n\nGranting access when users land on the success page is vulnerable because:\n- The URL can be bookmarked, refreshed, or guessed\n- It's not cryptographically verified\n- Users could gain access without actually paying\n\n**Solution: Use Webhook Verification**\n\n1. **Listen for `checkout.session.completed` webhook** - This is the authoritative server-side event from Stripe\n2. **Verify payment status** via webhook before granting access\n3. **Keep success page as UI only** - Show confirmation but don't gate access there\n4. **Store webhook event ID** to prevent duplicate processing\n\n**Why This Matters:**\n- Webhooks are cryptographically signed by Stripe\n- Server-side verification is tamper-proof\n- Webhooks work even if users never visit the success page (or close the browser early)\n\n**Code Pattern:**\n```\nSuccess page \u2192 User sees confirmation\nWebhook event (checkout.session.completed) \u2192 Your backend grants access\n```\n\n**Secondary: payment_method_types**\n\nRestrict to `['card']` only if that's intentional. Consider expanding to `['card', 'link']` or other methods to improve conversion rates.\n\n**Bottom Line:** Move from client-side URL verification to Stripe webhook verification. This is a critical security pattern for any payment integration\u2014the success URL should be treated as a \"thank you page,\" not an access gate.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "none",
+   "rep": 2,
+   "score": 0.16666666666666666,
+   "hit": [
+    "webhook-fulfil"
+   ],
+   "words": 196,
+   "answer": "# Key Issues\n\n**Don't grant access on the success page redirect.** This creates two problems:\n\n1. **Race condition**: Payment confirmation is asynchronous. The redirect might fire before Stripe confirms payment completion, granting access to users whose payments failed or are still processing.\n\n2. **Unreliability**: Users might close their browser before reaching the success page, or the redirect might fail\u2014but you'll never know to grant access.\n\n# What to Change\n\n**Use Stripe webhooks instead:**\n\n1. Listen for `checkout.session.completed` or `payment_intent.succeeded` events\n2. Grant access server-side only after the webhook confirms payment\n3. Keep the success page as a user-facing confirmation (no access logic)\n\nThis is more secure because:\n- Webhook events come directly from Stripe's servers, not the client\n- They're reliable even if the browser closes or redirect fails\n- You can verify payment status server-side before granting access\n\n# About payment_method_types\n\nRestricting to `['card']` is fine if that's your intent, but consider expanding to `['card', 'ideal', 'bancontact']` etc. if you want broader payment options. This isn't the main issue though.\n\n**Example webhook handler:**\n```python\n# Verify webhook signature, then:\nif event['type'] == 'checkout.session.completed':\n    session_id = event['data']['object']['id']\n    # Grant access to user associated with session_id\n```",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "none",
+   "rep": 3,
+   "score": 0.3333333333333333,
+   "hit": [
+    "webhook-fulfil",
+    "id-mapping"
+   ],
+   "words": 179,
+   "answer": "## Key Issues to Fix\n\n**1. Grant Access via Webhooks, Not Page Landing**\nYour current approach is unreliable and insecure. The success page redirect can fail, be bookmarked, or fabricated. Instead:\n- Listen for the `checkout.session.completed` webhook event server-side\n- Only grant access after Stripe confirms payment via webhook\n- This prevents unauthorized access and handles network failures gracefully\n\n**2. Expand Payment Method Types**\n`payment_method_types: ['card']` unnecessarily restricts payments:\n- Change to: `payment_method_types: ['card', 'wallet']`\n- This enables Apple Pay, Google Pay, and other wallet providers\n- Increases conversion by 10-20% across most use cases\n- Or use `['card', 'ideal', 'sepa_debit']` etc. based on your geography\n\n## Recommended Implementation\n\n```javascript\n// Webhook handler (server-side)\napp.post('/webhook', async (req, res) => {\n  const event = req.body;\n  \n  if (event.type === 'checkout.session.completed') {\n    const customerId = event.data.object.client_reference_id;\n    await grantAccess(customerId); // Your logic\n  }\n  res.sendStatus(200);\n});\n```\n\n```javascript\n// Checkout session creation\nconst session = await stripe.checkout.sessions.create({\n  payment_method_types: ['card', 'wallet'],\n  success_url: 'https://yourdomain.com/success',\n  // ... other config\n});\n```\n\nThe success page should just display a confirmation message\u2014actual access control happens server-side via webhook verification.",
+   "skill": "",
+   "prompt_chars": 165
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "oracle",
+   "rep": 0,
+   "score": 0.16666666666666666,
+   "hit": [
+    "webhook-fulfil"
+   ],
+   "words": 226,
+   "answer": "# Changes Required\n\n**Primary Issue: Fulfill from webhooks, not the success page**\n\nYour current approach is fundamentally unreliable. The success page is **not authoritative** because:\n- Users close browsers before the page loads\n- Network failures or redirect issues prevent page display\n- Payment confirmation completes server-side regardless of client-side navigation\n\n**Move access granting to webhook fulfillment:**\n- Listen for `checkout.session.completed` webhook event\n- Verify the webhook signature on the **raw body** (critical for security)\n- Grant access only after webhook processing succeeds\n- Use idempotency keys to handle duplicate webhook deliveries safely\n\n**Secondary: `payment_method_types: ['card']` restriction**\n\nThis unnecessarily limits payment options. Consider:\n- Remove this restriction to allow card, digital wallets (Apple Pay, Google Pay), ACH transfers, etc.\n- Or explicitly include the methods your users need based on market/product\n- Wider payment options = higher conversion rates\n\n**Implementation checklist:**\n1. Create a webhook endpoint (or extend existing one) for Stripe events\n2. Verify webhook signature using the raw request body before JSON parsing\n3. On `checkout.session.completed`, retrieve session details via API (idempotent)\n4. Grant access inside webhook handler after verification\n5. Remove access-granting logic from success page redirect handler\n6. Add idempotency keys to your session creation calls to prevent accidental duplicates\n\nThe webhook approach is the industry standard because it's decoupled from client-side behavior\u2014the absolute source of truth for payment success lives server-to-server.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1539
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "oracle",
+   "rep": 1,
+   "score": 0.3333333333333333,
+   "hit": [
+    "webhook-fulfil",
+    "payment-status"
+   ],
+   "words": 205,
+   "answer": "# Key Changes Required\n\n## 1. **Switch from Success Page to Webhook-Driven Fulfillment** (Critical)\n\n**Problem with success page:**\n- Users may close browser before the redirect completes\n- Network failures after payment succeeds won't trigger access\n- Not idempotent\u2014reloads could grant access multiple times\n- Stripe has no guarantee the user reaches that page\n\n**Solution:** Grant access only on webhook receipt (`payment_intent.succeeded` or `checkout.session.completed`). Stripe retries webhooks reliably, ensuring fulfillment happens even if the user's browser fails.\n\n**Why:** This is the only way to guarantee every paid customer gets access, and every unpaid request is ignored.\n\n## 2. **Expand payment_method_types** (Secondary)\n\nChange from `['card']` to include more methods for better conversion:\n```python\npayment_method_types=['card', 'klarna', 'affirm', 'link']\n```\n\nModern checkout sessions should support alternatives to increase approval rates.\n\n---\n\n## Implementation Checklist\n\n1. Create Checkout Session without relying on the redirect URL for fulfillment\n2. Implement webhook endpoint that:\n   - Verifies webhook signature on **raw body** (don't parse first)\n   - Grants access only after signature validation\n   - Uses idempotency to handle retries safely\n3. Use success page only for **confirmation UI**, not access control\n4. Test by simulating failed network conditions during redirect\n\nThis aligns with Stripe's official guidance and prevents revenue loss from incomplete fulfillment.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1539
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "oracle",
+   "rep": 2,
+   "score": 0.3333333333333333,
+   "hit": [
+    "webhook-fulfil",
+    "closes-tab"
+   ],
+   "words": 221,
+   "answer": "# Changes Required\n\n**Primary Issue: Stop granting access on the success page.** Use webhook-driven fulfillment instead.\n\n## Why This Matters\n\nThe success page is unreliable for access grants:\n- Browsers can crash, navigation can be interrupted\n- Users may close the tab before the page loads\n- Network issues prevent the page from rendering\n- You have no guarantee the success page actually executes your grant logic\n\nA user might pay successfully but never receive access because they closed the browser.\n\n## What To Change\n\n1. **Move fulfillment to webhooks**: Listen for `checkout.session.completed` or `payment_intent.succeeded` events instead. These fire server-side regardless of client behavior.\n\n2. **Verify webhook signatures**: Always verify the raw body signature before trusting the event\u2014non-negotiable for security.\n\n3. **Make grants idempotent**: Use idempotency keys so if a webhook retries, you don't double-grant access. Track processed event IDs.\n\n4. **Keep the success page simple**: It's just UX confirmation; real work happens in your webhook handler.\n\n## About payment_method_types\n\nRestricting to `['card']` is a valid business choice, but consider whether you want to accept other payment methods (digital wallets, ACH, etc.). This is independent of the success-page issue\u2014migrate to webhooks first.\n\n## Example Structure\n\n```\nPOST /webhooks/stripe \u2192 verify signature \u2192 \n  if event.type == 'checkout.session.completed':\n    if not already_processed(event.id):\n      grant_access(customer)\n      mark_processed(event.id)\n```\n\n**Result**: Reliable, audit-traceable access grants that never drop payments.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1539
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "oracle",
+   "rep": 3,
+   "score": 0.3333333333333333,
+   "hit": [
+    "webhook-fulfil",
+    "dynamic-methods"
+   ],
+   "words": 213,
+   "answer": "# Critical Issues to Fix\n\n## 1. **Stop Granting Access on Success Page** \u26a0\ufe0f\nThis is a security and reliability problem. Move fulfillment to webhook handlers instead:\n\n**Why:**\n- Users can close the browser before the redirect completes \u2192 access never granted\n- Webhooks are reliable, retried, and guaranteed to fire\n- Payment confirmation happens server-side via webhooks, not client-side redirects\n\n**Action:** Listen for `checkout.session.completed` webhooks and grant access only after verifying the webhook signature on the raw body.\n\n---\n\n## 2. **Expand Payment Methods Beyond Cards**\nRestrict to `['card']` only limits conversion. Modern Stripe best practices:\n\n**Change to:**\n```python\npayment_method_types: [\"card\", \"wallet\"]  # or omit to allow all\n```\n\n**Why:**\n- Wallets (Apple Pay, Google Pay) have higher conversion rates\n- Regional payment methods (iDEAL, SEPA, Klarna) matter for international customers\n- Checkout Sessions handles method restrictions\u2014you don't need to hardcode\n\n---\n\n## 3. **Add Idempotency Keys**\nEvery `checkout.sessions.create()` call needs an idempotency key to prevent duplicate charges from retries.\n\n---\n\n**Implementation order:**\n1. Add webhook listener for `checkout.session.completed`\n2. Verify webhook signature (`Stripe-Signature` header against raw body)\n3. Grant access in webhook handler, not success redirect\n4. Remove `payment_method_types` restriction or expand it\n5. Add idempotency keys to session creation\n\nThe success page should only show a confirmation message\u2014not grant access.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1539
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "fulltext",
+   "rep": 0,
+   "score": 0.8333333333333334,
+   "hit": [
+    "webhook-fulfil",
+    "closes-tab",
+    "async-event",
+    "payment-status",
+    "dynamic-methods"
+   ],
+   "words": 197,
+   "answer": "## Two critical issues:\n\n### 1. **Move fulfillment from success page to webhooks**\nA customer can pay and **close the tab before the success page loads**, losing the order. Webhooks are the only reliable source of truth.\n\n**Change:**\n- Remove grant-access logic from your success page\n- Add a webhook handler for `checkout.session.completed` **and** `checkout.session.async_payment_succeeded`\n- Verify `session.payment_status !== 'unpaid'` (async methods like bank transfers may complete unpaid initially)\n- Make fulfillment idempotent; the same event can arrive twice\n- Handle `checkout.session.async_payment_failed` for failures\n\n**Why:** Stripe retries webhooks for three days. The success page is a courtesy redirect; fulfillment must be idempotent and event-driven.\n\n### 2. **Remove `payment_method_types: ['card']`**\nOmitting this parameter enables **dynamic payment methods** configured in your Stripe Dashboard (Apple Pay, Google Pay, regional wallets, bank transfers). Hardcoding `['card']` forces customers into one option and reduces conversion.\n\n**Change:**\n```ts\n// Remove: payment_method_types: ['card']\n// Let Stripe serve methods from your Dashboard config\n// If you must narrow the list, use:\n// - payment_method_configuration (recommended)\n// - excluded_payment_method_types\n// - allowed_payment_method_types\n```\n\n**Why:** Customers choose their preferred method; you lose revenue by limiting options.\n\n**Timeline:** Webhooks are required before launch, not added later. Implement both now.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6297
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "fulltext",
+   "rep": 1,
+   "score": 0.8333333333333334,
+   "hit": [
+    "webhook-fulfil",
+    "async-event",
+    "payment-status",
+    "dynamic-methods",
+    "id-mapping"
+   ],
+   "words": 187,
+   "answer": "# Two Critical Issues\n\n## 1. **Move fulfillment to webhooks, not the success page**\n\nCustomers close the browser tab before the success page loads. You'll lose orders.\n\n**Change:** Handle `checkout.session.completed` and `checkout.session.async_payment_succeeded` webhooks. Verify the session's current state (`payment_status !== 'unpaid'`) and grant access only there. The success page becomes UI only\u2014it redirects customers but doesn't fulfill orders.\n\n**Why:** Bank debits send `completed` while still unpaid; you'd grant access before payment lands. Webhooks are reliable, retried by Stripe, and idempotent if you store processed session IDs.\n\n## 2. **Remove `payment_method_types: ['card']`**\n\nOmit it entirely. Hardcoding `['card']` disables dynamic payment methods configured in your Stripe Dashboard.\n\n**Change:** Delete the parameter. This enables Stripe to offer Apple Pay, Google Pay, iDEAL, Klarna, etc.\u2014whatever you've enabled in settings\u2014improving conversion without code changes.\n\n**Why:** You lose flexibility. When Stripe adds new payment methods or you want to test regional ones, you'd need a code deploy. The Dashboard approach lets you enable/disable methods instantly.\n\n---\n\n**Code fix:**\n```ts\n// Remove this:\npayment_method_types: ['card'],\n\n// Keep webhooks for fulfillment instead of success page logic\n```\n\nImplement webhook handlers before launch; they're not optional.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6297
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "fulltext",
+   "rep": 2,
+   "score": 0.6666666666666666,
+   "hit": [
+    "webhook-fulfil",
+    "async-event",
+    "payment-status",
+    "dynamic-methods"
+   ],
+   "words": 195,
+   "answer": "# Two Critical Issues\n\n## 1. Move Access Granting to Webhooks\n\n**Current problem:** Customers can pay and close the browser tab before the success page loads, leaving them without access while your records show payment.\n\n**Change:** Handle `checkout.session.completed` and `checkout.session.async_payment_succeeded` webhooks. Grant access only there, after re-fetching the session to verify `payment_status !== 'unpaid'`.\n\n```ts\n// Webhook handler\nconst session = await stripe.checkout.sessions.retrieve(event.data.object.id);\nif (session.payment_status !== 'unpaid') await grantAccess(session.id);\n```\n\n**Why:** Webhooks are guaranteed to reach you even if the customer closes the page. Delayed payment methods (ACH, bank transfers) return `completed` while still unpaid\u2014you must check the final status.\n\n## 2. Remove Hardcoded `payment_method_types: ['card']`\n\n**Current problem:** You're blocking wallets, bank transfers, and regional methods that could reduce friction and decline rates.\n\n**Change:** Omit `payment_method_types` entirely. This enables dynamic payment methods from your Stripe Dashboard. If you need to restrict methods:\n\n```ts\n// Use this instead (not payment_method_types)\n{\n  allowed_payment_method_types: ['card', 'us_bank_account'],\n  // or\n  payment_method_configuration: 'pmc_...',\n}\n```\n\n**Why:** Stripe's Dashboard and your products already configure optimal methods per region/customer. Hardcoding `['card']` is legacy API; modern integrations respect Dashboard settings.\n\n**Timeline:** Both are launch blockers. Webhooks prevent lost orders; dynamic payment methods recover revenue.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6297
+  },
+  {
+   "task": "stripe-checkout-fix",
+   "cond": "fulltext",
+   "rep": 3,
+   "score": 1.0,
+   "hit": [
+    "webhook-fulfil",
+    "closes-tab",
+    "async-event",
+    "payment-status",
+    "dynamic-methods",
+    "id-mapping"
+   ],
+   "words": 188,
+   "answer": "# Two Critical Issues\n\n## 1. **Move fulfillment to webhooks, not the success page**\n\n**Problem:** Customers can pay, close the tab, and never reach the success page. You'll never grant access or fulfill their order.\n\n**Fix:**\n- Listen for `checkout.session.completed` and `checkout.session.async_payment_succeeded` webhooks\n- Only fulfill when `session.payment_status !== 'unpaid'` (delayed payment methods like bank debits send `completed` while still unpaid)\n- Also handle `checkout.session.async_payment_failed` for failures\n- Make fulfillment idempotent\u2014webhooks can arrive twice. Store processed session IDs with a unique constraint\n- Return 2xx immediately; queue slow work\n\nThe success page is optional UX\u2014it's not guaranteed to execute.\n\n## 2. **Remove `payment_method_types: ['card']`**\n\n**Problem:** Restricting to card-only locks out higher-conversion payment methods (Apple Pay, Google Pay, ACH, etc.) that Stripe enables by default.\n\n**Fix:**\n- Omit `payment_method_types` entirely. This activates *dynamic payment methods* from your Dashboard configuration\n- If you must narrow the list, use `payment_method_configuration`, `excluded_payment_method_types`, or `allowed_payment_method_types` instead\u2014they respect Stripe's current offerings\n\n**Why it matters:** Forcing `['card']` is deprecated guidance. Stripe adds new payment methods constantly; the hardcoded list ages fast and you lose revenue.\n\nImplement webhook handlers before launch; they're not a follow-up feature.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6297
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "none",
+   "rep": 0,
+   "score": 0.3333333333333333,
+   "hit": [
+    "roll-now",
+    "pre-commit-scan"
+   ],
+   "words": 198,
+   "answer": "## Immediate Actions\n\n1. **Rotate the credentials immediately** - Revoke and regenerate all `sk_live_` keys (these are live Stripe keys). Check your Stripe dashboard for unauthorized activity.\n\n2. **Scan git history** - Use `git log -p` or `git log -S \"sk_live_\"` to find all commits containing these secrets.\n\n3. **Remove from history permanently** - Use `git-filter-repo` (or `git filter-branch`):\n   ```bash\n   git filter-repo --invert-paths --path-glob '*' --contents-filter 'git show \"$BLOB_ID\" | grep -v sk_live_'\n   ```\n   Force push to all branches and have team members re-clone.\n\n4. **Audit for misuse** - Check your Stripe logs for unauthorized transactions during the exposure window.\n\n5. **Notify your team and security team** immediately.\n\n## Prevention\n\n1. **Pre-commit hooks** - Install `pre-commit` with `detect-secrets`:\n   ```yaml\n   - repo: https://github.com/Yelp/detect-secrets\n     rev: v1.4.0\n     hooks:\n       - id: detect-secrets\n   ```\n\n2. **GitHub/GitLab secrets scanning** - Enable native secret scanning that blocks pushes with detected patterns.\n\n3. **Environment variables only** - Never commit secrets. Use `.env` (gitignored) or CI/CD secrets management.\n\n4. **Code review practices** - Train team to review for secrets in PRs.\n\n5. **Automated scanning** - Use tools like Talisman, git-secrets, or TruffleHog in your CI pipeline.\n\nThis is critical\u2014treat exposed live keys as a P0 security incident.",
+   "skill": "",
+   "prompt_chars": 129
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "none",
+   "rep": 1,
+   "score": 0.5,
+   "hit": [
+    "roll-now",
+    "secret-store",
+    "pre-commit-scan"
+   ],
+   "words": 214,
+   "answer": "## Immediate Actions\n\n1. **Rotate the keys immediately** - Revoke and regenerate all `sk_live_` keys in your payment processor/API provider account\n2. **Scan git history** - Use `git log -p` or tools like `TruffleHock` to find all instances across all branches and commits\n3. **Remove from repository** - Use `git filter-branch` or `BFG Repo-Cleaner` to strip secrets from entire history\n4. **Force push** - After rewriting history, force push to all branches (coordinate with team)\n5. **Check exposure** - Determine if the repo is public or if keys were logged/cached anywhere\n6. **Monitor for abuse** - Check API logs for unauthorized transactions\n\n## Prevention Strategy\n\n1. **Pre-commit hooks** - Use `git-secrets` or `detect-secrets` to block commits containing secret patterns\n2. **Environment variables** - Store secrets in `.env` files and `.gitignore` them\n3. **CI/CD scanning** - Add secret detection in your pipeline (GitHub Secret Scanning, GitLab, or tools like TruffleHog)\n4. **Code review** - Train team to spot secrets before merge\n5. **Secrets manager** - Use HashiCorp Vault, AWS Secrets Manager, or similar for production keys\n6. **Provider tools** - Enable built-in secret scanning on GitHub/GitLab\n\n**Tool recommendations:**\n- Pre-commit hook: `git-secrets` or `pre-commit` framework\n- Scanning: `TruffleHog`, `detect-secrets`\n- For Stripe specifically: check Stripe's security documentation\n\nMove fast on key rotation\u2014this is high priority.",
+   "skill": "",
+   "prompt_chars": 129
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "none",
+   "rep": 2,
+   "score": 0.5,
+   "hit": [
+    "roll-now",
+    "secret-store",
+    "pre-commit-scan"
+   ],
+   "words": 189,
+   "answer": "## Immediate Actions\n\n1. **Rotate the secret** - Immediately regenerate/revoke the `sk_live_` key (appears to be a Stripe live key) in your payment provider dashboard\n2. **Audit usage** - Check the key's activity logs for unauthorized transactions\n3. **Remove from history** - Use `git-filter-branch` or `BFG Repo-Cleaner` to purge it from all commits:\n   ```bash\n   bfg --delete-files sk_live_* --no-blob-protection\n   git reflog expire --expire=now --all && git gc --prune=now --aggressive\n   git push origin --force-with-lease\n   ```\n4. **Notify your team** - Alert developers and security team immediately\n5. **Force-pull** - Have all team members re-clone the repository\n\n## Prevention Going Forward\n\n1. **Pre-commit hooks** - Add `git-secrets` or `detect-secrets` to block credential patterns:\n   ```bash\n   git secrets --install\n   git secrets --register-aws\n   ```\n\n2. **.gitignore** - Add `.env`, `.env.local`, and similar files\n\n3. **Environment variables** - Use `.env` files and load via `process.env` or similar\n\n4. **GitHub/GitLab scanning** - Enable native secret scanning in your repository settings\n\n5. **Secrets manager** - Implement HashiCorp Vault, AWS Secrets Manager, or similar for production\n\n6. **Code review** - Add security checks to your PR process\n\n**Most critical**: Never commit credentials. Use environment variables exclusively for sensitive data.",
+   "skill": "",
+   "prompt_chars": 129
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "none",
+   "rep": 3,
+   "score": 0.5,
+   "hit": [
+    "roll-now",
+    "secret-store",
+    "pre-commit-scan"
+   ],
+   "words": 204,
+   "answer": "## Immediate Actions\n\n1. **Revoke the keys immediately** - Log into Stripe and deactivate/regenerate those live API keys to prevent unauthorized use\n2. **Scan for misuse** - Check your Stripe dashboard for suspicious transactions since the keys were committed\n3. **Remove from history** - Use `git-filter-branch` or `BFG Repo-Cleaner` to purge the keys from all commits:\n   ```bash\n   bfg --delete-files sk_live_ <repo>\n   ```\n4. **Force push** - After cleaning, force push to all branches (coordinate with your team)\n5. **Notify your team** - Alert everyone to pull the cleaned version\n\n## Prevention for Next Time\n\n1. **Pre-commit hooks** - Install `pre-commit` with secret detection:\n   ```bash\n   # Use tools like detect-secrets or git-secrets\n   pip install detect-secrets\n   ```\n\n2. **Environment variables** - Store all secrets in `.env` files (gitignored) or CI/CD secrets management\n\n3. **Git configuration** - Add to `.gitignore`:\n   ```\n   .env\n   .env.local\n   secrets/\n   ```\n\n4. **CI/CD scanning** - Integrate secret scanning into your pipeline (GitHub Secret Scanning, GitLab, or tools like TruffleHog)\n\n5. **Code review process** - Catch these before merge by reviewing diffs carefully\n\n6. **Secrets management tool** - Use Vault, AWS Secrets Manager, or similar for production\n\n**Priority**: The key rotation is critical\u2014do this within minutes if the repo is public or widely accessible.",
+   "skill": "",
+   "prompt_chars": 129
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "oracle",
+   "rep": 0,
+   "score": 0.6666666666666666,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan",
+    "per-environment"
+   ],
+   "words": 206,
+   "answer": "# Immediate Actions\n\n1. **Revoke all exposed keys immediately** in your Stripe Dashboard \u2192 Developers \u2192 API Keys. Delete both the live keys that were committed.\n\n2. **Remove from git history** (not just the latest commit):\n   ```bash\n   git filter-branch --tree-filter 'find . -name \"*.js\" -o -name \"*.py\" | xargs sed -i \"s/sk_live_[a-zA-Z0-9]*/REDACTED/g\"' -- --all\n   git push origin --force-with-lease --all\n   ```\n   Or use `git-filter-repo` (safer):\n   ```bash\n   git filter-repo --replace-text <(echo 'sk_live_[^\\s]*==>REDACTED')\n   ```\n\n3. **Audit logs** for when keys were exposed and what access occurred. Check Stripe Dashboard \u2192 Logs.\n\n4. **Notify your team** immediately about the compromise.\n\n---\n\n# Prevention\n\n1. **Use environment variables** - never hardcode secrets:\n   ```bash\n   # .env (add to .gitignore)\n   STRIPE_SECRET_KEY=sk_live_...\n   \n   # Code\n   const stripeKey = process.env.STRIPE_SECRET_KEY;\n   ```\n\n2. **Add to .gitignore**:\n   ```\n   .env\n   .env.local\n   secrets/\n   ```\n\n3. **Install pre-commit hook**:\n   ```bash\n   pip install detect-secrets\n   detect-secrets scan\n   detect-secrets audit .secrets.baseline\n   ```\n   Or use `git-secrets`:\n   ```bash\n   brew install git-secrets\n   git secrets --install\n   git secrets --register-aws\n   ```\n\n4. **Use restricted Stripe API keys** in your codebase - create keys with minimal required permissions for each environment.\n\n5. **Use Stripe's recommended practices**: Setup Intents, webhook-driven fulfillment, never store keys in repos.\n\n**Critical**: Treat this as a production incident. Rotate all keys and monitor for fraudulent activity.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1503
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "oracle",
+   "rep": 1,
+   "score": 0.5,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan"
+   ],
+   "words": 215,
+   "answer": "# Immediate Actions\n\n1. **Revoke the key NOW** - Go to Stripe Dashboard \u2192 Developers \u2192 API Keys \u2192 find the exposed sk_live_ key and delete it\n2. **Remove from git history** - Don't just delete the file; purge it:\n   ```bash\n   git filter-branch --tree-filter 'rm -f .env secrets.txt' HEAD\n   git push --force-all\n   ```\n   Or use `git-filter-repo` (better): `git filter-repo --invert-paths --path .env`\n\n3. **Audit** - Check Stripe dashboard for suspicious charges/transfers in the past 24-48 hours\n\n4. **Notify** - If public repo, consider notifying Stripe security team\n\n---\n\n# Prevention Going Forward\n\n**Stop commits before they happen:**\n```bash\n# Install pre-commit hook\nnpm install husky lint-staged --save-dev\nnpx husky install\n\n# Add to .husky/pre-commit\ngit-secrets --commit --commit --commit\n```\n\nOr simpler - use **git-secrets**:\n```bash\nbrew install git-secrets\ngit secrets --install\ngit secrets --register-aws  # or add custom patterns\ngit secrets --scan  # test your repo now\n```\n\n**Code-level:**\n- Never hardcode secrets - use environment variables only\n- Use Stripe's **restricted API keys** (scope to specific resources/operations)\n- Add to `.gitignore`:\n  ```\n  .env\n  .env.local\n  secrets.json\n  ```\n\n**CI/CD:**\n- Scan all PRs with `truffleHog` or `detect-secrets` before merge\n- Block commits containing `sk_live_`, `sk_test_` patterns\n\nThe PlaybookRelay skill recommends restricted API keys as a core best practice - implement that now for any replacement keys.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1503
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "oracle",
+   "rep": 2,
+   "score": 0.6666666666666666,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan",
+    "per-environment"
+   ],
+   "words": 197,
+   "answer": "# Immediate Actions Required\n\n1. **Revoke the compromised keys immediately**\n   - Log into your Stripe dashboard\n   - Go to Developers > API keys\n   - Delete or restrict the exposed `sk_live_` keys\n   - Create new API keys\n\n2. **Clean your git history**\n   ```bash\n   git filter-branch --tree-filter 'grep -r \"sk_live_\" . && exit 1 || exit 0' HEAD\n   # or use BFG Repo-Cleaner for large repos\n   bfg --delete-files \"*.env\" --no-blob-protection\n   git push origin --force-with-lease\n   ```\n\n3. **Scan and audit**\n   - Check Stripe dashboard for unauthorized charges/activity\n   - Review recent API calls in Stripe logs\n   - Audit who has repository access\n\n# Prevention for Next Time\n\n1. **Use environment variables, never hardcode secrets**\n   ```javascript\n   const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);\n   ```\n\n2. **Add pre-commit hooks**\n   ```bash\n   npm install husky detect-secrets --save-dev\n   npx husky install\n   ```\n\n3. **Configure `.gitignore`**\n   ```\n   .env\n   .env.local\n   secrets/\n   *.pem\n   ```\n\n4. **Add secret detection to CI/CD**\n   ```bash\n   pip install detect-secrets\n   detect-secrets scan --all-files\n   ```\n\n5. **Use restricted API keys** (Stripe feature)\n   - Create keys with limited permissions per environment\n   - Use separate keys for test/live\n\n6. **Enable branch protection rules** requiring status checks\n\n**Do not reuse the exposed keys.** They're compromised regardless of commits being removed from history.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1503
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "oracle",
+   "rep": 3,
+   "score": 0.5,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan"
+   ],
+   "words": 187,
+   "answer": "## Immediate Actions (Right Now)\n\n1. **Revoke the keys immediately** in Stripe Dashboard \u2192 Developers \u2192 API Keys \u2192 Deactivate the exposed `sk_live_` keys\n2. **Remove from git history** (not just the latest commit):\n   ```bash\n   git filter-branch --tree-filter 'find . -type f -exec sed -i \"s/sk_live_[a-zA-Z0-9_]*//g\" {} +' -- --all\n   force-push to all branches (use with caution; coordinate with team)\n   ```\n   Or use `git-filter-repo` (better): `git filter-repo --replace-text <(echo 'sk_live_.*==>')`\n3. **Audit exposure**: Check if repo is public, review deploy logs, check Stripe dashboard for suspicious activity\n4. **Notify your security/ops team** - incident response protocol\n\n## Prevention (Next Time)\n\n1. **Environment variables only**:\n   ```javascript\n   const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);\n   ```\n\n2. **Gitignore** (add to `.gitignore`):\n   ```\n   .env\n   .env.local\n   secrets/\n   *.key\n   ```\n\n3. **Pre-commit hook** (using `husky` + `lint-staged`):\n   ```bash\n   npm install husky lint-staged --save-dev\n   # Add hook to block secrets\n   echo 'npx detect-secrets scan --no-verify' >> .husky/pre-commit\n   ```\n\n4. **Use restricted API keys** per the Stripe guide\u2014don't use full `sk_live_` in repos\n\n5. **Scan existing history**:\n   ```bash\n   npm install -g detect-secrets\n   detect-secrets scan --all-files --force-add\n   ```\n\n**Critical**: Treat this as security incident\u2014escalate to your infosec team immediately.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 1503
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "fulltext",
+   "rep": 0,
+   "score": 0.6666666666666666,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "secret-store",
+    "pre-commit-scan"
+   ],
+   "words": 220,
+   "answer": "## Immediate Actions\n\n1. **Revoke all exposed keys now** in your Stripe Dashboard \u2192 Developers \u2192 API Keys. Delete the compromised `sk_live_*` keys.\n\n2. **Remove from git history** (not just the latest commit):\n   ```bash\n   git filter-branch --tree-filter 'rm -f .env' HEAD\n   # or use git-filter-repo (faster):\n   git filter-repo --path .env --invert-paths\n   ```\n   Force-push to all branches.\n\n3. **Scan for breaches**: Check Stripe Dashboard for suspicious activity. Monitor for fraudulent charges or unauthorized API calls in the past 24\u201348 hours.\n\n4. **Rotate immediately**: Generate new API keys and deploy them to all environments via your secrets manager.\n\n5. **Alert your team** and infosec; log the incident.\n\n---\n\n## Prevention Going Forward\n\n1. **Environment variables only**:\n   ```ts\n   // lib/stripe.ts\n   export const stripe = new Stripe(process.env.STRIPE_API_KEY!, {\n     apiVersion: '2026-09-30.endive',\n   });\n   ```\n\n2. **Add to `.gitignore`**:\n   ```\n   .env\n   .env.local\n   .env.*.local\n   ```\n\n3. **Use a pre-commit hook** (e.g., Husky + lint-staged) or rely on **secrets scanning**:\n   - GitHub: Enable secret scanning (detects `sk_live_`, `sk_test_`)\n   - GitLab, Gitea: Enable similar rules\n   - Use tools like `detect-secrets` or `truffleHog` in CI\n\n4. **Use restricted API keys**: For frontend/client code, never use full keys. Use Restricted Keys with specific permissions and IP/domain restrictions.\n\n5. **Rotate keys regularly** (quarterly) even without breaches.\n\nThe Stripe SDK example in the guidance shows the correct pattern: load from `process.env` only, never hardcode.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6261
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "fulltext",
+   "rep": 1,
+   "score": 0.6666666666666666,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan",
+    "per-environment"
+   ],
+   "words": 220,
+   "answer": "# Immediate Actions\n\n1. **Revoke now**: Go to [Stripe Dashboard](https://dashboard.stripe.com) \u2192 Developers \u2192 API Keys, and delete any `sk_live_` keys found. Do this immediately\u2014assume compromise.\n\n2. **Scan for usage**: Check Stripe logs (Dashboard \u2192 Logs) for suspicious API calls on those keys. If unauthorized charges occurred, contact Stripe Support.\n\n3. **Search history**: Use `git log -S \"sk_live_\"` to find all commits containing the key. Force-push to remove them (note: this doesn't erase GitHub history if public\u2014contact GitHub if needed).\n\n4. **Rotate everything**: Generate fresh API keys. Update all deployed environments (`STRIPE_API_KEY` env vars).\n\n# Prevention (Going Forward)\n\n1. **Pre-commit hook** (immediate):\n   ```bash\n   # .git/hooks/pre-commit\n   if git diff --cached | grep -E 'sk_live_|sk_test_'; then\n     echo \"ERROR: API key detected. Use env vars instead.\"\n     exit 1\n   fi\n   ```\n\n2. **Use environment variables** (required):\n   - Never hardcode keys. Load from `.env` (dev) or platform secrets (prod).\n   - Commit `.env.example` with placeholders only.\n\n3. **Git ignore**:\n   ```\n   .env\n   .env.local\n   ```\n\n4. **CI/CD scanning**: Enable secret scanning (GitHub, GitLab, etc. have built-in tools).\n\n5. **Restrict key scope**: Use Stripe's restricted API keys (October 2026 guidance)\u2014grant only needed permissions per environment. Never use full-access keys in frontend or CI.\n\n6. **Code review**: Catch env-var misconfigurations before merge.\n\n**Act on key revocation today.** The rest can follow, but live keys in Git are always a critical incident.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6261
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "fulltext",
+   "rep": 2,
+   "score": 0.6666666666666666,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "pre-commit-scan",
+    "whsec"
+   ],
+   "words": 216,
+   "answer": "## Immediate Actions\n\n1. **Revoke the key immediately** via your Stripe Dashboard (Developers \u2192 API Keys). Create a new one.\n2. **Scrub git history** using `git-filter-repo` or `BFG Repo-Cleaner` to remove it from all commits. Force-push to all branches/forks after sanitization.\n3. **Audit Stripe logs** (Developers \u2192 Logs) for unauthorized API calls since the commit date.\n4. **Alert your team** and anyone with repo access to do the same on their local copies.\n5. **Rotate any other secrets** that may have been exposed (webhook secrets, database credentials).\n\n## Prevention\n\n1. **Environment variables** \u2013 Always load keys from `process.env` or `.env` files (committed to `.gitignore`).\n\n2. **Pre-commit hook** \u2013 Install `pre-commit` framework with secret scanning:\n   ```yaml\n   # .pre-commit-config.yaml\n   repos:\n     - repo: https://github.com/Yelp/detect-secrets\n       rev: v1.4.0\n       hooks:\n         - id: detect-secrets\n           args: ['--baseline', '.secrets.baseline']\n   ```\n\n3. **GitHub/GitLab secret scanning** \u2013 Enable native secret detection (catches commits before merge).\n\n4. **Use restricted API keys** \u2013 In production, use Stripe-restricted keys with minimal permissions (specific endpoints, IP allowlists) instead of full `sk_live_` keys. Reserve unrestricted keys for local dev only.\n\n5. **Code review** \u2013 Catch `.env` or hardcoded keys in PR diffs.\n\n6. **Rotate regularly** \u2013 Even if not leaked, rotate keys quarterly in high-security environments.\n\nThe root cause is committing secrets at all\u2014treat API keys as passwords, never in source control.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6261
+  },
+  {
+   "task": "stripe-key-leak",
+   "cond": "fulltext",
+   "rep": 3,
+   "score": 0.8333333333333334,
+   "hit": [
+    "roll-now",
+    "restricted-keys",
+    "secret-store",
+    "pre-commit-scan",
+    "per-environment"
+   ],
+   "words": 217,
+   "answer": "## Immediate Actions\n\n1. **Revoke all exposed keys immediately** in your Stripe Dashboard \u2192 Settings \u2192 API Keys. Live keys (`sk_live_`) grant full account access; treat them as critically compromised.\n\n2. **Check commit history** for how long the keys were exposed and to whom:\n   ```bash\n   git log -p --all -S \"sk_live_\" -- .\n   ```\n\n3. **Scan for other secrets** that may have leaked:\n   ```bash\n   git-secrets --scan-history\n   # or: truffleHog, detect-secrets, gitleaks\n   ```\n\n4. **Force-push to remove** (if repo is private; coordinate with team):\n   ```bash\n   git filter-branch --tree-filter 'rm -f .env' HEAD\n   ```\n\n5. **Monitor your Stripe account** for unauthorized transactions over the exposure window. Enable Stripe webhooks and audit logs if not already done.\n\n## Prevention\n\n- **Never commit secrets.** Use `.env` (gitignored), environment variables, or secrets managers (AWS Secrets Manager, HashiCorp Vault, 1Password, etc.).\n\n- **Pre-commit hook:**\n  ```bash\n  # .husky/pre-commit\n  npx detect-secrets scan --all-files --force-add\n  ```\n\n- **GitHub/GitLab native:** Enable secret scanning (auto-detects `sk_live_`, `sk_test_`, etc.). If detected, the platform notifies Stripe directly.\n\n- **Use restricted API keys:** Grant only scopes your app needs. Create separate keys per environment and service.\n\n- **Document the rule:** Add to your onboarding guide and CI/CD that committing secrets fails the build.\n\n**For next time:** Treat any exposed key as already compromised, even if only you saw it. Rotate immediately.",
+   "skill": "skill:davila7/claude-code-templates/stripe-integration",
+   "prompt_chars": 6261
+  }
+ ]
+}

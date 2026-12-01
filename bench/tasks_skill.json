@@ -1,0 +1,45 @@
+{
+  "note": "Tasks whose good answer depends on points that a specific skill makes. Rubric items are the skill's distinctive claims, so this measures whether the playbook (or the full text) carries skill-specific knowledge to the model, not general ability. Run with --tasks bench/tasks_skill.json --conditions none,oracle,fulltext. Each item passes when ANY regex matches (case-insensitive).",
+  "tasks": [
+    {"id": "claim-fixed",
+     "oracle": "skill:obra/superpowers/verification-before-completion",
+     "prompt": "I changed the code and the tests I ran earlier passed, so I want to tell my team the bug is fixed. What exactly must I do first, and what is not sufficient evidence?",
+     "rubric": [
+       {"id": "fresh-run", "any": ["fresh", "re-?run", "run (it|them|the (full )?(test )?(command|suite)) again", "in this (message|session)", "just now"]},
+       {"id": "read-output", "any": ["exit code", "0 failures", "zero failures", "read (the )?(full |entire )?output", "failure count"]},
+       {"id": "not-previous-run", "any": ["previous run", "earlier run", "earlier (test )?result", "stale"]},
+       {"id": "should-probably", "any": ["\\bshould\\b.{0,40}(pass|work)", "probably", "seems to", "red flag"]},
+       {"id": "red-green", "any": ["red.?green", "revert(ing)? the fix", "fail(s|ed)? without the fix", "fail before"]},
+       {"id": "claim-with-evidence", "any": ["with (the )?evidence", "state .{0,30}evidence", "paste .{0,20}output", "show (the )?(actual )?output"]}]},
+    {"id": "agent-says-done",
+     "oracle": "skill:obra/superpowers/verification-before-completion",
+     "prompt": "An AI agent tells me it finished a refactor successfully. Can I trust that, and what should I check before accepting it?",
+     "rubric": [
+       {"id": "dont-trust-report", "any": ["do not trust", "don't trust", "not sufficient", "shouldn't trust", "should not trust", "verify independently", "cannot trust", "can't trust", "not enough"]},
+       {"id": "vcs-diff", "any": ["git diff", "\\bdiff\\b", "vcs", "version control"]},
+       {"id": "run-tests", "any": ["run (the )?(full |entire )?(test|tests)", "test command", "test suite"]},
+       {"id": "requirements-checklist", "any": ["line.by.line", "checklist", "each requirement", "every requirement", "requirements? (are )?met"]},
+       {"id": "build-lint-separate", "any": ["build", "lint"]},
+       {"id": "exit-code", "any": ["exit code", "exit status", "0 errors", "0 failures"]}]},
+    {"id": "stripe-checkout-fix",
+     "oracle": "skill:davila7/claude-code-templates/stripe-integration",
+     "prompt": "Our Stripe Checkout integration grants access when the customer lands on the success page, and we pass payment_method_types: ['card']. What should we change and why?",
+     "rubric": [
+       {"id": "webhook-fulfil", "any": ["webhook"]},
+       {"id": "closes-tab", "any": ["closes? the tab", "never from the success", "not (from|on|in) the success", "success page .{0,40}(unreliable|not reliable|can be skipped|may never)", "redirect .{0,40}(unreliable|not reliable)"]},
+       {"id": "async-event", "any": ["async_payment_succeeded"]},
+       {"id": "payment-status", "any": ["payment_status", "unpaid"]},
+       {"id": "dynamic-methods", "any": ["dynamic payment methods", "omit .{0,30}payment_method_types", "remove .{0,30}payment_method_types", "do not pass .{0,30}payment_method_types", "stop passing", "drop .{0,30}payment_method_types"]},
+       {"id": "id-mapping", "any": ["client_reference_id", "store .{0,40}(customer|session|subscription) id", "metadata"]}]},
+    {"id": "stripe-key-leak",
+     "oracle": "skill:davila7/claude-code-templates/stripe-integration",
+     "prompt": "We found strings starting with sk_live_ committed in our repository. What do we do right now, and how do we prevent it next time?",
+     "rubric": [
+       {"id": "roll-now", "any": ["roll", "rotate", "revoke"]},
+       {"id": "restricted-keys", "any": ["restricted", "rk_"]},
+       {"id": "secret-store", "any": ["secret (store|manager)", "vault", "key vault", "secrets manager", "platform's secret"]},
+       {"id": "pre-commit-scan", "any": ["pre-commit", "secret scan", "gitleaks", "trufflehog"]},
+       {"id": "per-environment", "any": ["per environment", "separate keys", "different keys", "test and live", "each environment"]},
+       {"id": "whsec", "any": ["whsec", "webhook (signing )?secret", "signing secret"]}]}
+  ]
+}

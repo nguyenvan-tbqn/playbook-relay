@@ -1,0 +1,114 @@
+[
+ {
+  "q": "viết test e2e cho web app",
+  "any": "e2e|playwright|webapp-testing"
+ },
+ {
+  "q": "deploy to cloud run",
+  "any": "cloud-run"
+ },
+ {
+  "q": "làm game godot",
+  "any": "godot"
+ },
+ {
+  "q": "stripe subscription billing",
+  "any": "stripe"
+ },
+ {
+  "q": "create a pdf document",
+  "any": "/pdf"
+ },
+ {
+  "q": "kubernetes troubleshooting",
+  "any": "kubernetes|k8s|kubectl"
+ },
+ {
+  "q": "terraform module best practices",
+  "any": "terraform"
+ },
+ {
+  "q": "build an mcp server",
+  "any": "mcp"
+ },
+ {
+  "q": "esp32 firmware serial debug",
+  "any": "esp32"
+ },
+ {
+  "q": "claude api prompt caching",
+  "any": "claude-api"
+ },
+ {
+  "q": "git worktree parallel branches",
+  "any": "worktree"
+ },
+ {
+  "q": "k6 load testing",
+  "any": "k6|load"
+ },
+ {
+  "q": "A pytest test passes on my laptop but fails intermittently in CI. Give me the concrete steps to find and fix the cause.",
+  "any": "flaky|ci-|debug|test"
+ },
+ {
+  "q": "Add rate limiting to my Express.js API so one client cannot overload it. Outline the implementation.",
+  "any": "rate-?limit|throttl|express|node"
+ },
+ {
+  "q": "How do I add a NOT NULL column to a 50 million row PostgreSQL table without downtime?",
+  "any": "postgres|pg-|migration|sql|database"
+ },
+ {
+  "q": "My endpoint serves files from the uploads folder using a filename from the query string. Review it for security problems.",
+  "any": "security|traversal|owasp|hardening|vuln"
+ },
+ {
+  "q": "Write a production-ready Dockerfile for a Node.js web app and explain the key choices.",
+  "any": "docker"
+ },
+ {
+  "q": "Implement a Stripe webhook endpoint in a web backend. What must it do to be correct and safe?",
+  "any": "stripe"
+ },
+ {
+  "q": "A SQL query on a large table became very slow. Give me a step-by-step method to diagnose and speed it up.",
+  "any": "sql|query|postgres|database|performance"
+ },
+ {
+  "q": "My Node.js service's memory grows steadily until it is killed. How do I find the leak?",
+  "any": "memory|leak|node|profil|heap"
+ },
+ {
+  "q": "Set up GitHub Actions CI for a Python project. Show the workflow and explain the important choices.",
+  "any": "github-actions|gha|ci-|workflow|python"
+ },
+ {
+  "q": "I fixed a bug in my code. What should I do before I tell my team it is fixed?",
+  "any": "verification|tdd|test-driven|debug|bug"
+ },
+ {
+  "q": "Can you help me deploy my React app to Vercel and set up environment variables?",
+  "any": "vercel|deploy"
+ },
+ {
+  "q": "I want to write unit tests for my Go HTTP handlers, where do I start?",
+  "any": "go|golang|test"
+ },
+ {
+  "q": "Please review this pull request for security issues and code quality.",
+  "any": "review|security"
+ },
+ {
+  "q": "How should I structure a FastAPI project with authentication and a database?",
+  "any": "fastapi"
+ },
+ {
+  "q": "ask clarifying questions before coding when requirements are ambiguous",
+  "any": "ask-first-never-assume|ask-user-questions|ask-questions-if-underspecified|first-ask|clarify|requirements-clarity"
+ },
+ {
+  "q": "interactive human-in-the-loop feedback mcp before making assumptions",
+  "any": "human-in-the-loop-mcp|human-gate|feedback-loop-mcp|ask-first-never-assume|first-ask"
+ }
+]

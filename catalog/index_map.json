@@ -1,0 +1,1805 @@
+{
+  "stats": {
+    "total_items": 15095,
+    "skills": 11818,
+    "agents": 1777,
+    "commands": 1089,
+    "rules": 411,
+    "repositories": 169,
+    "by_domain": {
+      "ai-llm-gemini": 741,
+      "backend-api-data": 1275,
+      "business-growth-agency": 849,
+      "cloud-devops-infra": 1000,
+      "embedded-iot-hardware": 33,
+      "frontend-ui-design": 813,
+      "game-dev": 402,
+      "meta-orchestration": 386,
+      "office-docs-workspace": 278,
+      "saas-integrations": 1664,
+      "science-data-quant": 367,
+      "sdlc-engineering": 5145,
+      "search-research": 149,
+      "security-audit": 1261,
+      "system-architecture": 732
+    },
+    "by_repo": {
+      "anthropics/skills": {
+        "skills": 19,
+        "agents": 3,
+        "commands": 0,
+        "rules": 0
+      },
+      "anthropics/claude-plugins-official": {
+        "skills": 62,
+        "agents": 48,
+        "commands": 33,
+        "rules": 0
+      },
+      "anthropics/knowledge-work-plugins": {
+        "skills": 252,
+        "agents": 5,
+        "commands": 15,
+        "rules": 0
+      },
+      "anthropics/claude-code": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 3,
+        "rules": 0
+      },
+      "anthropics/claude-cookbooks": {
+        "skills": 1,
+        "agents": 1,
+        "commands": 7,
+        "rules": 0
+      },
+      "google/skills": {
+        "skills": 222,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "google-gemini/gemini-skills": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "googleworkspace/cli": {
+        "skills": 95,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "firebase/agent-skills": {
+        "skills": 14,
+        "agents": 1,
+        "commands": 0,
+        "rules": 0
+      },
+      "gemini-cli-extensions/conductor": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "gemini-cli-extensions/workspace": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 4,
+        "rules": 0
+      },
+      "gemini-cli-extensions/cicd": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "gemini-cli-extensions/genkit": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "cloudflare/security-audit-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "vercel-labs/agent-skills": {
+        "skills": 9,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "vercel-labs/skills": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "obsidianmd/obsidian-skills": {
+        "skills": 7,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "openai/skills": {
+        "skills": 44,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "openai/plugins": {
+        "skills": 537,
+        "agents": 11,
+        "commands": 40,
+        "rules": 0
+      },
+      "openai/openai-agents-python": {
+        "skills": 18,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "huggingface/skills": {
+        "skills": 20,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "trailofbits/skills": {
+        "skills": 97,
+        "agents": 30,
+        "commands": 8,
+        "rules": 0
+      },
+      "remotion-dev/skills": {
+        "skills": 14,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "expo/skills": {
+        "skills": 25,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "supabase/agent-skills": {
+        "skills": 2,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "stripe/ai": {
+        "skills": 11,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "shadcn-ui/ui": {
+        "skills": 2,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "microsoft/playwright-cli": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "cloudflare/skills": {
+        "skills": 24,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "microsoft/skills": {
+        "skills": 202,
+        "agents": 6,
+        "commands": 12,
+        "rules": 0
+      },
+      "flutter/agent-plugins": {
+        "skills": 25,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "getsentry/skills": {
+        "skills": 31,
+        "agents": 2,
+        "commands": 0,
+        "rules": 0
+      },
+      "planetscale/skills": {
+        "skills": 15,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "docker/skills": {
+        "skills": 11,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "better-auth/skills": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 2,
+        "rules": 0
+      },
+      "prisma/skills": {
+        "skills": 11,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "neondatabase/agent-skills": {
+        "skills": 7,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "langchain-ai/langchain-skills": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "awslabs/agent-plugins": {
+        "skills": 34,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "hashicorp/agent-skills": {
+        "skills": 20,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "dbt-labs/dbt-agent-skills": {
+        "skills": 16,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "temporalio/skill-temporal-developer": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "temporalio/skill-temporal-ops": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "resend/resend-skills": {
+        "skills": 5,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "resend/email-best-practices": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "PostHog/skills": {
+        "skills": 291,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "github/awesome-copilot": {
+        "skills": 484,
+        "agents": 226,
+        "commands": 0,
+        "rules": 0
+      },
+      "ClickHouse/agent-skills": {
+        "skills": 11,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "grafana/skills": {
+        "skills": 53,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "mongodb/agent-skills": {
+        "skills": 9,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "redis/agent-skills": {
+        "skills": 14,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "duckdb/duckdb-skills": {
+        "skills": 9,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "WordPress/agent-skills": {
+        "skills": 20,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "browser-use/browser-use": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "upstash/context7": {
+        "skills": 3,
+        "agents": 1,
+        "commands": 1,
+        "rules": 0
+      },
+      "Orchestra-Research/AI-Research-SKILLs": {
+        "skills": 98,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "firecrawl/skills": {
+        "skills": 32,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "Integralist/agent-skills": {
+        "skills": 80,
+        "agents": 2,
+        "commands": 0,
+        "rules": 0
+      },
+      "K-Dense-AI/scientific-agent-skills": {
+        "skills": 177,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "gamedev-skills/awesome-gamedev-agent-skills": {
+        "skills": 80,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "Unity-Technologies/skills": {
+        "skills": 35,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "thedivergentai/Game-Dev-Agentic-Skills": {
+        "skills": 184,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "pbzona/godot-skills": {
+        "skills": 15,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "mattpocock/skills": {
+        "skills": 40,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "multica-ai/andrej-karpathy-skills": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "DietrichGebert/ponytail": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 6,
+        "rules": 0
+      },
+      "nextlevelbuilder/ui-ux-pro-max-skill": {
+        "skills": 7,
+        "agents": 1,
+        "commands": 2,
+        "rules": 0
+      },
+      "Graphify-Labs/graphify": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 1
+      },
+      "tt-a1i/archify": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "obra/superpowers": {
+        "skills": 15,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "affaan-m/ECC": {
+        "skills": 328,
+        "agents": 72,
+        "commands": 99,
+        "rules": 121
+      },
+      "garrytan/gstack": {
+        "skills": 63,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "JuliusBrussee/caveman": {
+        "skills": 22,
+        "agents": 3,
+        "commands": 8,
+        "rules": 0
+      },
+      "Leonxlnx/taste-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "addyosmani/agent-skills": {
+        "skills": 26,
+        "agents": 5,
+        "commands": 10,
+        "rules": 0
+      },
+      "TheGoat395/Codex-Skills": {
+        "skills": 80,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "davila7/claude-code-templates": {
+        "skills": 928,
+        "agents": 432,
+        "commands": 348,
+        "rules": 0
+      },
+      "chaterm/terminal-skills": {
+        "skills": 63,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "LukasNiessen/kubernetes-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "rovinax/embedded-skills": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "H1D/agent-skills-esp32": {
+        "skills": 2,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ml4t/skills": {
+        "skills": 61,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "JerryLiu369/awesome-quant-skills": {
+        "skills": 45,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "x-glacier/kali-pentest": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ljagiello/ctf-skills": {
+        "skills": 12,
+        "agents": 9,
+        "commands": 0,
+        "rules": 0
+      },
+      "msitarzewski/agency-agents": {
+        "skills": 0,
+        "agents": 283,
+        "commands": 0,
+        "rules": 0
+      },
+      "wshobson/agents": {
+        "skills": 185,
+        "agents": 199,
+        "commands": 103,
+        "rules": 0
+      },
+      "VoltAgent/awesome-claude-code-subagents": {
+        "skills": 0,
+        "agents": 166,
+        "commands": 0,
+        "rules": 0
+      },
+      "ComposioHQ/awesome-claude-skills": {
+        "skills": 864,
+        "agents": 0,
+        "commands": 1,
+        "rules": 0
+      },
+      "ComposioHQ/awesome-codex-skills": {
+        "skills": 880,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "sickn33/agentic-awesome-skills": {
+        "skills": 3176,
+        "agents": 0,
+        "commands": 98,
+        "rules": 0
+      },
+      "VoltAgent/awesome-agent-skills": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "hesreallyhim/awesome-claude-code": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "PatrickJS/awesome-cursorrules": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 257
+      },
+      "thedotmack/claude-mem": {
+        "skills": 29,
+        "agents": 0,
+        "commands": 1,
+        "rules": 0
+      },
+      "cheaper-inference/OmniRoute": {
+        "skills": 46,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "rtk-ai/rtk": {
+        "skills": 12,
+        "agents": 6,
+        "commands": 17,
+        "rules": 3
+      },
+      "headroomlabs-ai/headroom": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "colbymchenry/codegraph": {
+        "skills": 2,
+        "agents": 0,
+        "commands": 0,
+        "rules": 1
+      },
+      "mksglu/context-mode": {
+        "skills": 3,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "oraios/serena": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "tobi/qmd": {
+        "skills": 2,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "yamadashy/repomix": {
+        "skills": 1,
+        "agents": 8,
+        "commands": 13,
+        "rules": 1
+      },
+      "toon-format/toon": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "openai/tiktoken": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ryoppippi/ccusage": {
+        "skills": 19,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "muratcankoylan/Agent-Skills-for-Context-Engineering": {
+        "skills": 20,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ast-grep/ast-grep": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "coderamp-labs/gitingest": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "microsoft/LLMLingua": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "junhoyeo/tokscale": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "alexgreensh/token-optimizer": {
+        "skills": 5,
+        "agents": 0,
+        "commands": 5,
+        "rules": 0
+      },
+      "rohitg00/pro-workflow": {
+        "skills": 41,
+        "agents": 8,
+        "commands": 23,
+        "rules": 12
+      },
+      "jgravelle/jcodemunch-mcp": {
+        "skills": 10,
+        "agents": 2,
+        "commands": 7,
+        "rules": 0
+      },
+      "AgentOps-AI/tokencost": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "NeoLabHQ/context-engineering-kit": {
+        "skills": 68,
+        "agents": 21,
+        "commands": 1,
+        "rules": 12
+      },
+      "ojuschugh1/sqz": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ooples/token-optimizer-mcp": {
+        "skills": 1,
+        "agents": 1,
+        "commands": 0,
+        "rules": 1
+      },
+      "snchimata/tokenfold": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ppgranger/token-saver": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 1,
+        "rules": 0
+      },
+      "aquasecurity/trivy": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "gitleaks/gitleaks": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "alirezarezvani/claude-skills": {
+        "skills": 433,
+        "agents": 137,
+        "commands": 187,
+        "rules": 0
+      },
+      "qodo-ai/pr-agent": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "bridgecrewio/checkov": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "schemathesis/schemathesis": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "addyosmani/web-quality-skills": {
+        "skills": 6,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "kyy-logs/code-review-gate-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "OneWave-AI/claude-skills": {
+        "skills": 230,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "SonarSource/sonarqube-agent-plugins": {
+        "skills": 13,
+        "agents": 1,
+        "commands": 0,
+        "rules": 1
+      },
+      "semgrep/skills": {
+        "skills": 3,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "fugazi/test-automation-skills-agents": {
+        "skills": 11,
+        "agents": 7,
+        "commands": 0,
+        "rules": 0
+      },
+      "coderabbitai/skills": {
+        "skills": 5,
+        "agents": 2,
+        "commands": 2,
+        "rules": 0
+      },
+      "petrkindlmann/qa-skills": {
+        "skills": 50,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "JeremyMorgan/code-review-skills": {
+        "skills": 22,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "paulip114/sre-practice-skills": {
+        "skills": 8,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "lc-d/deep-a11y-web-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "voidmatcha/e2e-skills": {
+        "skills": 3,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "awesome-skills/code-review-skill": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "Zane456/skill-checkup": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "testland/qa": {
+        "skills": 329,
+        "agents": 73,
+        "commands": 0,
+        "rules": 0
+      },
+      "github/spec-kit": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 30,
+        "rules": 0
+      },
+      "Fission-AI/OpenSpec": {
+        "skills": 13,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "bmad-code-org/BMAD-METHOD": {
+        "skills": 31,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "danielmiessler/fabric": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "linshenkx/prompt-optimizer": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "anthropics/prompt-eng-interactive-tutorial": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "stanfordnlp/dspy": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "google-labs-code/stitch-skills": {
+        "skills": 16,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "langgptai/LangGPT": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "severity1/claude-code-prompt-improver": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "meta-llama/prompt-ops": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "SalesforceAIResearch/promptomatix": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "ndpvt-web/prompt-improver": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "0-to-1-Labs/claude-code-prompt-optimizer": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "f/prompts.chat": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 2,
+        "rules": 0
+      },
+      "humanlayer/humanlayer": {
+        "skills": 29,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "humanlayer/skills": {
+        "skills": 7,
+        "agents": 5,
+        "commands": 0,
+        "rules": 0
+      },
+      "Minidoracat/mcp-feedback-enhanced": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "noopstudios/interactive-feedback-mcp": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "KOBA789/human-in-the-loop": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "GongRzhe/Human-In-the-Loop-MCP-Server": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "Masony817/ask-human-mcp": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "paulp-o/ask-user-questions-mcp": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "mrexodia/user-feedback-mcp": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "tuandinh-org/feedback-loop-mcp": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "rules": 1
+      },
+      "reskywtf/cursor-karpathy-guidelines": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "buildmoonshot/skillpacks": {
+        "skills": 21,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "nashesc/careful-coding": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "hub/token-suite": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      }
+    }
+  },
+  "packs": {
+    "core-lean": {
+      "name": "Core Ultra-Lean (Token-Optimal Default)",
+      "count": 15
+    }
+  },
+  "domains": {
+    "search-research": {
+      "label": "Search, Web Scraping, Deep Research & Tech Discovery",
+      "count": 149,
+      "top_skills": [
+        {
+          "id": "skill:browser-use/browser-use/browser-use",
+          "path": "sources/search-research/browser-use-skills/skills/browser-use/SKILL.md",
+          "stars": 122443
+        },
+        {
+          "id": "skill:browser-use/browser-use/cloud",
+          "path": "sources/search-research/browser-use-skills/skills/cloud/SKILL.md",
+          "stars": 122443
+        },
+        {
+          "id": "skill:browser-use/browser-use/open-source",
+          "path": "sources/search-research/browser-use-skills/skills/open-source/SKILL.md",
+          "stars": 122443
+        },
+        {
+          "id": "skill:browser-use/browser-use/qa",
+          "path": "sources/search-research/browser-use-skills/skills/qa/SKILL.md",
+          "stars": 122443
+        },
+        {
+          "id": "skill:browser-use/browser-use/remote-browser",
+          "path": "sources/search-research/browser-use-skills/skills/remote-browser/SKILL.md",
+          "stars": 122443
+        },
+        {
+          "id": "skill:browser-use/browser-use/x402",
+          "path": "sources/search-research/browser-use-skills/skills/x402/SKILL.md",
+          "stars": 122443
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:upstash/context7/docs-researcher",
+          "path": "sources/search-research/context7-skills/plugins/cursor/context7/agents/docs-researcher.md",
+          "stars": 65715
+        },
+        {
+          "id": "agent:github/awesome-copilot/context7.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/context7.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:affaan-m/ecc/docs-lookup",
+          "path": "sources/top-frameworks/ecc/agents/docs-lookup.md",
+          "stars": 313858
+        }
+      ]
+    },
+    "system-architecture": {
+      "label": "System Design, Architecture, Upgrades & Migrations",
+      "count": 732,
+      "top_skills": [
+        {
+          "id": "skill:shadcn-ui/ui/migrate-radix-to-base",
+          "path": "sources/official-tech/shadcn-ui-skills/skills/migrate-radix-to-base/SKILL.md",
+          "stars": 129580
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/hook-development",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/plugin-dev/skills/hook-development/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/plugin-structure",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/plugin-dev/skills/plugin-structure/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/acquire-codebase-knowledge",
+          "path": "sources/official-tech/github-awesome-copilot/skills/acquire-codebase-knowledge/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/agent-architecture",
+          "path": "sources/official-tech/github-awesome-copilot/skills/agent-architecture/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/architecture-blueprint-generator",
+          "path": "sources/official-tech/github-awesome-copilot/skills/architecture-blueprint-generator/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/claude-plugins-official/architecture-critic",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/code-modernization/agents/architecture-critic.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/business-rules-extractor",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/code-modernization/agents/business-rules-extractor.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/code-explorer",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/feature-dev/agents/code-explorer.md",
+          "stars": 48825
+        }
+      ]
+    },
+    "science-data-quant": {
+      "label": "Science, Bioinformatics, Analytics & Quant Finance",
+      "count": 367,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/knowledge-work-plugins/nextflow-development",
+          "path": "sources/official-anthropic/knowledge-work-plugins/bio-research/skills/nextflow-development/SKILL.md",
+          "stars": 37437
+        },
+        {
+          "id": "skill:anthropics/knowledge-work-plugins/scientific-problem-selection",
+          "path": "sources/official-anthropic/knowledge-work-plugins/bio-research/skills/scientific-problem-selection/SKILL.md",
+          "stars": 37437
+        },
+        {
+          "id": "skill:openai/skills/define-goal",
+          "path": "sources/official-openai/openai-skills/skills/.curated/define-goal/SKILL.md",
+          "stars": 29246
+        },
+        {
+          "id": "skill:openai/plugins/alphafold-skill",
+          "path": "sources/official-openai/openai-plugins/plugins/life-science-research/skills/alphafold-skill/SKILL.md",
+          "stars": 8479
+        },
+        {
+          "id": "skill:openai/plugins/boltz-protein-design",
+          "path": "sources/official-openai/openai-plugins/plugins/boltz-api-cli/skills/boltz-protein-design/SKILL.md",
+          "stars": 8479
+        },
+        {
+          "id": "skill:openai/plugins/boltz-protein-screen",
+          "path": "sources/official-openai/openai-plugins/plugins/boltz-api-cli/skills/boltz-protein-screen/SKILL.md",
+          "stars": 8479
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/claude-plugins-official/type-design-analyzer",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/pr-review-toolkit/agents/type-design-analyzer.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:github/awesome-copilot/scientific-paper-research.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/scientific-paper-research.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/academic-statistician",
+          "path": "sources/top-agents/agency-agents/academic/academic-statistician.md",
+          "stars": 172384
+        }
+      ]
+    },
+    "ai-llm-gemini": {
+      "label": "AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering",
+      "count": 741,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/skills/claude-api",
+          "path": "sources/official-anthropic/skills/skills/claude-api/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/mcp-builder",
+          "path": "sources/official-anthropic/skills/skills/mcp-builder/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/build-mcp-app",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcp-app/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/build-mcp-server",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcp-server/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/maturity",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/champion-kit/skills/maturity/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/agentic-eval",
+          "path": "sources/official-tech/github-awesome-copilot/skills/agentic-eval/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:github/awesome-copilot/prompt-builder.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/prompt-builder.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/prompt-engineer.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/prompt-engineer.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/research-harness-engineer.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/research-harness-engineer.agent.md",
+          "stars": 41717
+        }
+      ]
+    },
+    "frontend-ui-design": {
+      "label": "Frontend, UI/UX, WordPress, Mobile & Video",
+      "count": 813,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/skills/frontend-design",
+          "path": "sources/official-anthropic/skills/skills/frontend-design/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/slack-gif-creator",
+          "path": "sources/official-anthropic/skills/skills/slack-gif-creator/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/web-artifacts-builder",
+          "path": "sources/official-anthropic/skills/skills/web-artifacts-builder/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/frontend-design",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/frontend-design/skills/frontend-design/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/code-exemplars-blueprint-generator",
+          "path": "sources/official-tech/github-awesome-copilot/skills/code-exemplars-blueprint-generator/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/folder-structure-blueprint-generator",
+          "path": "sources/official-tech/github-awesome-copilot/skills/folder-structure-blueprint-generator/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:github/awesome-copilot/accessibility-runtime-tester.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/accessibility-runtime-tester.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/accessibility.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/accessibility.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/aem-frontend-specialist.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/aem-frontend-specialist.agent.md",
+          "stars": 41717
+        }
+      ]
+    },
+    "backend-api-data": {
+      "label": "Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB)",
+      "count": 1275,
+      "top_skills": [
+        {
+          "id": "skill:obsidianmd/obsidian-skills/obsidian-bases",
+          "path": "sources/official-tech/obsidian-skills/plugins/obsidian/skills/obsidian-bases/SKILL.md",
+          "stars": 55417
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/build-mcpb",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/mcp-server-dev/skills/build-mcpb/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/custom-connector",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-for-manufacturing/skills/custom-connector/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/receipts",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/receipts/skills/receipts/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/api-breaking-change-detector",
+          "path": "sources/official-tech/github-awesome-copilot/skills/api-breaking-change-detector/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/arize-annotation",
+          "path": "sources/official-tech/github-awesome-copilot/skills/arize-annotation/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/claude-plugins-official/agent-sdk-verifier-py",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/agent-sdk-dev/agents/agent-sdk-verifier-py.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/agent-sdk-verifier-ts",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/agent-sdk-dev/agents/agent-sdk-verifier-ts.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/plugins-pr-review-toolkit-agents-code-simplifier",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/pr-review-toolkit/agents/code-simplifier.md",
+          "stars": 48825
+        }
+      ]
+    },
+    "cloud-devops-infra": {
+      "label": "Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform",
+      "count": 1000,
+      "top_skills": [
+        {
+          "id": "skill:github/awesome-copilot/appinsights-instrumentation",
+          "path": "sources/official-tech/github-awesome-copilot/skills/appinsights-instrumentation/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/arch-linux-triage",
+          "path": "sources/official-tech/github-awesome-copilot/skills/arch-linux-triage/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/arduino-azure-iot-edge-integration",
+          "path": "sources/official-tech/github-awesome-copilot/skills/arduino-azure-iot-edge-integration/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/aws-cloudwatch-investigation",
+          "path": "sources/official-tech/github-awesome-copilot/skills/aws-cloudwatch-investigation/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/aws-cost-optimize",
+          "path": "sources/official-tech/github-awesome-copilot/skills/aws-cost-optimize/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/aws-resource-health-diagnose",
+          "path": "sources/official-tech/github-awesome-copilot/skills/aws-resource-health-diagnose/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:github/awesome-copilot/arch-linux-expert.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/arch-linux-expert.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/aws-cloud-expert.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/aws-cloud-expert.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/aws-incident-triage.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/aws-incident-triage.agent.md",
+          "stars": 41717
+        }
+      ]
+    },
+    "embedded-iot-hardware": {
+      "label": "Embedded Firmware (STM32, ESP32, RTOS) & IoT Hardware",
+      "count": 33,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/claude-plugins-official/m5-onboard",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/cwc-makers/skills/m5-onboard/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:alirezarezvani/claude-skills/cra-readiness",
+          "path": "sources/review-qa-checks/alirezarezvani-claude-skills/ra-qm-team/cra-readiness/skills/cra-readiness/SKILL.md",
+          "stars": 30727
+        },
+        {
+          "id": "skill:alirezarezvani/claude-skills/ra-qm-team-skills-cra-readiness",
+          "path": "sources/review-qa-checks/alirezarezvani-claude-skills/ra-qm-team/skills/cra-readiness/SKILL.md",
+          "stars": 30727
+        },
+        {
+          "id": "skill:alirezarezvani/claude-skills/embedded-iot-mentor",
+          "path": "sources/review-qa-checks/alirezarezvani-claude-skills/engineering-team/skills/embedded-iot-mentor/SKILL.md",
+          "stars": 30727
+        },
+        {
+          "id": "skill:rovinax/embedded-skills/embedded-architecture",
+          "path": "sources/specialized-domains/embedded-skills/skills/embedded-architecture/SKILL.md",
+          "stars": 22
+        },
+        {
+          "id": "skill:rovinax/embedded-skills/embedded-cstyle",
+          "path": "sources/specialized-domains/embedded-skills/skills/embedded-cstyle/SKILL.md",
+          "stars": 22
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:msitarzewski/agency-agents/engineering-embedded-firmware-engineer",
+          "path": "sources/top-agents/agency-agents/engineering/engineering-embedded-firmware-engineer.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/engineering-iot-fleet-engineer",
+          "path": "sources/top-agents/agency-agents/engineering/engineering-iot-fleet-engineer.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:wshobson/agents/arm-cortex-expert",
+          "path": "sources/top-agents/wshobson-agents/plugins/arm-cortex-microcontrollers/agents/arm-cortex-expert.md",
+          "stars": 43095
+        }
+      ]
+    },
+    "game-dev": {
+      "label": "Game Development (Unity, Godot, Unreal, Three.js, Phaser)",
+      "count": 402,
+      "top_skills": [
+        {
+          "id": "skill:github/awesome-copilot/slang-shader-engineer",
+          "path": "sources/official-tech/github-awesome-copilot/skills/slang-shader-engineer/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:anthropics/knowledge-work-plugins/zoom-meeting-sdk-unreal",
+          "path": "sources/official-anthropic/knowledge-work-plugins/partner-built/zoom-plugin/skills/meeting-sdk/unreal/SKILL.md",
+          "stars": 37437
+        },
+        {
+          "id": "skill:anthropics/knowledge-work-plugins/zoom-video-sdk-unity",
+          "path": "sources/official-anthropic/knowledge-work-plugins/partner-built/zoom-plugin/skills/video-sdk/unity/SKILL.md",
+          "stars": 37437
+        },
+        {
+          "id": "skill:openai/plugins/phaser-2d-game",
+          "path": "sources/official-openai/openai-plugins/plugins/game-studio/skills/phaser-2d-game/SKILL.md",
+          "stars": 8479
+        },
+        {
+          "id": "skill:openai/plugins/three-webgl-game",
+          "path": "sources/official-openai/openai-plugins/plugins/game-studio/skills/three-webgl-game/SKILL.md",
+          "stars": 8479
+        },
+        {
+          "id": "skill:openai/plugins/threejs-data-visualization",
+          "path": "sources/official-openai/openai-plugins/plugins/build-web-data-visualization/skills/threejs-data-visualization/SKILL.md",
+          "stars": 8479
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:msitarzewski/agency-agents/blender-addon-engineer",
+          "path": "sources/top-agents/agency-agents/game-development/blender/blender-addon-engineer.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/economy-designer",
+          "path": "sources/top-agents/agency-agents/game-development/economy-designer.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/engineering-senior-developer",
+          "path": "sources/top-agents/agency-agents/engineering/engineering-senior-developer.md",
+          "stars": 172384
+        }
+      ]
+    },
+    "security-audit": {
+      "label": "Security Auditing, Pentest/CTF Labs & Guardrails",
+      "count": 1261,
+      "top_skills": [
+        {
+          "id": "skill:cloudflare/security-audit-skill/security-audit",
+          "path": "sources/official-tech/cloudflare-security-audit/skills/security-audit/SKILL.md",
+          "stars": 80776
+        },
+        {
+          "id": "skill:anthropics/claude-cookbooks/cookbook-audit",
+          "path": "sources/official-anthropic/claude-cookbooks/.claude/skills/cookbook-audit/SKILL.md",
+          "stars": 55477
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/attack-surface-analysis",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/skills/attack-surface-analysis/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/ci-review",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/skills/ci-review/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/claude-md-improver",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-md-management/skills/claude-md-improver/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/claude-security",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/skills/claude-security/SKILL.md",
+          "stars": 48825
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/claude-plugins-official/attack-surface-redactor",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/agents/attack-surface-redactor.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/attack-surface-stage",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/agents/attack-surface-stage.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/attack-surface-verifier",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-security/agents/attack-surface-verifier.md",
+          "stars": 48825
+        }
+      ]
+    },
+    "sdlc-engineering": {
+      "label": "SDLC, Code Review, QA Testing, System Checks & Debugging",
+      "count": 5145,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/skills/academy-guide",
+          "path": "sources/official-anthropic/skills/skills/academy-guide/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/algorithmic-art",
+          "path": "sources/official-anthropic/skills/skills/algorithmic-art/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/brand-guidelines",
+          "path": "sources/official-anthropic/skills/skills/brand-guidelines/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/discernment-nudge",
+          "path": "sources/official-anthropic/skills/skills/discernment-nudge/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/internal-comms",
+          "path": "sources/official-anthropic/skills/skills/internal-comms/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/theme-factory",
+          "path": "sources/official-anthropic/skills/skills/theme-factory/SKILL.md",
+          "stars": 202914
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/claude-cookbooks/code-reviewer",
+          "path": "sources/official-anthropic/claude-cookbooks/.claude/agents/code-reviewer.md",
+          "stars": 55477
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/agent-creator",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/plugin-dev/agents/agent-creator.md",
+          "stars": 48825
+        },
+        {
+          "id": "agent:anthropics/claude-plugins-official/code-architect",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/feature-dev/agents/code-architect.md",
+          "stars": 48825
+        }
+      ]
+    },
+    "office-docs-workspace": {
+      "label": "Office Documents & Google Workspace",
+      "count": 278,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/skills/canvas-design",
+          "path": "sources/official-anthropic/skills/skills/canvas-design/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/doc-coauthoring",
+          "path": "sources/official-anthropic/skills/skills/doc-coauthoring/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/docx",
+          "path": "sources/official-anthropic/skills/skills/docx/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/pdf",
+          "path": "sources/official-anthropic/skills/skills/pdf/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/pptx",
+          "path": "sources/official-anthropic/skills/skills/pptx/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/skills/xlsx",
+          "path": "sources/official-anthropic/skills/skills/xlsx/SKILL.md",
+          "stars": 202914
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:msitarzewski/agency-agents/engineering-feishu-integration-developer",
+          "path": "sources/top-agents/agency-agents/engineering/engineering-feishu-integration-developer.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/engineering-pdf-engine-architect",
+          "path": "sources/top-agents/agency-agents/engineering/engineering-pdf-engine-architect.md",
+          "stars": 172384
+        },
+        {
+          "id": "agent:msitarzewski/agency-agents/specialized-document-generator",
+          "path": "sources/top-agents/agency-agents/specialized/specialized-document-generator.md",
+          "stars": 172384
+        }
+      ]
+    },
+    "business-growth-agency": {
+      "label": "Business, Product, Marketing, Analytics & Finance",
+      "count": 849,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/claude-plugins-official/data-consolidate",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-for-manufacturing/skills/data-consolidate/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/brag-sheet",
+          "path": "sources/official-tech/github-awesome-copilot/skills/brag-sheet/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/breakdown-feature-prd",
+          "path": "sources/official-tech/github-awesome-copilot/skills/breakdown-feature-prd/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/competitor-ad-intelligence",
+          "path": "sources/official-tech/github-awesome-copilot/skills/competitor-ad-intelligence/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/gtm-0-to-1-launch",
+          "path": "sources/official-tech/github-awesome-copilot/skills/gtm-0-to-1-launch/SKILL.md",
+          "stars": 41717
+        },
+        {
+          "id": "skill:github/awesome-copilot/gtm-product-led-growth",
+          "path": "sources/official-tech/github-awesome-copilot/skills/gtm-product-led-growth/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:github/awesome-copilot/new-relic-finops.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/new-relic-finops.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/prd.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/prd.agent.md",
+          "stars": 41717
+        },
+        {
+          "id": "agent:github/awesome-copilot/search-ai-optimization-expert.agent",
+          "path": "sources/official-tech/github-awesome-copilot/agents/search-ai-optimization-expert.agent.md",
+          "stars": 41717
+        }
+      ]
+    },
+    "saas-integrations": {
+      "label": "SaaS Connectors & App Automation",
+      "count": 1664,
+      "top_skills": [],
+      "top_agents": []
+    },
+    "meta-orchestration": {
+      "label": "Token Optimization, Context Engineering & Multi-Agent",
+      "count": 386,
+      "top_skills": [
+        {
+          "id": "skill:anthropics/skills/skill-creator",
+          "path": "sources/official-anthropic/skills/skills/skill-creator/SKILL.md",
+          "stars": 202914
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/agent-development",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/plugin-dev/skills/agent-development/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/claude-automation-recommender",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/session-report",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/session-report/skills/session-report/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:anthropics/claude-plugins-official/skill-creator",
+          "path": "sources/official-anthropic/claude-plugins-official/plugins/skill-creator/skills/skill-creator/SKILL.md",
+          "stars": 48825
+        },
+        {
+          "id": "skill:github/awesome-copilot/microsoft-skill-creator",
+          "path": "sources/official-tech/github-awesome-copilot/skills/microsoft-skill-creator/SKILL.md",
+          "stars": 41717
+        }
+      ],
+      "top_agents": [
+        {
+          "id": "agent:anthropics/skills/analyzer",
+          "path": "sources/official-anthropic/skills/skills/skill-creator/agents/analyzer.md",
+          "stars": 202914
+        },
+        {
+          "id": "agent:anthropics/skills/comparator",
+          "path": "sources/official-anthropic/skills/skills/skill-creator/agents/comparator.md",
+          "stars": 202914
+        },
+        {
+          "id": "agent:anthropics/skills/grader",
+          "path": "sources/official-anthropic/skills/skills/skill-creator/agents/grader.md",
+          "stars": 202914
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,645 @@
+{
+ "note": "Rubrics were written from general engineering knowledge before any playbook was generated. Each item passes when ANY of its regexes matches the answer (case-insensitive). 'oracle' is a skill picked by hand as the best available match, used to separate retrieval quality from playbook value. 'acceptable' is a regex over skill ids that a human judged to be a fitting skill, used by retrieval.py.",
+ "tasks": [
+  {
+   "id": "flaky-ci-test",
+   "prompt": "A pytest test passes on my laptop but fails intermittently in CI. Give me the concrete steps to find and fix the cause.",
+   "rubric": [
+    {
+     "id": "repeat",
+     "any": [
+      "repeat",
+      "loop",
+      "rerun",
+      "re-run",
+      "many times",
+      "--count",
+      "reproduce"
+     ]
+    },
+    {
+     "id": "isolate",
+     "any": [
+      "isolat",
+      "run (it )?alone",
+      "single test",
+      "-k "
+     ]
+    },
+    {
+     "id": "order-state",
+     "any": [
+      "order",
+      "shared state",
+      "global",
+      "random"
+     ]
+    },
+    {
+     "id": "timing",
+     "any": [
+      "timing",
+      "race",
+      "sleep",
+      "async",
+      "timeout",
+      "wait"
+     ]
+    },
+    {
+     "id": "env-diff",
+     "any": [
+      "environment",
+      "env var",
+      "version",
+      "dependenc",
+      "timezone",
+      "cpu"
+     ]
+    },
+    {
+     "id": "root-cause",
+     "any": [
+      "root cause",
+      "not (just )?(add|use) (a )?retr",
+      "instead of retr",
+      "avoid retr"
+     ]
+    }
+   ],
+   "oracle": "cmd:davila7/claude-code-templates/flaky-test-triage",
+   "acceptable": "flaky|fix-ci|diagnose-ci|ci-fail|test-debug|systematic-debugging|pytest",
+   "keywords": "flaky pytest test ci intermittent"
+  },
+  {
+   "id": "express-rate-limit",
+   "prompt": "Add rate limiting to my Express.js API so one client cannot overload it. Outline the implementation.",
+   "rubric": [
+    {
+     "id": "client-key",
+     "any": [
+      "api key",
+      "user id",
+      "per.client",
+      "client id",
+      "by ip",
+      "per ip",
+      "ip address"
+     ]
+    },
+    {
+     "id": "429",
+     "any": [
+      "429",
+      "too many requests"
+     ]
+    },
+    {
+     "id": "retry-after",
+     "any": [
+      "retry-after"
+     ]
+    },
+    {
+     "id": "shared-store",
+     "any": [
+      "redis",
+      "shared store",
+      "multiple instances",
+      "across instances",
+      "distributed"
+     ]
+    },
+    {
+     "id": "proxy",
+     "any": [
+      "trust proxy",
+      "x-forwarded-for",
+      "behind a proxy",
+      "behind a load balancer"
+     ]
+    },
+    {
+     "id": "test",
+     "any": [
+      "test"
+     ]
+    }
+   ],
+   "oracle": "cmd:davila7/claude-code-templates/setup-rate-limiting",
+   "acceptable": "rate-?limit|throttl",
+   "keywords": "express rate limiting api"
+  },
+  {
+   "id": "pg-not-null-migration",
+   "prompt": "How do I add a NOT NULL column to a 50 million row PostgreSQL table without downtime?",
+   "rubric": [
+    {
+     "id": "nullable-first",
+     "any": [
+      "nullable",
+      "add (the )?column .*null",
+      "without (the )?not null"
+     ]
+    },
+    {
+     "id": "batch-backfill",
+     "any": [
+      "batch",
+      "chunk",
+      "backfill"
+     ]
+    },
+    {
+     "id": "not-valid",
+     "any": [
+      "not valid",
+      "validate constraint"
+     ]
+    },
+    {
+     "id": "lock-timeout",
+     "any": [
+      "lock_timeout",
+      "lock timeout",
+      "short lock",
+      "access exclusive"
+     ]
+    },
+    {
+     "id": "rollback",
+     "any": [
+      "rollback",
+      "roll back",
+      "revert",
+      "reversible"
+     ]
+    },
+    {
+     "id": "set-not-null",
+     "any": [
+      "set not null"
+     ]
+    }
+   ],
+   "oracle": "skill:affaan-m/ecc/database-migrations",
+   "acceptable": "(database|sql|schema|db)-migration|postgres|zero-downtime",
+   "keywords": "postgresql add not null column migration zero downtime"
+  },
+  {
+   "id": "download-path-traversal",
+   "prompt": "My endpoint serves files from ./uploads using a filename taken from the query string. Review this design for security problems and say how to fix it.",
+   "rubric": [
+    {
+     "id": "traversal",
+     "any": [
+      "traversal",
+      "\\.\\./",
+      "dot-dot",
+      "directory escape"
+     ]
+    },
+    {
+     "id": "resolve-prefix",
+     "any": [
+      "resolve",
+      "realpath",
+      "canonical",
+      "normali[sz]e",
+      "startswith",
+      "is_relative_to",
+      "within the (uploads|base)"
+     ]
+    },
+    {
+     "id": "allowlist",
+     "any": [
+      "allowlist",
+      "whitelist",
+      "random id",
+      "uuid",
+      "opaque id",
+      "map(ping)? .*id"
+     ]
+    },
+    {
+     "id": "auth",
+     "any": [
+      "authori[sz]",
+      "authenticat",
+      "access control",
+      "permission",
+      "ownership"
+     ]
+    },
+    {
+     "id": "content-type",
+     "any": [
+      "content-type",
+      "content-disposition",
+      "nosniff",
+      "mime"
+     ]
+    },
+    {
+     "id": "symlink-null",
+     "any": [
+      "symlink",
+      "null byte",
+      "\\\\x00",
+      "%00",
+      "url.?encod"
+     ]
+    }
+   ],
+   "oracle": "skill:sickn33/agentic-awesome-skills/file-path-traversal",
+   "acceptable": "traversal|path-?security|file-?upload|owasp|secure-file|security-review|vuln",
+   "keywords": "path traversal file download security"
+  },
+  {
+   "id": "dockerfile-node-prod",
+   "prompt": "Write a production-ready Dockerfile for a Node.js web app and explain the key choices.",
+   "rubric": [
+    {
+     "id": "multi-stage",
+     "any": [
+      "multi-stage",
+      "multistage",
+      "as build",
+      "as builder",
+      "from .* as "
+     ]
+    },
+    {
+     "id": "non-root",
+     "any": [
+      "non-root",
+      "user node",
+      "\\buser \\w+",
+      "unprivileged"
+     ]
+    },
+    {
+     "id": "npm-ci",
+     "any": [
+      "npm ci",
+      "--omit=dev",
+      "--production",
+      "pnpm install --frozen",
+      "yarn install --frozen"
+     ]
+    },
+    {
+     "id": "dockerignore",
+     "any": [
+      "dockerignore"
+     ]
+    },
+    {
+     "id": "pin-base",
+     "any": [
+      "alpine",
+      "slim",
+      "pin",
+      "digest",
+      "@sha256"
+     ]
+    },
+    {
+     "id": "healthcheck",
+     "any": [
+      "healthcheck",
+      "health check",
+      "signal",
+      "sigterm",
+      "tini",
+      "dumb-init"
+     ]
+    }
+   ],
+   "oracle": "skill:github/awesome-copilot/multi-stage-dockerfile",
+   "acceptable": "docker",
+   "keywords": "dockerfile nodejs production multi-stage"
+  },
+  {
+   "id": "stripe-webhooks",
+   "prompt": "Implement a Stripe webhook endpoint in a web backend. What must it do to be correct and safe?",
+   "rubric": [
+    {
+     "id": "signature",
+     "any": [
+      "signature",
+      "stripe-signature",
+      "constructevent",
+      "construct_event"
+     ]
+    },
+    {
+     "id": "raw-body",
+     "any": [
+      "raw body",
+      "raw request",
+      "unparsed",
+      "bodyparser.raw",
+      "express.raw"
+     ]
+    },
+    {
+     "id": "idempotent",
+     "any": [
+      "idempoten",
+      "duplicate",
+      "event id",
+      "already processed",
+      "dedup"
+     ]
+    },
+    {
+     "id": "fast-2xx",
+     "any": [
+      "2xx",
+      "200",
+      "quickly",
+      "acknowledge",
+      "queue",
+      "async(hronous)?ly",
+      "background"
+     ]
+    },
+    {
+     "id": "retries",
+     "any": [
+      "retr",
+      "redeliver",
+      "resend"
+     ]
+    },
+    {
+     "id": "secret",
+     "any": [
+      "webhook secret",
+      "signing secret",
+      "whsec",
+      "environment variable",
+      "secret key"
+     ]
+    }
+   ],
+   "oracle": "skill:davila7/claude-code-templates/stripe-integration",
+   "acceptable": "stripe(?!-directory)",
+   "keywords": "stripe webhook signature"
+  },
+  {
+   "id": "slow-sql-query",
+   "prompt": "A SQL query on a large table became very slow. Give me a step-by-step method to diagnose and speed it up.",
+   "rubric": [
+    {
+     "id": "explain",
+     "any": [
+      "explain"
+     ]
+    },
+    {
+     "id": "index",
+     "any": [
+      "index"
+     ]
+    },
+    {
+     "id": "scan",
+     "any": [
+      "seq scan",
+      "sequential scan",
+      "full table scan",
+      "full scan",
+      "table scan"
+     ]
+    },
+    {
+     "id": "select-star",
+     "any": [
+      "select \\*",
+      "only the (needed )?columns",
+      "fewer columns",
+      "limit"
+     ]
+    },
+    {
+     "id": "stats",
+     "any": [
+      "statistic",
+      "analyze",
+      "vacuum",
+      "cardinality"
+     ]
+    },
+    {
+     "id": "measure",
+     "any": [
+      "measure",
+      "benchmark",
+      "before and after",
+      "compare",
+      "baseline",
+      "re-?run"
+     ]
+    }
+   ],
+   "oracle": "skill:github/awesome-copilot/sql-optimization",
+   "acceptable": "sql-optimi|query-optimi|postgresql-optim|slow-quer|explain|database-optim",
+   "keywords": "slow sql query optimization"
+  },
+  {
+   "id": "node-memory-leak",
+   "prompt": "My Node.js service's memory grows steadily until it is killed. How do I find the leak?",
+   "rubric": [
+    {
+     "id": "heap-snapshot",
+     "any": [
+      "heap snapshot",
+      "heapdump",
+      "heap dump",
+      "--inspect",
+      "chrome devtools",
+      "memlab",
+      "v8.writeheapsnapshot"
+     ]
+    },
+    {
+     "id": "compare",
+     "any": [
+      "compare",
+      "diff",
+      "two snapshots",
+      "three snapshot",
+      "between snapshots"
+     ]
+    },
+    {
+     "id": "usual-suspects",
+     "any": [
+      "event listener",
+      "closure",
+      "global",
+      "cache",
+      "timer",
+      "setinterval",
+      "unbounded"
+     ]
+    },
+    {
+     "id": "monitor",
+     "any": [
+      "process.memoryusage",
+      "rss",
+      "heapused",
+      "metrics",
+      "monitor"
+     ]
+    },
+    {
+     "id": "gc",
+     "any": [
+      "garbage collect",
+      "--expose-gc",
+      "gc"
+     ]
+    },
+    {
+     "id": "reproduce",
+     "any": [
+      "reproduce",
+      "load test",
+      "staging",
+      "under load"
+     ]
+    }
+   ],
+   "oracle": "cmd:davila7/claude-code-templates/optimize-memory-usage",
+   "acceptable": "memory|leak|heap|profil",
+   "keywords": "nodejs memory leak heap"
+  },
+  {
+   "id": "gha-python-ci",
+   "prompt": "Set up GitHub Actions CI for a Python project. Show the workflow and explain the important choices.",
+   "rubric": [
+    {
+     "id": "matrix",
+     "any": [
+      "matrix"
+     ]
+    },
+    {
+     "id": "cache",
+     "any": [
+      "cache"
+     ]
+    },
+    {
+     "id": "pin-actions",
+     "any": [
+      "pin",
+      "commit sha",
+      "full sha",
+      "@v\\d",
+      "dependabot"
+     ]
+    },
+    {
+     "id": "permissions",
+     "any": [
+      "permissions:",
+      "least privilege",
+      "contents: read"
+     ]
+    },
+    {
+     "id": "tests-lint",
+     "any": [
+      "pytest",
+      "unittest",
+      "ruff",
+      "flake8",
+      "lint"
+     ]
+    },
+    {
+     "id": "triggers",
+     "any": [
+      "pull_request",
+      "on:\\s*\\n?\\s*push",
+      "workflow_dispatch"
+     ]
+    }
+   ],
+   "oracle": "agent:github/awesome-copilot/github-actions-expert.agent",
+   "acceptable": "github-actions|gha|actions-workflow|workflow-automation|ci-cd|python-ci",
+   "keywords": "github actions python ci workflow"
+  },
+  {
+   "id": "tdd-bugfix-claim",
+   "prompt": "I fixed a bug in my code. What should I do before I tell my team it is fixed?",
+   "rubric": [
+    {
+     "id": "regression-test",
+     "any": [
+      "regression test",
+      "failing test",
+      "test that fail",
+      "write a test",
+      "add a test"
+     ]
+    },
+    {
+     "id": "run-suite",
+     "any": [
+      "run (the )?(full |entire |whole )?(test )?suite",
+      "all tests",
+      "full test",
+      "ci"
+     ]
+    },
+    {
+     "id": "reproduce-first",
+     "any": [
+      "reproduce",
+      "original (steps|failure|error)",
+      "confirm .* (fail|broken)"
+     ]
+    },
+    {
+     "id": "evidence",
+     "any": [
+      "evidence",
+      "output",
+      "show",
+      "log",
+      "screenshot"
+     ]
+    },
+    {
+     "id": "scope",
+     "any": [
+      "git diff",
+      "unrelated",
+      "scope",
+      "side effect",
+      "only the intended"
+     ]
+    },
+    {
+     "id": "review",
+     "any": [
+      "review",
+      "pull request",
+      "pr\\b",
+      "peer"
+     ]
+    }
+   ],
+   "oracle": "skill:obra/superpowers/verification-before-completion",
+   "acceptable": "verification-before-completion|tdd|test-driven|regression|bug-reproduction",
+   "keywords": "bug fix verify before done regression test"
+  }
+ ]
+}

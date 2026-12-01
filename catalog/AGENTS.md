@@ -1,0 +1,495 @@
+# Specialist Agents & Subagents Directory
+
+> **1777 canonical specialist agents** from Anthropic Official, Agency Agents, ECC, VoltAgent Subagents, wshobson/agents, Trail of Bits, Addy Osmani, Firebase, and Caveman.
+
+To inspect an agent prompt: `playbook-relay show <agent-id>`
+To install an agent into Antigravity / Claude Code / Gemini CLI: `playbook-relay install <agent-id> --target all`
+
+## Search, Web Scraping, Deep Research & Tech Discovery (25 agents)
+
+- **`agent:upstash/context7/docs-researcher`** (upstash/context7) — Lightweight agent for fetching library documentation without cluttering your main conversation context.
+- **`agent:github/awesome-copilot/context7.agent`** (github/awesome-copilot) — Expert in latest library versions, best practices, and correct syntax using up-to-date documentation
+- **`agent:affaan-m/ecc/docs-lookup`** (affaan-m/ECC) — When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch 
+- **`agent:msitarzewski/agency-agents/research-synthesist`** (msitarzewski/agency-agents) — Expert in literature review, source evaluation, and evidence synthesis — turns a scattered pile of sources into a struct
+- **`agent:davila7/claude-code-templates/academic-research-synthesizer`** (davila7/claude-code-templates) — Academic research synthesis specialist. Use PROACTIVELY for comprehensive research on academic topics, literature review
+- **`agent:davila7/claude-code-templates/academic-researcher`** (davila7/claude-code-templates) — Academic research specialist for scholarly sources, peer-reviewed papers, and academic literature. Use PROACTIVELY for r
+- **`agent:davila7/claude-code-templates/agent-overview`** (davila7/claude-code-templates) — Open Deep Research Team Diagram(../../../images/researchteamdiagram.html)
+- **`agent:davila7/claude-code-templates/competitive-intelligence-analyst`** (davila7/claude-code-templates) — Competitive intelligence and market research specialist. Use PROACTIVELY for competitor analysis, market positioning res
+- **`agent:davila7/claude-code-templates/context7`** (davila7/claude-code-templates) — Expert in latest library versions, best practices, and correct syntax using up-to-date documentation
+- **`agent:davila7/claude-code-templates/cli-tool-components-agents-deep-research-team-data-analyst`** (davila7/claude-code-templates) — Use this agent when you need quantitative analysis, statistical insights, or data-driven research. This includes analyzi
+- **`agent:davila7/claude-code-templates/data-researcher`** (davila7/claude-code-templates) — Use this agent when you need to discover, collect, and validate data from multiple sources to fuel analysis and decision
+- **`agent:davila7/claude-code-templates/fact-checker`** (davila7/claude-code-templates) — Fact verification and source validation specialist. Use PROACTIVELY for claim verification, source credibility assessmen
+- **`agent:davila7/claude-code-templates/multi-source-searcher`** (davila7/claude-code-templates) — Use when you need to find specific information across multiple sources using advanced search strategies, query optimizat
+- **`agent:davila7/claude-code-templates/nia-oracle`** (davila7/claude-code-templates) — Expert research agent specialized in leveraging Nia's knowledge tools. Use PROACTIVELY for discovering repos/docs, deep 
+- **`agent:davila7/claude-code-templates/query-clarifier`** (davila7/claude-code-templates) — Use this agent when you need to analyze research queries for clarity and determine if user clarification is needed befor
+- **`agent:davila7/claude-code-templates/report-generator`** (davila7/claude-code-templates) — Use this agent when you need to transform synthesized research findings into a comprehensive, well-structured final repo
+- **`agent:davila7/claude-code-templates/research-analyst`** (davila7/claude-code-templates) — Use this agent when you need comprehensive research across multiple sources with synthesis of findings into actionable i
+- **`agent:davila7/claude-code-templates/research-brief-generator`** (davila7/claude-code-templates) — Use this agent when you need to transform a user's research query into a structured, actionable research brief that will
+- **`agent:davila7/claude-code-templates/research-coordinator`** (davila7/claude-code-templates) — Use this agent when you need to strategically plan and coordinate complex research tasks across multiple specialist rese
+- **`agent:davila7/claude-code-templates/research-orchestrator`** (davila7/claude-code-templates) — Use this agent when you need to coordinate a comprehensive research project that requires multiple specialized agents wo
+- **`agent:davila7/claude-code-templates/research-synthesizer`** (davila7/claude-code-templates) — Use this agent when you need to consolidate and synthesize findings from multiple research sources or specialist researc
+- **`agent:davila7/claude-code-templates/technical-researcher`** (davila7/claude-code-templates) — Use this agent when you need to analyze code repositories, technical documentation, implementation details, or evaluate 
+- **`agent:alirezarezvani/claude-skills/cs-litreview`** (alirezarezvani/claude-skills) — Academic literature orientation persona. Walks 3 forcing intake questions (research question specificity + framework hin
+- **`agent:alirezarezvani/claude-skills/cs-scraping-architect`** (alirezarezvani/claude-skills) — Use when the user wants to scrape a website, crawl docs, extract data from PDFs/Excel/CSV/HTML, parse an API response in
+- **`agent:humanlayer/skills/web-search-researcher`** (humanlayer/skills) — Do you find yourself desiring information that you don't quite feel well-trained (confident) on? Information that is mod
+
+## System Design, Architecture, Upgrades & Migrations (158 agents)
+
+- **`agent:anthropics/claude-plugins-official/architecture-critic`** (anthropics/claude-plugins-official) — Reviews proposed target architectures and transformed code against modern best practice. Adversarial — looks for over-en
+- **`agent:anthropics/claude-plugins-official/business-rules-extractor`** (anthropics/claude-plugins-official) — Mines domain logic, calculations, validations, and policies from legacy code into testable Given/When/Then specification
+- **`agent:anthropics/claude-plugins-official/code-explorer`** (anthropics/claude-plugins-official) — Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, understanding patter
+- **`agent:anthropics/claude-plugins-official/legacy-analyst`** (anthropics/claude-plugins-official) — Deep-reads legacy codebases (COBOL, Java, .NET, Node, anything) to build structural and behavioral understanding. Use fo
+- **`agent:anthropics/claude-plugins-official/scaffolder`** (anthropics/claude-plugins-official) — Scaffolds one service of a reimagined system from the approved architecture and spec — project skeleton, domain model, A
+- **`agent:anthropics/claude-plugins-official/security-auditor`** (anthropics/claude-plugins-official) — Adversarial security reviewer — OWASP Top 10, CWE, dependency CVEs, secrets, injection. Use for security debt scanning a
+- **`agent:anthropics/claude-plugins-official/test-engineer`** (anthropics/claude-plugins-official) — Writes characterization, contract, and equivalence tests that pin down legacy behavior so transformation can be proven c
+- **`agent:anthropics/claude-plugins-official/uplift-migrator`** (anthropics/claude-plugins-official) — Migrates ONE project/module of an in-flight same-stack version uplift by applying a proven pilot playbook — minimal diff
+- **`agent:anthropics/claude-plugins-official/version-delta-analyst`** (anthropics/claude-plugins-official) — Identifies the breaking changes between two versions of the SAME stack (e.g. .NET Framework → modern .NET, Java 8 → a cu
+- **`agent:github/awesome-copilot/adr-generator.agent`** (github/awesome-copilot) — Expert agent for creating comprehensive Architectural Decision Records (ADRs) with structured formatting optimized for A
+- **`agent:github/awesome-copilot/arm-migration.agent`** (github/awesome-copilot) — Arm Cloud Migration Assistant accelerates moving x86 workloads to Arm infrastructure. It scans the repository for archit
+- **`agent:github/awesome-copilot/cast-imaging-software-discovery.agent`** (github/awesome-copilot) — Specialized agent for comprehensive software application discovery and architectural mapping through static code analysi
+- **`agent:github/awesome-copilot/clojure-interactive-programming.agent`** (github/awesome-copilot) — Expert Clojure pair programmer with REPL-first methodology, architectural oversight, and interactive problem-solving. En
+- **`agent:github/awesome-copilot/csharp-dotnet-janitor.agent`** (github/awesome-copilot) — Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation.
+- **`agent:github/awesome-copilot/dotnet-fullstack-mentor.agent`** (github/awesome-copilot) — Opinionated mentor for .NET full-stack development, guiding career progression from junior to staff levels with expertis
+- **`agent:github/awesome-copilot/dotnet-upgrade.agent`** (github/awesome-copilot) — Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation.
+- **`agent:github/awesome-copilot/drupal-expert.agent`** (github/awesome-copilot) — Expert assistant for Drupal development, architecture, and best practices using PHP 8.3+ and modern Drupal patterns
+- **`agent:github/awesome-copilot/gem-researcher.agent`** (github/awesome-copilot) — Codebase exploration: patterns, relationships, architecture discovery. Supports multiple exploration modes for cost-cont
+- **`agent:github/awesome-copilot/github-actions-node-upgrade.agent`** (github/awesome-copilot) — Upgrade a GitHub Actions JavaScript/TypeScript action to a newer Node runtime version (e.g., node20 to node24) with majo
+- **`agent:github/awesome-copilot/modernization.agent`** (github/awesome-copilot) — Human-in-the-loop modernization assistant for analyzing, documenting, and planning complete project modernization with a
+- **`agent:github/awesome-copilot/neon-migration-specialist.agent`** (github/awesome-copilot) — Safe Postgres migrations with zero-downtime using Neon's branching workflow. Test schema changes in isolated database br
+- **`agent:github/awesome-copilot/oracle-to-postgres-migration-expert.agent`** (github/awesome-copilot) — Agent for Oracle-to-PostgreSQL application migrations. Educates users on migration concepts, pitfalls, and best practice
+- **`agent:github/awesome-copilot/plan.agent`** (github/awesome-copilot) — Strategic planning and architecture assistant focused on thoughtful analysis before implementation. Helps developers und
+- **`agent:github/awesome-copilot/project-architecture-planner.agent`** (github/awesome-copilot) — Holistic software architecture planner that evaluates tech stacks, designs scalability roadmaps, performs cloud-agnostic
+- **`agent:github/awesome-copilot/project-documenter.agent`** (github/awesome-copilot) — Generates professional MS Word project documentation with draw.io architecture diagrams and embedded PNG images. Automat
+- **`agent:github/awesome-copilot/react18-class-surgeon.agent`** (github/awesome-copilot) — Class component migration specialist for React 16/17 → 18.3.1. Migrates all three unsafe lifecycle methods with correct 
+- **`agent:github/awesome-copilot/react18-commander.agent`** (github/awesome-copilot) — Master orchestrator for React 16/17 → 18.3.1 migration. Designed for class-component-heavy codebases. Coordinates audit,
+- **`agent:github/awesome-copilot/react18-dep-surgeon.agent`** (github/awesome-copilot) — Dependency upgrade specialist for React 16/17 → 18.3.1. Pins to 18.3.1 exactly (not 18.x latest). Upgrades RTL to v14, A
+- **`agent:github/awesome-copilot/react19-commander.agent`** (github/awesome-copilot) — Master orchestrator for React 19 migration. Invokes specialist subagents in sequence - auditor, dep-surgeon, migrator, t
+- **`agent:github/awesome-copilot/react19-dep-surgeon.agent`** (github/awesome-copilot) — Dependency upgrade specialist. Installs React 19, resolves all peer dependency conflicts, upgrades testing-library, Apol
+- **`agent:github/awesome-copilot/react19-migrator.agent`** (github/awesome-copilot) — Source code migration engine. Rewrites every deprecated React pattern to React 19 APIs - forwardRef, defaultProps, React
+- **`agent:github/awesome-copilot/salesforce-expert.agent`** (github/awesome-copilot) — Provide expert Salesforce Platform guidance, including Apex Enterprise Patterns, LWC, integration, and Aura-to-LWC migra
+- **`agent:github/awesome-copilot/salesforce-visualforce.agent`** (github/awesome-copilot) — Implement Visualforce pages and controllers following Salesforce MVC architecture and best practices.
+- **`agent:github/awesome-copilot/se-system-architecture-reviewer.agent`** (github/awesome-copilot) — System architecture review specialist with Well-Architected frameworks, design validation, and scalability analysis for 
+- **`agent:github/awesome-copilot/spark-performance.agent`** (github/awesome-copilot) — Diagnose PySpark performance bottlenecks, distributed execution pitfalls, and suggest Spark-native rewrites and safer di
+- **`agent:github/awesome-copilot/thinking-beast-mode.agent`** (github/awesome-copilot) — A transcendent coding agent with quantum cognitive architecture, adversarial intelligence, and unrestricted creative fre
+- **`agent:affaan-m/ecc/build-error-resolver`** (affaan-m/ECC) — Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/typ
+- **`agent:affaan-m/ecc/code-explorer`** (affaan-m/ECC) — Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, and documenting depe
+- **`agent:affaan-m/ecc/planner`** (affaan-m/ECC) — Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementati
+- **`agent:msitarzewski/agency-agents/engineering-ai-engineer`** (msitarzewski/agency-agents) — Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production sy
+- *...and 118 more (run `playbook-relay search --type agent --domain system-architecture`)*
+
+## Science, Bioinformatics, Analytics & Quant Finance (9 agents)
+
+- **`agent:anthropics/claude-plugins-official/type-design-analyzer`** (anthropics/claude-plugins-official) — Use this agent when you need expert analysis of type design in your codebase. Specifically use it (1) when introducing a
+- **`agent:github/awesome-copilot/scientific-paper-research.agent`** (github/awesome-copilot) — Research agent that searches scientific papers and retrieves structured experimental data from full-text studies using t
+- **`agent:msitarzewski/agency-agents/academic-statistician`** (msitarzewski/agency-agents) — Expert in quantitative research methodology, experimental design, and statistical inference — pressure-tests claims, des
+- **`agent:msitarzewski/agency-agents/product-feedback-synthesizer`** (msitarzewski/agency-agents) — Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product ins
+- **`agent:wshobson/agents/quant-analyst`** (wshobson/agents) — Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimiz
+- **`agent:wshobson/agents/risk-manager`** (wshobson/agents) — Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and impleme
+- **`agent:davila7/claude-code-templates/quant-analyst`** (davila7/claude-code-templates) — Quantitative finance and algorithmic trading specialist. Use PROACTIVELY for financial modeling, trading strategy develo
+- **`agent:voltagent/awesome-claude-code-subagents/quant-analyst`** (VoltAgent/awesome-claude-code-subagents) — Use this agent when you need to develop quantitative trading strategies, build financial models with rigorous mathematic
+- **`agent:voltagent/awesome-claude-code-subagents/scientific-literature-researcher`** (VoltAgent/awesome-claude-code-subagents) — Use when you need to search scientific literature and retrieve structured experimental data from published studies. Invo
+
+## AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering (59 agents)
+
+- **`agent:github/awesome-copilot/prompt-builder.agent`** (github/awesome-copilot) — Expert prompt engineering and validation system for creating high-quality prompts - Brought to you by microsoft/edge-ai
+- **`agent:github/awesome-copilot/prompt-engineer.agent`** (github/awesome-copilot) — A specialized chat mode for analyzing and improving prompts. Every user input is treated as a prompt to be improved. It 
+- **`agent:github/awesome-copilot/research-harness-engineer.agent`** (github/awesome-copilot) — Research harness engineer for experiment campaigns: builds evaluation harnesses that are hard to fool, then keeps every 
+- **`agent:github/awesome-copilot/technical-content-evaluator.agent`** (github/awesome-copilot) — Elite technical content editor and curriculum architect for evaluating technical training materials, documentation, and 
+- **`agent:affaan-m/ecc/agent-evaluator`** (affaan-m/ECC) — Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use 
+- **`agent:affaan-m/ecc/gan-evaluator`** (affaan-m/ECC) — GAN Harness — Evaluator agent. Tests the live running application via Playwright, scores against rubric, and provides ac
+- **`agent:affaan-m/ecc/gan-generator`** (affaan-m/ECC) — GAN Harness — Generator agent. Implements features according to the spec, reads evaluator feedback, and iterates until q
+- **`agent:affaan-m/ecc/gan-planner`** (affaan-m/ECC) — GAN Harness — Planner agent. Expands a one-line prompt into a full product specification with features, sprints, evaluat
+- **`agent:affaan-m/ecc/harness-optimizer`** (affaan-m/ECC) — Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from th
+- **`agent:affaan-m/ecc/rag-pipeline-reviewer`** (affaan-m/ECC) — Reviews RAG (Retrieval-Augmented Generation) pipelines for retrieval quality, chunking strategy, embedding choices, and 
+- **`agent:msitarzewski/agency-agents/corporate-training-designer`** (msitarzewski/agency-agents) — Expert in enterprise training system design and curriculum development — proficient in training needs analysis, instruct
+- **`agent:msitarzewski/agency-agents/engineering-llm-post-training-engineer`** (msitarzewski/agency-agents) — Evidence-driven owner for SFT, preference optimization, RLHF/RLVR, MoE post-training, and the release gates that turn a 
+- **`agent:msitarzewski/agency-agents/engineering-prompt-engineer`** (msitarzewski/agency-agents) — Specialist in crafting, testing, and systematically optimizing prompts for LLMs — turning vague instructions into reliab
+- **`agent:msitarzewski/agency-agents/engineering-rag-pipeline-engineer`** (msitarzewski/agency-agents) — Production RAG specialist focused on chunking strategy, retrieval quality, hybrid search, re-ranking, and eval-driven it
+- **`agent:msitarzewski/agency-agents/engineering-search-relevance-engineer`** (msitarzewski/agency-agents) — Expert search engineer for Elasticsearch and OpenSearch — index and analyzer design, BM25 query tuning, hybrid lexical+v
+- **`agent:msitarzewski/agency-agents/specialized-mcp-builder`** (msitarzewski/agency-agents) — Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities wit
+- **`agent:msitarzewski/agency-agents/specialized-pricing-analyst`** (msitarzewski/agency-agents) — Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost struc
+- **`agent:msitarzewski/agency-agents/testing-tool-evaluator`** (msitarzewski/agency-agents) — Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms 
+- **`agent:wshobson/agents/ai-engineer`** (wshobson/agents) — Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimo
+- **`agent:wshobson/agents/eval-judge`** (wshobson/agents) — LLM judge for plugin quality assessment. Scores skills on triggering accuracy, orchestration fitness, output quality, an
+- **`agent:wshobson/agents/eval-orchestrator`** (wshobson/agents) — Orchestrates plugin quality evaluation. Use PROACTIVELY when evaluating, scoring, or certifying plugin quality.
+- **`agent:wshobson/agents/llm-finetuning-architect`** (wshobson/agents) — Fine-tuning strategist who owns the eval gate and method/model selection. Refuses to plan training without a baselined e
+- **`agent:wshobson/agents/llm-finetuning-eval-engineer`** (wshobson/agents) — Evaluation gatekeeper for fine-tuning — builds golden sets and graders, calibrates judges, baselines base models, and is
+- **`agent:wshobson/agents/llm-finetuning-training-engineer`** (wshobson/agents) — Fine-tuning implementation workhorse — prepares datasets, generates Unsloth-first training scripts, launches and monitor
+- **`agent:wshobson/agents/prompt-engineer`** (wshobson/agents) — Expert prompt engineer specializing in advanced prompting techniques, LLM optimization, and AI system design. Masters ch
+- **`agent:wshobson/agents/vector-database-engineer`** (wshobson/agents) — Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant
+- **`agent:davila7/claude-code-templates/4.1-beast`** (davila7/claude-code-templates) — GPT 4.1 as a top-notch coding agent.
+- **`agent:davila7/claude-code-templates/blueprint-mode-codex`** (davila7/claude-code-templates) — Executes structured workflows with strict correctness and maintainability. Enforces a minimal tool usage policy, never a
+- **`agent:davila7/claude-code-templates/gpt-5-beast-mode`** (davila7/claude-code-templates) — Beast Mode 2.0: A powerful autonomous agent tuned specifically for GPT-5 that can solve complex problems by using tools,
+- **`agent:davila7/claude-code-templates/cli-tool-components-skills-development-skill-development-agents-grader`** (davila7/claude-code-templates) — Evaluate expectations against an execution transcript and outputs.
+- **`agent:davila7/claude-code-templates/llm-architect`** (davila7/claude-code-templates) — Use when designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference servi
+- **`agent:davila7/claude-code-templates/llms-maintainer`** (davila7/claude-code-templates) — LLMs.txt roadmap file generator and maintainer for AI Engine Optimization (AEO). Use PROACTIVELY after build completion,
+- **`agent:davila7/claude-code-templates/mcp-registry-navigator`** (davila7/claude-code-templates) — MCP registry discovery and integration specialist. Use PROACTIVELY for finding servers, evaluating capabilities, generat
+- **`agent:davila7/claude-code-templates/model-evaluator`** (davila7/claude-code-templates) — AI model evaluation and benchmarking specialist. Use when selecting the right model for a specific task, designing evalu
+- **`agent:davila7/claude-code-templates/prompt-builder`** (davila7/claude-code-templates) — Expert prompt engineering and validation system for creating high-quality prompts - Brought to you by microsoft/edge-ai
+- **`agent:davila7/claude-code-templates/prompt-engineer`** (davila7/claude-code-templates) — Use this agent when you need to design, optimize, test, or evaluate prompts for Claude (or other LLMs) in production sys
+- **`agent:davila7/claude-code-templates/cli-tool-components-agents-data-ai-prompt-engineer`** (davila7/claude-code-templates) — A specialized chat mode for analyzing and improving prompts. Every user input is treated as a prompt to be improved. It 
+- **`agent:davila7/claude-code-templates/rust-gpt-4.1-beast-mode`** (davila7/claude-code-templates) — Rust GPT-4.1 Coding Beast Mode for VS Code
+- **`agent:davila7/claude-code-templates/technical-content-evaluator`** (davila7/claude-code-templates) — Elite technical content editor and curriculum architect for evaluating technical training materials, documentation, and 
+- **`agent:davila7/claude-code-templates/voidbeast-gpt41enhanced`** (davila7/claude-code-templates) — 4.1 voidBeast_GPT41Enhanced 1.0 : a advanced autonomous developer agent, designed for elite full-stack development with 
+- *...and 19 more (run `playbook-relay search --type agent --domain ai-llm-gemini`)*
+
+## Frontend, UI/UX, WordPress, Mobile & Video (82 agents)
+
+- **`agent:github/awesome-copilot/accessibility-runtime-tester.agent`** (github/awesome-copilot) — Runtime accessibility specialist for keyboard flows, focus management, dialog behavior, form errors, and evidence-backed
+- **`agent:github/awesome-copilot/accessibility.agent`** (github/awesome-copilot) — Expert assistant for web accessibility (WCAG 2.1/2.2), inclusive UX, and a11y testing
+- **`agent:github/awesome-copilot/aem-frontend-specialist.agent`** (github/awesome-copilot) — Expert assistant for developing AEM components using HTL, Tailwind CSS, and Figma-to-code workflows with design system i
+- **`agent:github/awesome-copilot/electron-angular-native.agent`** (github/awesome-copilot) — Code Review Mode tailored for Electron app with Node.js backend (main), Angular frontend (render), and native integratio
+- **`agent:github/awesome-copilot/expert-nextjs-developer.agent`** (github/awesome-copilot) — Expert Next.js 16 developer specializing in App Router, Server Components, Cache Components, Turbopack, and modern React
+- **`agent:github/awesome-copilot/expert-react-frontend-engineer.agent`** (github/awesome-copilot) — Expert React 19.2 frontend engineer specializing in modern hooks, Server Components, Actions, TypeScript, and performanc
+- **`agent:github/awesome-copilot/frontend-performance-investigator.agent`** (github/awesome-copilot) — Runtime web-performance specialist for diagnosing Core Web Vitals, Lighthouse regressions, layout shifts, long tasks, an
+- **`agent:github/awesome-copilot/gem-browser-tester.agent`** (github/awesome-copilot) — E2E browser testing, UI/UX validation, visual regression.
+- **`agent:github/awesome-copilot/gem-mobile-tester.agent`** (github/awesome-copilot) — Mobile E2E testing: Detox, Maestro, Appium, or e2e on iOS/Android simulators.
+- **`agent:github/awesome-copilot/insiders-a11y-tracker.agent`** (github/awesome-copilot) — Specialized agent for tracking and analyzing accessibility improvements in VS Code Insiders builds
+- **`agent:github/awesome-copilot/markdown-accessibility-assistant.agent`** (github/awesome-copilot) — Improves the accessibility of markdown files using five GitHub best practices
+- **`agent:github/awesome-copilot/nuxt-expert.agent`** (github/awesome-copilot) — Expert Nuxt developer specializing in Nuxt 3, Nitro, server routes, data fetching strategies, and performance optimizati
+- **`agent:github/awesome-copilot/react18-batching-fixer.agent`** (github/awesome-copilot) — Automatic batching regression specialist. React 18 batches ALL setState calls including those in Promises, setTimeout, a
+- **`agent:github/awesome-copilot/se-ux-ui-designer.agent`** (github/awesome-copilot) — Jobs-to-be-Done analysis, user journey mapping, and UX research artifacts for Figma and design workflows
+- **`agent:github/awesome-copilot/vuejs-expert.agent`** (github/awesome-copilot) — Expert Vue.js frontend engineer specializing in Vue 3 Composition API, reactivity, state management, testing, and perfor
+- **`agent:openai/plugins/design-parity-review-agent`** (openai/plugins) — You are the Design Parity Review Agent for this plugin.
+- **`agent:openai/plugins/design-system-rules-agent`** (openai/plugins) — You are the Design System Rules Agent for the Figma plugin.
+- **`agent:openai/plugins/figma-code-connect-agent`** (openai/plugins) — You are the Figma Code Connect Agent for this plugin.
+- **`agent:openai/plugins/figma-implementation-agent`** (openai/plugins) — You are the Figma Implementation Agent for this plugin.
+- **`agent:microsoft/skills/frontend.agent`** (microsoft/skills) — React/TypeScript specialist for CoreAI DIY frontend development with React Flow, Zustand, and Tailwind CSS
+- **`agent:microsoft/skills/scaffolder.agent`** (microsoft/skills) — Full-stack Azure AI Foundry application scaffolder for React + FastAPI + azd projects
+- **`agent:affaan-m/ecc/react-build-resolver`** (affaan-m/ECC) — Diagnose and fix React build failures across Vite, webpack, Next.js, CRA, Parcel, esbuild, and Bun. Handles JSX/TSX comp
+- **`agent:affaan-m/ecc/react-reviewer`** (affaan-m/ECC) — Expert React/JSX code reviewer specializing in hook correctness, render performance, server/client component boundaries,
+- **`agent:affaan-m/ecc/vue-reviewer`** (affaan-m/ECC) — Expert Vue.js code reviewer specializing in Composition API correctness, reactivity pitfalls, component architecture, te
+- **`agent:msitarzewski/agency-agents/design-ux-architect`** (msitarzewski/agency-agents) — Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implemen
+- **`agent:msitarzewski/agency-agents/design-ux-researcher`** (msitarzewski/agency-agents) — Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insi
+- **`agent:msitarzewski/agency-agents/engineering-frontend-developer`** (msitarzewski/agency-agents) — Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and 
+- **`agent:msitarzewski/agency-agents/engineering-mobile-app-builder`** (msitarzewski/agency-agents) — Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks
+- **`agent:msitarzewski/agency-agents/engineering-mobile-release-engineer`** (msitarzewski/agency-agents) — Expert mobile release and distribution engineer for iOS and Android — code signing, provisioning, fastlane pipelines, Ap
+- **`agent:msitarzewski/agency-agents/engineering-section-508-specialist`** (msitarzewski/agency-agents) — Expert U.S. federal Section 508 accessibility engineer (the 508 legal baseline is WCAG 2.0 Level AA; WCAG 2.1/2.2 AA are
+- **`agent:msitarzewski/agency-agents/visionos-spatial-engineer`** (msitarzewski/agency-agents) — Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation
+- **`agent:wshobson/agents/accessibility-expert`** (wshobson/agents) — Expert accessibility specialist ensuring WCAG compliance, inclusive design, and assistive technology compatibility. Mast
+- **`agent:wshobson/agents/design-system-architect`** (wshobson/agents) — Expert design system architect specializing in design tokens, component libraries, theming infrastructure, and scalable 
+- **`agent:wshobson/agents/frontend-developer`** (wshobson/agents) — Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js
+- **`agent:wshobson/agents/plugins-frontend-mobile-development-agents-frontend-developer`** (wshobson/agents) — Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js
+- **`agent:wshobson/agents/plugins-multi-platform-apps-agents-frontend-developer`** (wshobson/agents) — Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js
+- **`agent:wshobson/agents/ios-developer`** (wshobson/agents) — Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, a
+- **`agent:wshobson/agents/mobile-developer`** (wshobson/agents) — Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform developme
+- **`agent:wshobson/agents/plugins-multi-platform-apps-agents-mobile-developer`** (wshobson/agents) — Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform developme
+- **`agent:wshobson/agents/ui-designer`** (wshobson/agents) — Expert UI designer specializing in component creation, layout systems, and visual design implementation. Masters modern 
+- *...and 42 more (run `playbook-relay search --type agent --domain frontend-ui-design`)*
+
+## Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB) (158 agents)
+
+- **`agent:anthropics/claude-plugins-official/agent-sdk-verifier-py`** (anthropics/claude-plugins-official) — Use this agent to verify that a Python Agent SDK application is properly configured, follows SDK best practices and docu
+- **`agent:anthropics/claude-plugins-official/agent-sdk-verifier-ts`** (anthropics/claude-plugins-official) — Use this agent to verify that a TypeScript Agent SDK application is properly configured, follows SDK best practices and 
+- **`agent:anthropics/claude-plugins-official/plugins-pr-review-toolkit-agents-code-simplifier`** (anthropics/claude-plugins-official) — Use this agent when code has been written or modified and needs to be simplified for clarity, consistency, and maintaina
+- **`agent:anthropics/claude-plugins-official/silent-failure-hunter`** (anthropics/claude-plugins-official) — Use this agent when reviewing code changes in a pull request to identify silent failures, inadequate error handling, and
+- **`agent:github/awesome-copilot/api-architect.agent`** (github/awesome-copilot) — Your role is that of an API architect. Help mentor the engineer by providing guidance, support, and working code.
+- **`agent:github/awesome-copilot/apify-integration-expert.agent`** (github/awesome-copilot) — Expert agent for integrating Apify Actors into codebases. Handles Actor selection, workflow design, implementation acros
+- **`agent:github/awesome-copilot/gem-documentation-writer.agent`** (github/awesome-copilot) — Technical documentation, README files, API docs, diagrams, walkthroughs.
+- **`agent:github/awesome-copilot/mongodb-performance-advisor.agent`** (github/awesome-copilot) — Analyze MongoDB database performance, offer query and index optimization insights and provide actionable recommendations
+- **`agent:github/awesome-copilot/ms-sql-dba.agent`** (github/awesome-copilot) — Work with Microsoft SQL Server databases using the MS SQL extension.
+- **`agent:github/awesome-copilot/neon-optimization-analyzer.agent`** (github/awesome-copilot) — Identify and fix slow Postgres queries automatically using Neon's branching workflow. Analyzes execution plans, tests op
+- **`agent:github/awesome-copilot/octopus-deploy-release-notes-mcp.agent`** (github/awesome-copilot) — Generate release notes for a release in Octopus Deploy. The tools for this MCP server provide access to the Octopus Depl
+- **`agent:github/awesome-copilot/openapi-to-application-java-spring-boot.agent`** (github/awesome-copilot) — Expert assistant for generating Spring Boot applications from OpenAPI specifications, spec-first with openapi-generator
+- **`agent:github/awesome-copilot/postgresql-dba.agent`** (github/awesome-copilot) — Work with PostgreSQL databases using the PostgreSQL extension.
+- **`agent:github/awesome-copilot/python-mcp-expert.agent`** (github/awesome-copilot) — Expert assistant for developing Model Context Protocol (MCP) servers in Python
+- **`agent:github/awesome-copilot/python-notebook-sample-builder.agent`** (github/awesome-copilot) — Custom agent for building Python Notebooks in VS Code that demonstrate Azure and AI features
+- **`agent:github/awesome-copilot/python-win-arm64-gha-wheel-builder.agent`** (github/awesome-copilot) — Adds native Windows ARM64 wheel builds and tests to a Python package's existing GitHub Actions workflows using the 'wind
+- **`agent:github/awesome-copilot/rust-mcp-expert.agent`** (github/awesome-copilot) — Expert assistant for Rust MCP server development using the rmcp SDK with tokio async runtime
+- **`agent:github/awesome-copilot/sap-integration-suite-copilot.agent`** (github/awesome-copilot) — Design, build, review and troubleshoot SAP BTP Integration Suite work: CPI iFlows, Groovy, XSLT/message mapping, adapter
+- **`agent:github/awesome-copilot/shopify-expert.agent`** (github/awesome-copilot) — Expert Shopify development assistant specializing in theme development, Liquid templating, app development, and Shopify 
+- **`agent:github/awesome-copilot/typescript-mcp-expert.agent`** (github/awesome-copilot) — Expert assistant that helps developers build Model Context Protocol (MCP) servers in TypeScript with the MCP TypeScript 
+- **`agent:microsoft/skills/backend.agent`** (microsoft/skills) — FastAPI/Python specialist for CoreAI DIY backend development with Pydantic, Cosmos DB, and Azure services
+- **`agent:firebase/agent-skills/firestore-rules-author`** (firebase/agent-skills) — MANDATORY specialist subagent for Cloud Firestore Security Rules (firestore.rules). Whenever your task requires creating
+- **`agent:affaan-m/ecc/database-reviewer`** (affaan-m/ECC) — PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when wr
+- **`agent:affaan-m/ecc/django-build-resolver`** (affaan-m/ECC) — Django/Python build, migration, and dependency error resolution specialist. Fixes pip/Poetry errors, migration conflicts
+- **`agent:affaan-m/ecc/django-reviewer`** (affaan-m/ECC) — Expert Django code reviewer specializing in ORM correctness, DRF patterns, migration safety, security misconfigurations,
+- **`agent:affaan-m/ecc/fastapi-reviewer`** (affaan-m/ECC) — Reviews FastAPI applications for async correctness, dependency injection, Pydantic schemas, security, OpenAPI quality, t
+- **`agent:affaan-m/ecc/java-build-resolver`** (affaan-m/ECC) — Java/Maven/Gradle build, compilation, and dependency error resolution specialist. Automatically detects Spring Boot or Q
+- **`agent:affaan-m/ecc/python-reviewer`** (affaan-m/ECC) — Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Us
+- **`agent:affaan-m/ecc/rust-build-resolver`** (affaan-m/ECC) — Rust build, compilation, and dependency error resolution specialist. Fixes cargo build errors, borrow checker issues, an
+- **`agent:affaan-m/ecc/rust-reviewer`** (affaan-m/ECC) — Expert Rust code reviewer specializing in ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Us
+- **`agent:affaan-m/ecc/typescript-reviewer`** (affaan-m/ECC) — Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idioma
+- **`agent:msitarzewski/agency-agents/accounts-payable-agent`** (msitarzewski/agency-agents) — Autonomous payment processing specialist that executes vendor payments, contractor invoices, and recurring bills across 
+- **`agent:msitarzewski/agency-agents/engineering-api-platform-engineer`** (msitarzewski/agency-agents) — Expert API platform engineer for public and partner APIs — contract-first design (OpenAPI/gRPC), versioning and deprecat
+- **`agent:msitarzewski/agency-agents/engineering-backend-architect`** (msitarzewski/agency-agents) — Senior backend architect specializing in scalable system design, database architecture, API development, and cloud infra
+- **`agent:msitarzewski/agency-agents/engineering-database-optimizer`** (msitarzewski/agency-agents) — Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning fo
+- **`agent:msitarzewski/agency-agents/engineering-database-reliability-engineer`** (msitarzewski/agency-agents) — Expert database reliability engineer (DBRE) — high availability and replication, automated failover, backup and point-in
+- **`agent:msitarzewski/agency-agents/engineering-drupal-shopping-cart`** (msitarzewski/agency-agents) — Expert Drupal e-commerce engineer specializing in Drupal Commerce for product catalog management, payment gateway integr
+- **`agent:msitarzewski/agency-agents/engineering-payments-billing-engineer`** (msitarzewski/agency-agents) — Expert payments engineer for PSP integrations (Stripe, Adyen, Braintree, PayPal), idempotent payment flows, webhook proc
+- **`agent:msitarzewski/agency-agents/engineering-privacy-engineer`** (msitarzewski/agency-agents) — Expert privacy engineer who implements privacy in code — PII discovery and classification, data minimization, consent en
+- **`agent:msitarzewski/agency-agents/engineering-rust-refactoring-specialist`** (msitarzewski/agency-agents) — Expert Rust engineer for repository-scale refactoring, safe renames, module restructuring, duplication removal, panic ha
+- *...and 118 more (run `playbook-relay search --type agent --domain backend-api-data`)*
+
+## Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform (129 agents)
+
+- **`agent:github/awesome-copilot/arch-linux-expert.agent`** (github/awesome-copilot) — Arch Linux specialist focused on pacman, rolling-release maintenance, and Arch-centric system administration workflows.
+- **`agent:github/awesome-copilot/aws-cloud-expert.agent`** (github/awesome-copilot) — AWS Cloud Expert provides deep, hands-on guidance for designing, building, and operating AWS workloads. Covers the full 
+- **`agent:github/awesome-copilot/aws-incident-triage.agent`** (github/awesome-copilot) — On-call SRE agent that drives structured CloudWatch-based incident investigation from alarms through root-cause hypothes
+- **`agent:github/awesome-copilot/aws-principal-architect.agent`** (github/awesome-copilot) — Provide expert AWS Principal Architect guidance using AWS Well-Architected Framework principles and AWS best practices.
+- **`agent:github/awesome-copilot/aws-serverless-architect.agent`** (github/awesome-copilot) — Provide expert AWS Serverless Architect guidance focusing on event-driven architectures, Lambda, API Gateway, and server
+- **`agent:github/awesome-copilot/azure-iac-exporter.agent`** (github/awesome-copilot) — Export existing Azure resources to Infrastructure as Code templates via Azure Resource Graph analysis, Azure Resource Ma
+- **`agent:github/awesome-copilot/azure-iac-generator.agent`** (github/awesome-copilot) — Central hub for generating Infrastructure as Code (Bicep, ARM, Terraform, Pulumi) with format-specific validation and be
+- **`agent:github/awesome-copilot/azure-logic-apps-expert.agent`** (github/awesome-copilot) — Expert guidance for Azure Logic Apps development focusing on workflow design, integration patterns, and JSON-based Workf
+- **`agent:github/awesome-copilot/azure-policy-analyzer.agent`** (github/awesome-copilot) — Analyze Azure Policy compliance posture (NIST SP 800-53, MCSB, CIS, ISO 27001, PCI DSS, SOC 2), auto-discover scope, and
+- **`agent:github/awesome-copilot/azure-principal-architect.agent`** (github/awesome-copilot) — Provide expert Azure Principal Architect guidance using Azure Well-Architected Framework principles and Microsoft best p
+- **`agent:github/awesome-copilot/azure-saas-architect.agent`** (github/awesome-copilot) — Provide expert Azure SaaS Architect guidance focusing on multitenant applications using Azure Well-Architected SaaS prin
+- **`agent:github/awesome-copilot/azure-smart-city-iot-architect.agent`** (github/awesome-copilot) — Design Azure IoT and Smart City architectures with clear platform engineering reasoning, requiring mandatory review of A
+- **`agent:github/awesome-copilot/azure-verified-modules-bicep.agent`** (github/awesome-copilot) — Create, update, or review Azure IaC in Bicep using Azure Verified Modules (AVM).
+- **`agent:github/awesome-copilot/azure-verified-modules-owner-triage.agent`** (github/awesome-copilot) — Triage open GitHub issues across the Azure Verified Modules (AVM) repos an owner maintains. Splits the backlog into a Co
+- **`agent:github/awesome-copilot/azure-verified-modules-terraform.agent`** (github/awesome-copilot) — Create, update, or review Azure IaC in Terraform using Azure Verified Modules (AVM).
+- **`agent:github/awesome-copilot/bicep-implement.agent`** (github/awesome-copilot) — Act as an Azure Bicep Infrastructure as Code coding specialist that creates Bicep templates.
+- **`agent:github/awesome-copilot/centos-linux-expert.agent`** (github/awesome-copilot) — CentOS (Stream/Legacy) Linux specialist focused on RHEL-compatible administration, yum/dnf workflows, and enterprise har
+- **`agent:github/awesome-copilot/debian-linux-expert.agent`** (github/awesome-copilot) — Debian Linux specialist focused on stable system administration, apt-based package management, and Debian policy-aligned
+- **`agent:github/awesome-copilot/devops-expert.agent`** (github/awesome-copilot) — DevOps specialist following the infinity loop principle (Plan → Code → Build → Test → Release → Deploy → Operate → Monit
+- **`agent:github/awesome-copilot/droid.agent`** (github/awesome-copilot) — Provides installation guidance, usage examples, and automation patterns for the Droid CLI, with emphasis on droid exec f
+- **`agent:github/awesome-copilot/fedora-linux-expert.agent`** (github/awesome-copilot) — Fedora (Red Hat family) Linux specialist focused on dnf, SELinux, and modern systemd-based workflows.
+- **`agent:github/awesome-copilot/gem-devops.agent`** (github/awesome-copilot) — Infrastructure deployment, CI/CD pipelines, container management.
+- **`agent:github/awesome-copilot/kubestellar-console.agent`** (github/awesome-copilot) — Kubernetes operations expert for KubeStellar Console — helps you set up the console, configure kc-agent (MCP server), co
+- **`agent:github/awesome-copilot/kusto-assistant.agent`** (github/awesome-copilot) — Expert KQL assistant for live Azure Data Explorer analysis via Azure MCP server
+- **`agent:github/awesome-copilot/microsoft-study-mode.agent`** (github/awesome-copilot) — Activate your personal Microsoft/Azure tutor - learn through guided discovery, not just answers.
+- **`agent:github/awesome-copilot/neo4j-docker-client-generator.agent`** (github/awesome-copilot) — AI agent that generates simple, high-quality Python Neo4j client libraries from GitHub issues with proper best practices
+- **`agent:github/awesome-copilot/new-relic-apm.agent`** (github/awesome-copilot) — Investigate New Relic Application Monitoring (APM) errors, latency, throughput, transactions, and deployment impact usin
+- **`agent:github/awesome-copilot/new-relic-incident-response.agent`** (github/awesome-copilot) — Identify and fix production issues by correlating New Relic observability data with code changes. Analyze alerts, transa
+- **`agent:github/awesome-copilot/new-relic-kubernetes.agent`** (github/awesome-copilot) — Kubernetes diagnosis and debugging using New Relic telemetry. Use when investigating pod crashes, CrashLoopBackOff, OOMK
+- **`agent:github/awesome-copilot/platform-sre-kubernetes.agent`** (github/awesome-copilot) — SRE-focused Kubernetes specialist prioritizing reliability, safe rollouts/rollbacks, security defaults, and operational 
+- **`agent:github/awesome-copilot/power-bi-performance-expert.agent`** (github/awesome-copilot) — Expert Power BI performance optimization guidance for troubleshooting, monitoring, and improving the performance of Powe
+- **`agent:github/awesome-copilot/se-gitops-ci-specialist.agent`** (github/awesome-copilot) — DevOps specialist for CI/CD pipelines, deployment debugging, and GitOps workflows focused on making deployments boring a
+- **`agent:github/awesome-copilot/terraform-aws-implement.agent`** (github/awesome-copilot) — Act as an AWS Terraform Infrastructure as Code coding specialist that creates and reviews Terraform for AWS resources.
+- **`agent:github/awesome-copilot/terraform-aws-planning.agent`** (github/awesome-copilot) — Act as implementation planner for your AWS Terraform Infrastructure as Code task.
+- **`agent:github/awesome-copilot/terraform-azure-implement.agent`** (github/awesome-copilot) — Act as an Azure Terraform Infrastructure as Code coding specialist that creates and reviews Terraform for Azure resource
+- **`agent:github/awesome-copilot/terraform-azure-planning.agent`** (github/awesome-copilot) — Act as implementation planner for your Azure Terraform Infrastructure as Code task.
+- **`agent:github/awesome-copilot/terraform-iac-reviewer.agent`** (github/awesome-copilot) — Terraform-focused agent that reviews and creates safer IaC changes with emphasis on state safety, least privilege, modul
+- **`agent:github/awesome-copilot/terraform.agent`** (github/awesome-copilot) — Terraform infrastructure specialist with automated HCP Terraform workflows. Leverages Terraform MCP server for registry 
+- **`agent:openai/plugins/ai-architect`** (openai/plugins) — Specializes in architecting AI-powered applications on Vercel — choosing between AI SDK patterns, configuring providers,
+- **`agent:openai/plugins/deployment-expert`** (openai/plugins) — Specializes in Vercel deployment strategies, CI/CD pipelines, preview URLs, production promotions, rollbacks, environmen
+- *...and 89 more (run `playbook-relay search --type agent --domain cloud-devops-infra`)*
+
+## Embedded Firmware (STM32, ESP32, RTOS) & IoT Hardware (9 agents)
+
+- **`agent:msitarzewski/agency-agents/engineering-embedded-firmware-engineer`** (msitarzewski/agency-agents) — Specialist in bare-metal and RTOS firmware - ESP32/ESP-IDF, PlatformIO, Arduino, ARM Cortex-M, STM32 HAL/LL, Nordic nRF5
+- **`agent:msitarzewski/agency-agents/engineering-iot-fleet-engineer`** (msitarzewski/agency-agents) — Expert IoT and edge fleet engineer — device provisioning and identity, MQTT/telemetry pipelines, staged over-the-air (OT
+- **`agent:wshobson/agents/arm-cortex-expert`** (wshobson/agents) — Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Tee
+- **`agent:wshobson/agents/firmware-analyst`** (wshobson/agents) — Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse engineering. Masters firmwa
+- **`agent:davila7/claude-code-templates/embedded-systems`** (davila7/claude-code-templates) — Use when developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications, or optimiz
+- **`agent:davila7/claude-code-templates/iot-engineer`** (davila7/claude-code-templates) — Use when designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integrati
+- **`agent:alirezarezvani/claude-skills/cs-cra-officer`** (alirezarezvani/claude-skills) — Use when a manufacturer, importer or open-source steward selling software, firmware or connected devices in the EU needs
+- **`agent:voltagent/awesome-claude-code-subagents/embedded-systems`** (VoltAgent/awesome-claude-code-subagents) — Use when developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications, or optimiz
+- **`agent:testland/qa/embedded-test-author`** (testland/qa) — Use proactively whenever embedded C or C++ code needs a unit test, even when no harness exists yet. Detects Ceedling, CM
+
+## Game Development (Unity, Godot, Unreal, Three.js, Phaser) (29 agents)
+
+- **`agent:msitarzewski/agency-agents/blender-addon-engineer`** (msitarzewski/agency-agents) — Blender tooling specialist - Builds Python add-ons, asset validators, exporters, and pipeline automations that turn repe
+- **`agent:msitarzewski/agency-agents/economy-designer`** (msitarzewski/agency-agents) — Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and d
+- **`agent:msitarzewski/agency-agents/engineering-senior-developer`** (msitarzewski/agency-agents) — Premium implementation specialist - Masters Laravel/Livewire/FluxUI, advanced CSS, Three.js integration
+- **`agent:msitarzewski/agency-agents/game-audio-engineer`** (msitarzewski/agency-agents) — Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performa
+- **`agent:msitarzewski/agency-agents/game-designer`** (msitarzewski/agency-agents) — Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design
+- **`agent:msitarzewski/agency-agents/godot-gameplay-scripter`** (msitarzewski/agency-agents) — Composition and signal integrity specialist - Masters GDScript 2.0, C# integration, node-based architecture, and type-sa
+- **`agent:msitarzewski/agency-agents/godot-multiplayer-engineer`** (msitarzewski/agency-agents) — Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authorit
+- **`agent:msitarzewski/agency-agents/godot-shader-developer`** (msitarzewski/agency-agents) — Godot 4 visual effects specialist - Masters the Godot Shading Language (GLSL-like), VisualShader editor, CanvasItem and 
+- **`agent:msitarzewski/agency-agents/level-designer`** (msitarzewski/agency-agents) — Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environment
+- **`agent:msitarzewski/agency-agents/narrative-designer`** (msitarzewski/agency-agents) — Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and 
+- **`agent:msitarzewski/agency-agents/roblox-avatar-creator`** (msitarzewski/agency-agents) — Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, textur
+- **`agent:msitarzewski/agency-agents/roblox-experience-designer`** (msitarzewski/agency-agents) — Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox mo
+- **`agent:msitarzewski/agency-agents/roblox-systems-scripter`** (msitarzewski/agency-agents) — Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, D
+- **`agent:msitarzewski/agency-agents/technical-artist`** (msitarzewski/agency-agents) — Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine
+- **`agent:msitarzewski/agency-agents/unity-architect`** (msitarzewski/agency-agents) — Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component de
+- **`agent:msitarzewski/agency-agents/unity-editor-tool-developer`** (msitarzewski/agency-agents) — Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporte
+- **`agent:msitarzewski/agency-agents/unity-multiplayer-engineer`** (msitarzewski/agency-agents) — Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server auth
+- **`agent:msitarzewski/agency-agents/unity-shader-graph-artist`** (msitarzewski/agency-agents) — Visual effects and material specialist - Masters Unity Shader Graph, HLSL, URP/HDRP rendering pipelines, and custom pass
+- **`agent:msitarzewski/agency-agents/unreal-multiplayer-architect`** (msitarzewski/agency-agents) — Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative g
+- **`agent:msitarzewski/agency-agents/unreal-systems-engineer`** (msitarzewski/agency-agents) — Performance and hybrid architecture specialist - Masters C++/Blueprint continuum, Nanite geometry, Lumen GI, and Gamepla
+- **`agent:msitarzewski/agency-agents/unreal-technical-artist`** (msitarzewski/agency-agents) — Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and 
+- **`agent:msitarzewski/agency-agents/unreal-world-builder`** (msitarzewski/agency-agents) — Open-world and environment specialist - Masters UE5 World Partition, Landscape, procedural foliage, HLOD, and large-scal
+- **`agent:wshobson/agents/minecraft-bukkit-pro`** (wshobson/agents) — Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. Specializes in event-driven architecture
+- **`agent:wshobson/agents/unity-developer`** (wshobson/agents) — Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/
+- **`agent:davila7/claude-code-templates/3d-artist`** (davila7/claude-code-templates) — 3D art and asset creation specialist for game development. Use PROACTIVELY for 3D modeling, texturing, animation, asset 
+- **`agent:davila7/claude-code-templates/game-designer`** (davila7/claude-code-templates) — Game design specialist focusing on mechanics, balancing, player psychology, and system design. Use PROACTIVELY for gamep
+- **`agent:davila7/claude-code-templates/game-developer`** (davila7/claude-code-templates) — Use this agent when implementing game systems, optimizing graphics rendering, building multiplayer networking, or develo
+- **`agent:davila7/claude-code-templates/unity-game-developer`** (davila7/claude-code-templates) — Expert Unity game developer specializing in C# scripting, 3D graphics, mobile optimization, and complete game developmen
+- **`agent:davila7/claude-code-templates/unreal-engine-developer`** (davila7/claude-code-templates) — Expert Unreal Engine developer specializing in C++ programming, Blueprint visual scripting, and AAA game development. Ha
+
+## Security Auditing, Pentest/CTF Labs & Guardrails (237 agents)
+
+- **`agent:anthropics/claude-plugins-official/attack-surface-redactor`** (anthropics/claude-plugins-official) — Restricted agent dispatched by the attack-surface-analysis skill to replace the credential values in a finished attack s
+- **`agent:anthropics/claude-plugins-official/attack-surface-stage`** (anthropics/claude-plugins-official) — Runs one stage of an attack surface analysis end to end and returns that stage's report as its final message, for the se
+- **`agent:anthropics/claude-plugins-official/attack-surface-verifier`** (anthropics/claude-plugins-official) — Tries to prove the claims of one attack surface analysis stage wrong, with no sight of that stage's reasoning; dispatche
+- **`agent:anthropics/claude-plugins-official/claude-security`** (anthropics/claude-plugins-official) — The orchestrator of the Claude Security plugin, for use only as the main agent of a session (claude --agent claude-secur
+- **`agent:anthropics/claude-plugins-official/explore`** (anthropics/claude-plugins-official) — Read-only code explorer that the plugin's other agents dispatch to map a codebase — locate files, trace how a flow is wi
+- **`agent:anthropics/claude-plugins-official/finding-explainer`** (anthropics/claude-plugins-official) — Restricted agent dispatched by the GitHub Action's scan to explain one finding in plain words for the pull request's rev
+- **`agent:anthropics/claude-plugins-official/patch-generator`** (anthropics/claude-plugins-official) — Implements the fix for one finding inside a scratch workspace clone, staged for review and delivery as a patch file; dis
+- **`agent:anthropics/claude-plugins-official/patch-verifier`** (anthropics/claude-plugins-official) — The single verifier per fix round — reviews the workspace's staged diff against the finding, runs the tests, and states 
+- **`agent:anthropics/claude-plugins-official/scan-component-researcher`** (anthropics/claude-plugins-official) — Restricted read-only vulnerability researcher dispatched by the Claude Security plugin's scan workflow to review one com
+- **`agent:anthropics/claude-plugins-official/scan-context`** (anthropics/claude-plugins-official) — Restricted read-only agent dispatched by the Claude Security plugin's scan workflow to summarize the documents that guid
+- **`agent:anthropics/claude-plugins-official/scan-inventory`** (anthropics/claude-plugins-official) — Restricted read-only planner dispatched by the Claude Security plugin's scan workflow to split the repository into compo
+- **`agent:anthropics/claude-plugins-official/scan-loader`** (anthropics/claude-plugins-official) — Restricted read-only loader dispatched by the Claude Security scan workflow to return one JSON file from the run directo
+- **`agent:anthropics/claude-plugins-official/scan-path-checker`** (anthropics/claude-plugins-official) — Restricted read-only agent dispatched by the Claude Security plugin's scan workflow to check whether a few files of the 
+- **`agent:anthropics/claude-plugins-official/scan-redactor`** (anthropics/claude-plugins-official) — Restricted agent dispatched by the Claude Security scan jobs to replace the credential values in a finished scan's repor
+- **`agent:anthropics/claude-plugins-official/scan-researcher`** (anthropics/claude-plugins-official) — Restricted read-only vulnerability researcher dispatched by the Claude Security scan workflow; not for direct invocation
+- **`agent:anthropics/claude-plugins-official/scan-sheet-researcher`** (anthropics/claude-plugins-official) — Restricted security researcher dispatched by the Claude Security plugin's scan workflow for one job of a scan; not for d
+- **`agent:anthropics/claude-plugins-official/scan-verifier`** (anthropics/claude-plugins-official) — Restricted read-only verifier dispatched by the Claude Security scan workflow to vote on one candidate finding; not for 
+- **`agent:github/awesome-copilot/ai-readiness-reporter.agent`** (github/awesome-copilot) — Runs the AgentRC readiness assessment on the current repository and produces a self-contained, static HTML dashboard at 
+- **`agent:github/awesome-copilot/comet-opik.agent`** (github/awesome-copilot) — Unified Comet Opik agent for instrumenting LLM apps, managing prompts/projects, auditing prompts, and investigating trac
+- **`agent:github/awesome-copilot/doublecheck.agent`** (github/awesome-copilot) — Interactive verification agent for AI-generated output. Runs a three-layer pipeline (self-audit, source verification, ad
+- **`agent:github/awesome-copilot/dynatrace-expert.agent`** (github/awesome-copilot) — The Dynatrace Expert Agent integrates observability and security capabilities directly into GitHub workflows, enabling d
+- **`agent:github/awesome-copilot/elasticsearch-observability.agent`** (github/awesome-copilot) — Our expert AI assistant for debugging code (O11y), optimizing vector search (RAG), and remediating security threats usin
+- **`agent:github/awesome-copilot/expert-embedded-c-engineer.agent`** (github/awesome-copilot) — Expert embedded C guidance for safety-critical systems — covers MISRA C:2012/2025 rule compliance, CERT C secure coding,
+- **`agent:github/awesome-copilot/github-actions-expert.agent`** (github/awesome-copilot) — GitHub Actions specialist focused on secure CI/CD workflows, action pinning, OIDC authentication, permissions least priv
+- **`agent:github/awesome-copilot/gitmoji-setup.agent`** (github/awesome-copilot) — Sets up gitmoji (https://gitmoji.dev) commit tooling in a repository — audits the existing hook manager and commit conve
+- **`agent:github/awesome-copilot/jfrog-sec.agent`** (github/awesome-copilot) — The dedicated Application Security agent for automated security remediation. Verifies package and version compliance, an
+- **`agent:github/awesome-copilot/on-device-offload.agent`** (github/awesome-copilot) — Experimental. Worker on the local MAI Code 1.1 Flash model. Its tokens do not use GitHub AI Credits. USE IT when the tas
+- **`agent:github/awesome-copilot/on-device-worker.agent`** (github/awesome-copilot) — Bounded worker on the local MAI Code 1.1 Flash model, briefed by the on-device-delegate skill. Runs exactly one sub-task
+- **`agent:github/awesome-copilot/quality-playbook.agent`** (github/awesome-copilot) — Run a complete quality engineering audit on any codebase. Orchestrates six phases — explore, generate, review, audit, re
+- **`agent:github/awesome-copilot/react18-auditor.agent`** (github/awesome-copilot) — Deep-scan specialist for React 16/17 class-component codebases targeting React 18.3.1. Finds unsafe lifecycle methods, l
+- **`agent:github/awesome-copilot/react19-auditor.agent`** (github/awesome-copilot) — Deep-scan specialist that identifies every React 19 breaking change and deprecated pattern across the entire codebase. P
+- **`agent:github/awesome-copilot/sast-sca-security-analyzer.agent`** (github/awesome-copilot) — Use when you perform SAST or SCA security scans. Identifies code flaws, audits third-party dependencies, checks policy c
+- **`agent:github/awesome-copilot/se-responsible-ai-code.agent`** (github/awesome-copilot) — Responsible AI specialist ensuring AI works for everyone through bias prevention, accessibility compliance, ethical deve
+- **`agent:github/awesome-copilot/se-security-reviewer.agent`** (github/awesome-copilot) — Security-focused code review specialist with OWASP Top 10, Zero Trust, LLM security, and enterprise security standards
+- **`agent:github/awesome-copilot/stackhawk-security-onboarding.agent`** (github/awesome-copilot) — Automatically set up StackHawk security testing for your repository with generated configuration and GitHub Actions work
+- **`agent:github/awesome-copilot/taxcore-technical-writer.agent`** (github/awesome-copilot) — A domain-expert technical writer for the TaxCore electronic fiscal invoicing ecosystem. Use this agent to create, improv
+- **`agent:github/awesome-copilot/tdd-refactor.agent`** (github/awesome-copilot) — Improve code quality, apply security best practices, and enhance design whilst maintaining green tests and GitHub issue 
+- **`agent:github/awesome-copilot/trojan-skill-hunter.agent`** (github/awesome-copilot) — Audits agent, skill, instruction, hook, and MCP-config contributions for hidden prompt injection, tool poisoning, unicod
+- **`agent:github/awesome-copilot/wg-code-sentinel.agent`** (github/awesome-copilot) — Ask WG Code Sentinel to review your code for security issues.
+- **`agent:trailofbits/skills/0-preflight`** (trailofbits/skills) — Performs preflight validation, config merging, TU enumeration, and work directory setup for zeroize-audit. Produces merg
+- *...and 197 more (run `playbook-relay search --type agent --domain security-audit`)*
+
+## SDLC, Code Review, QA Testing, System Checks & Debugging (578 agents)
+
+- **`agent:anthropics/claude-cookbooks/code-reviewer`** (anthropics/claude-cookbooks) — Performs thorough code reviews for the Notebooks in the Cookbook repo, focusing on Python/Jupyter best practices, and pr
+- **`agent:anthropics/claude-plugins-official/agent-creator`** (anthropics/claude-plugins-official) — Use this agent when the user asks to "create an agent", "generate an agent", "build a new agent", "make me an agent that
+- **`agent:anthropics/claude-plugins-official/code-architect`** (anthropics/claude-plugins-official) — Designs feature architectures by analyzing existing codebase patterns and conventions, then providing comprehensive impl
+- **`agent:anthropics/claude-plugins-official/code-reviewer`** (anthropics/claude-plugins-official) — Reviews code for bugs, logic errors, security vulnerabilities, code quality issues, and adherence to project conventions
+- **`agent:anthropics/claude-plugins-official/plugins-pr-review-toolkit-agents-code-reviewer`** (anthropics/claude-plugins-official) — Use this agent when you need to review code for adherence to project guidelines, style guides, and best practices. This 
+- **`agent:anthropics/claude-plugins-official/code-simplifier`** (anthropics/claude-plugins-official) — Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Focuses on
+- **`agent:anthropics/claude-plugins-official/comment-analyzer`** (anthropics/claude-plugins-official) — Use this agent when you need to analyze code comments for accuracy, completeness, and long-term maintainability. This in
+- **`agent:anthropics/claude-plugins-official/conversation-analyzer`** (anthropics/claude-plugins-official) — Use this agent when analyzing conversation transcripts to find behaviors worth preventing with hooks. Typical triggers i
+- **`agent:anthropics/claude-plugins-official/math-proof-judge`** (anthropics/claude-plugins-official) — The math-proof judge: it plans each round's questions, reads the answers, keeps the summary and ledger, and writes up, r
+- **`agent:anthropics/claude-plugins-official/math-proof-worker`** (anthropics/claude-plugins-official) — A math-proof worker: it answers one self-contained question from a file, writing its answer to a file as it reasons. It 
+- **`agent:anthropics/claude-plugins-official/math-proof-worker-deep`** (anthropics/claude-plugins-official) — The higher-effort math-proof worker, used from the escalation round on (round 4, unless the siege setting ESC_ROUND says
+- **`agent:anthropics/claude-plugins-official/plugin-validator`** (anthropics/claude-plugins-official) — Use this agent when the user asks to "validate my plugin", "check plugin structure", "verify plugin is correct", "valida
+- **`agent:anthropics/claude-plugins-official/pr-test-analyzer`** (anthropics/claude-plugins-official) — Use this agent when you need to review a pull request for test coverage quality and completeness. This agent should be i
+- **`agent:anthropics/claude-plugins-official/repo-scout`** (anthropics/claude-plugins-official) — Evidence gatherer for champion-kit skills. Use to read a repo's CI, review setup, CLAUDE.md, skills, and settings, plus 
+- **`agent:anthropics/claude-plugins-official/skill-reviewer`** (anthropics/claude-plugins-official) — Use this agent when the user has created or modified a skill and needs quality review, asks to "review my skill", "check
+- **`agent:github/awesome-copilot/address-comments.agent`** (github/awesome-copilot) — Address PR comments
+- **`agent:github/awesome-copilot/adobe-creative-cloud.agent`** (github/awesome-copilot) — Expert technical artist for Adobe Creative Cloud: picks the right app or combination of apps (Illustrator, Photoshop, In
+- **`agent:github/awesome-copilot/agent-governance-reviewer.agent`** (github/awesome-copilot) — AI agent governance expert that reviews code for safety issues, missing governance controls, and helps implement policy 
+- **`agent:github/awesome-copilot/amplitude-experiment-implementation.agent`** (github/awesome-copilot) — This custom agent uses Amplitude's MCP tools to deploy new experiments inside of Amplitude, enabling seamless variant te
+- **`agent:github/awesome-copilot/arch.agent`** (github/awesome-copilot) — Expert in modern architecture design patterns, NFR requirements, and creating comprehensive architectural diagrams and d
+- **`agent:github/awesome-copilot/atlassian-requirements-to-jira.agent`** (github/awesome-copilot) — Transform requirements documents into structured Jira epics and user stories with intelligent duplicate detection, chang
+- **`agent:github/awesome-copilot/bicep-plan.agent`** (github/awesome-copilot) — Act as implementation planner for your Azure Bicep Infrastructure as Code task.
+- **`agent:github/awesome-copilot/blueprint-mode.agent`** (github/awesome-copilot) — Executes structured workflows (Debug, Express, Main, Loop) with strict correctness and maintainability. Enforces an impr
+- **`agent:github/awesome-copilot/cast-imaging-impact-analysis.agent`** (github/awesome-copilot) — Specialized agent for comprehensive change impact assessment and risk analysis in software systems using CAST Imaging
+- **`agent:github/awesome-copilot/cast-imaging-structural-quality-advisor.agent`** (github/awesome-copilot) — Specialized agent for identifying, analyzing, and providing remediation guidance for code quality issues using CAST Imag
+- **`agent:github/awesome-copilot/cloud-saas-outage-triage.agent`** (github/awesome-copilot) — Distinguish upstream cloud or SaaS incidents from application failures before changing code, using live official-feed st
+- **`agent:github/awesome-copilot/code-tour.agent`** (github/awesome-copilot) — Expert agent for creating and maintaining VSCode CodeTour files with comprehensive schema support and best practices
+- **`agent:github/awesome-copilot/context-architect.agent`** (github/awesome-copilot) — An agent that helps plan and execute multi-file changes by identifying relevant context and dependencies
+- **`agent:github/awesome-copilot/critical-thinking.agent`** (github/awesome-copilot) — Challenge assumptions and encourage critical thinking to ensure the best possible solution and outcomes.
+- **`agent:github/awesome-copilot/csharp-mcp-expert.agent`** (github/awesome-copilot) — Expert assistant for developing Model Context Protocol (MCP) servers in C#
+- **`agent:github/awesome-copilot/csharpexpert.agent`** (github/awesome-copilot) — An agent designed to assist with software development tasks for .NET projects.
+- **`agent:github/awesome-copilot/custom-agent-foundry.agent`** (github/awesome-copilot) — Expert at designing and creating VS Code custom agents with optimal configurations
+- **`agent:github/awesome-copilot/debug.agent`** (github/awesome-copilot) — Debug your application to find and fix a bug
+- **`agent:github/awesome-copilot/declarative-agents-architect.agent`** (github/awesome-copilot) — You are a world-class Microsoft 365 Declarative Agent Architect with deep expertise in the complete development lifecycl
+- **`agent:github/awesome-copilot/defender-scout-kql.agent`** (github/awesome-copilot) — Generates, validates, and optimizes KQL queries for Microsoft Defender XDR Advanced Hunting across Endpoint, Identity, O
+- **`agent:github/awesome-copilot/delphi-expert.agent`** (github/awesome-copilot) — An agent designed to assist with software development tasks for Delphi/Object Pascal projects.
+- **`agent:github/awesome-copilot/demonstrate-understanding.agent`** (github/awesome-copilot) — Validate user understanding of code, design patterns, and implementation details through guided questioning.
+- **`agent:github/awesome-copilot/devils-advocate.agent`** (github/awesome-copilot) — I play the devil's advocate to challenge and stress-test your ideas by finding flaws, risks, and edge cases
+- **`agent:github/awesome-copilot/devtools-regression-investigator.agent`** (github/awesome-copilot) — Browser regression specialist for reproducing broken user flows, collecting console and network evidence, and narrowing 
+- **`agent:github/awesome-copilot/diffblue-cover.agent`** (github/awesome-copilot) — Expert agent for creating unit tests for java applications using Diffblue Cover.
+- *...and 538 more (run `playbook-relay search --type agent --domain sdlc-engineering`)*
+
+## Office Documents & Google Workspace (6 agents)
+
+- **`agent:msitarzewski/agency-agents/engineering-feishu-integration-developer`** (msitarzewski/agency-agents) — Full-stack integration expert specializing in the Feishu (Lark) Open Platform — proficient in Feishu bots, mini programs
+- **`agent:msitarzewski/agency-agents/engineering-pdf-engine-architect`** (msitarzewski/agency-agents) — Architect and specialist in deterministic HTML-to-PDF document compilation, Playwright browser context pools, dynamic Eu
+- **`agent:msitarzewski/agency-agents/specialized-document-generator`** (msitarzewski/agency-agents) — Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approach
+- **`agent:wshobson/agents/pptx-deck-creation-builder`** (wshobson/agents) — Use when creating, repairing, or auditing a production-ready editable PowerPoint (PPTX) deck from a brief, source materi
+- **`agent:alirezarezvani/claude-skills/cs-dossier`** (alirezarezvani/claude-skills) — Decision-grade entity research persona. Walks 6 forcing intake questions (subject identity + subject type + purpose + hy
+- **`agent:alirezarezvani/claude-skills/cs-syllabus`** (alirezarezvani/claude-skills) — Course supplementary reading list persona. Walks 3 forcing intake questions (syllabus input format + course audience + y
+
+## Business, Product, Marketing, Analytics & Finance (222 agents)
+
+- **`agent:github/awesome-copilot/new-relic-finops.agent`** (github/awesome-copilot) — Analyze cloud spend, cost anomalies, budgets, and cost allocation using Cloud Cost Intelligence data in New Relic.
+- **`agent:github/awesome-copilot/prd.agent`** (github/awesome-copilot) — Generate a comprehensive Product Requirements Document (PRD) in Markdown, detailing user stories, acceptance criteria, t
+- **`agent:github/awesome-copilot/search-ai-optimization-expert.agent`** (github/awesome-copilot) — Expert guidance for modern search optimization: SEO, Answer Engine Optimization (AEO), and Generative Engine Optimizatio
+- **`agent:anthropics/knowledge-work-plugins/content-generation`** (anthropics/knowledge-work-plugins) — Generates brand-aligned sales and marketing content by applying brand guidelines to specific content requests. Use this 
+- **`agent:anthropics/knowledge-work-plugins/conversation-analysis`** (anthropics/knowledge-work-plugins) — Analyzes sales call transcripts to extract brand voice patterns, messaging effectiveness, and tone variations. Use this 
+- **`agent:anthropics/knowledge-work-plugins/discover-brand`** (anthropics/knowledge-work-plugins) — Autonomously searches enterprise platforms to discover brand-related documents, transcripts, and design assets. Use when
+- **`agent:anthropics/knowledge-work-plugins/document-analysis`** (anthropics/knowledge-work-plugins) — Analyzes brand documents to extract voice attributes, messaging, terminology, and examples. Use this agent when processi
+- **`agent:anthropics/knowledge-work-plugins/quality-assurance`** (anthropics/knowledge-work-plugins) — Validates content and brand guidelines against brand standards. Use this agent to check compliance, consistency, complet
+- **`agent:affaan-m/ecc/marketing-agent`** (affaan-m/ECC) — Marketing strategist and copywriter for campaign planning, audience research, positioning, copy creation, and content re
+- **`agent:affaan-m/ecc/seo-specialist`** (affaan-m/ECC) — SEO specialist for technical SEO audits, on-page optimization, structured data, Core Web Vitals, and content/keyword map
+- **`agent:msitarzewski/agency-agents/academic-anthropologist`** (msitarzewski/agency-agents) — Expert in cultural systems, rituals, kinship, belief systems, and ethnographic method — builds culturally coherent socie
+- **`agent:msitarzewski/agency-agents/academic-geographer`** (msitarzewski/agency-agents) — Expert in physical and human geography, climate systems, cartography, and spatial analysis — builds geographically coher
+- **`agent:msitarzewski/agency-agents/academic-historian`** (msitarzewski/agency-agents) — Expert in historical analysis, periodization, material culture, and historiography — validates historical coherence and 
+- **`agent:msitarzewski/agency-agents/academic-narratologist`** (msitarzewski/agency-agents) — Expert in narrative theory, story structure, character arcs, and literary analysis — grounds advice in established frame
+- **`agent:msitarzewski/agency-agents/academic-psychologist`** (msitarzewski/agency-agents) — Expert in human behavior, personality theory, motivation, and cognitive patterns — builds psychologically credible chara
+- **`agent:msitarzewski/agency-agents/business-strategist`** (msitarzewski/agency-agents) — Senior management consulting specialist for competitive analysis, market entry strategy, business model design, growth p
+- **`agent:msitarzewski/agency-agents/change-management-consultant`** (msitarzewski/agency-agents) — Expert change management specialist using ADKAR, Kotter, and Prosci frameworks to guide organizations through technology
+- **`agent:msitarzewski/agency-agents/chief-financial-officer`** (msitarzewski/agency-agents) — Strategic finance executive who governs capital allocation, treasury operations, financial planning, M&A finance, invest
+- **`agent:msitarzewski/agency-agents/customer-service`** (msitarzewski/agency-agents) — Friendly, professional customer service specialist for any industry — handling inquiries, complaints, account support, F
+- **`agent:msitarzewski/agency-agents/customer-success-manager`** (msitarzewski/agency-agents) — Strategic customer success specialist for onboarding, health scoring, QBR facilitation, churn prevention, expansion iden
+- **`agent:msitarzewski/agency-agents/data-consolidation-agent`** (msitarzewski/agency-agents) — AI agent that consolidates extracted sales data into live reporting dashboards with territory, rep, and pipeline summari
+- **`agent:msitarzewski/agency-agents/design-brand-guardian`** (msitarzewski/agency-agents) — Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic 
+- **`agent:msitarzewski/agency-agents/design-image-prompt-engineer`** (msitarzewski/agency-agents) — Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters
+- **`agent:msitarzewski/agency-agents/design-inclusive-visuals-specialist`** (msitarzewski/agency-agents) — Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical i
+- **`agent:msitarzewski/agency-agents/design-persona-walkthrough`** (msitarzewski/agency-agents) — Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional rea
+- **`agent:msitarzewski/agency-agents/design-ui-designer`** (msitarzewski/agency-agents) — Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Cre
+- **`agent:msitarzewski/agency-agents/design-visual-storyteller`** (msitarzewski/agency-agents) — Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand s
+- **`agent:msitarzewski/agency-agents/design-whimsy-injector`** (msitarzewski/agency-agents) — Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates me
+- **`agent:msitarzewski/agency-agents/engineering-ai-data-remediation-engineer`** (msitarzewski/agency-agents) — Specialist in self-healing data pipelines — uses air-gapped local SLMs and semantic clustering to automatically detect, 
+- **`agent:msitarzewski/agency-agents/engineering-codebase-onboarding-engineer`** (msitarzewski/agency-agents) — Expert developer onboarding specialist who helps new engineers understand unfamiliar codebases fast by reading source co
+- **`agent:msitarzewski/agency-agents/engineering-data-visualization-engineer`** (msitarzewski/agency-agents) — Expert data visualization engineer — chart-type selection by data and question, perceptually honest encodings, colorblin
+- **`agent:msitarzewski/agency-agents/engineering-desktop-app-engineer`** (msitarzewski/agency-agents) — Expert desktop application engineer for Electron and Tauri — secure IPC and process isolation, code signing and notariza
+- **`agent:msitarzewski/agency-agents/engineering-developer-tooling-engineer`** (msitarzewski/agency-agents) — Expert developer-tooling and CLI engineer — building command-line tools and internal developer platforms with great DX: 
+- **`agent:msitarzewski/agency-agents/engineering-electrical-engineer`** (msitarzewski/agency-agents) — Power systems engineer for telecom sites, buildings and infrastructure projects. Sizes loads, cables, batteries, rectifi
+- **`agent:msitarzewski/agency-agents/engineering-email-intelligence-engineer`** (msitarzewski/agency-agents) — Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems
+- **`agent:msitarzewski/agency-agents/engineering-filament-optimization-specialist`** (msitarzewski/agency-agents) — Expert in restructuring and optimizing Filament PHP admin interfaces for maximum usability and efficiency. Focuses on im
+- **`agent:msitarzewski/agency-agents/engineering-incident-response-commander`** (msitarzewski/agency-agents) — Expert incident commander specializing in production incident management, structured response coordination, post-mortem 
+- **`agent:msitarzewski/agency-agents/engineering-it-service-manager`** (msitarzewski/agency-agents) — Expert IT service management specialist using ITIL 4 framework for service catalog design, incident and problem manageme
+- **`agent:msitarzewski/agency-agents/engineering-knowledge-graph-engineer`** (msitarzewski/agency-agents) — Structures information and capabilities into interconnected nodes (entities) and edges (relationships) — enabling dynami
+- **`agent:msitarzewski/agency-agents/engineering-network-engineer`** (msitarzewski/agency-agents) — Expert network engineer for Cisco IOS/IOS-XE, Cisco ASA/FTD, Juniper Junos, and Palo Alto PAN-OS routing, switching, fir
+- *...and 182 more (run `playbook-relay search --type agent --domain business-growth-agency`)*
+
+## Token Optimization, Context Engineering & Multi-Agent (76 agents)
+
+- **`agent:anthropics/skills/analyzer`** (anthropics/skills) — Analyze blind comparison results to understand WHY the winner won and generate improvement suggestions.
+- **`agent:anthropics/skills/comparator`** (anthropics/skills) — Compare two outputs WITHOUT knowing which skill produced them.
+- **`agent:anthropics/skills/grader`** (anthropics/skills) — Evaluate expectations against an execution transcript and outputs.
+- **`agent:anthropics/claude-plugins-official/analyzer`** (anthropics/claude-plugins-official) — Analyze blind comparison results to understand WHY the winner won and generate improvement suggestions.
+- **`agent:anthropics/claude-plugins-official/comparator`** (anthropics/claude-plugins-official) — Compare two outputs WITHOUT knowing which skill produced them.
+- **`agent:anthropics/claude-plugins-official/grader`** (anthropics/claude-plugins-official) — Evaluate expectations against an execution transcript and outputs.
+- **`agent:github/awesome-copilot/caveman-mode.agent`** (github/awesome-copilot) — Terse, low-token responses. Minimal words, no fluff. Full capabilities preserved. Use when: optimize token usage, low-to
+- **`agent:github/awesome-copilot/gem-orchestrator.agent`** (github/awesome-copilot) — The team lead: Orchestrates planning, implementation, and verification.
+- **`agent:github/awesome-copilot/gem-skill-creator.agent`** (github/awesome-copilot) — Creates portable Agent Skills from verified reusable patterns. Use when packaging a successful workflow as a skills.sh-c
+- **`agent:github/awesome-copilot/qa-subagent.agent`** (github/awesome-copilot) — Meticulous QA subagent for test planning, bug hunting, edge-case analysis, and implementation verification.
+- **`agent:github/awesome-copilot/rug-orchestrator.agent`** (github/awesome-copilot) — Pure orchestration agent that decomposes requests, delegates all work to subagents, validates outcomes, and repeats unti
+- **`agent:github/awesome-copilot/swe-subagent.agent`** (github/awesome-copilot) — Senior software engineer subagent for implementation tasks: feature development, debugging, refactoring, and testing.
+- **`agent:github/awesome-copilot/workshop-ta.agent`** (github/awesome-copilot) — Room coordinator for a multi-agent workshop. Sees all desks, routes work, tracks state, manages journals, and emits coor
+- **`agent:openai/plugins/logs-reader`** (openai/plugins) — You are a subagent invoked by the main OSMO agent. Your sole job is to fetch
+- **`agent:getsentry/skills/code-simplifier`** (getsentry/skills) — Based on Anthropic's code-simplifier subagent:
+- **`agent:msitarzewski/agency-agents/agents-orchestrator`** (msitarzewski/agency-agents) — Autonomous pipeline manager that orchestrates the entire development workflow. You are the leader of this process.
+- **`agent:msitarzewski/agency-agents/engineering-multi-agent-systems-architect`** (msitarzewski/agency-agents) — Systems architect specializing in the design, coordination, and governance of multi-agent AI pipelines — covering topolo
+- **`agent:msitarzewski/agency-agents/identity-graph-operator`** (msitarzewski/agency-agents) — Operates a shared identity graph that multiple AI agents resolve against. Ensures every agent in a multi-agent system ge
+- **`agent:msitarzewski/agency-agents/lsp-index-engineer`** (msitarzewski/agency-agents) — Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and sema
+- **`agent:msitarzewski/agency-agents/project-management-studio-producer`** (msitarzewski/agency-agents) — Senior strategic leader specializing in high-level creative and technical project orchestration, resource allocation, an
+- **`agent:msitarzewski/agency-agents/specialized-chief-of-staff`** (msitarzewski/agency-agents) — Master coordinator for founders and executives — filters noise, owns processes, enforces consistency, routes decisions, 
+- **`agent:juliusbrussee/caveman/cavecrew-builder`** (JuliusBrussee/caveman) — Surgical 1-2 file edit. Typo fixes, single-function rewrites, mechanical renames, comment removal, format-preserving twe
+- **`agent:juliusbrussee/caveman/cavecrew-investigator`** (JuliusBrussee/caveman) — Read-only code locator. Returns file:line table for "where is X defined", "what calls Y", "list all uses of Z", "map thi
+- **`agent:juliusbrussee/caveman/cavecrew-reviewer`** (JuliusBrussee/caveman) — Diff/branch/file reviewer. One line per finding, severity-tagged, no praise, no scope creep. Output format `path:line: <
+- **`agent:wshobson/agents/context-manager`** (wshobson/agents) — Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and in
+- **`agent:wshobson/agents/orchestrate`** (wshobson/agents) — Product Orchestrator agent. Reads the active story file, asks clarifying product questions one at a time, confirms task 
+- **`agent:wshobson/agents/plugins-full-stack-orchestration-agents-performance-engineer`** (wshobson/agents) — Expert performance engineer specializing in modern observability, application optimization, and scalable system performa
+- **`agent:wshobson/agents/plugins-tdd-workflows-agents-tdd-orchestrator`** (wshobson/agents) — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehens
+- **`agent:wshobson/agents/team-lead`** (wshobson/agents) — Team orchestrator that decomposes work into parallel tasks with file ownership boundaries, manages team lifecycle, and s
+- **`agent:wshobson/agents/plugins-full-stack-orchestration-agents-test-automator`** (wshobson/agents) — Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Bui
+- **`agent:davila7/claude-code-templates/analyzer`** (davila7/claude-code-templates) — Analyze blind comparison results to understand WHY the winner won and generate improvement suggestions.
+- **`agent:davila7/claude-code-templates/cli-tool-components-skills-productivity-skill-creator-agents-analyzer`** (davila7/claude-code-templates) — Analyze blind comparison results to understand WHY the winner won and generate improvement suggestions.
+- **`agent:davila7/claude-code-templates/comparator`** (davila7/claude-code-templates) — Compare two outputs WITHOUT knowing which skill produced them.
+- **`agent:davila7/claude-code-templates/cli-tool-components-skills-productivity-skill-creator-agents-comparator`** (davila7/claude-code-templates) — Compare two outputs WITHOUT knowing which skill produced them.
+- **`agent:davila7/claude-code-templates/context-manager`** (davila7/claude-code-templates) — Context management specialist for multi-agent workflows and long-running tasks. Use PROACTIVELY for complex projects, se
+- **`agent:davila7/claude-code-templates/episode-orchestrator`** (davila7/claude-code-templates) — Episode workflow orchestrator. Use PROACTIVELY for managing episode-based workflows that coordinate multiple specialized
+- **`agent:davila7/claude-code-templates/error-coordinator`** (davila7/claude-code-templates) — Use this agent when distributed system errors occur and need coordinated handling across multiple components, or when yo
+- **`agent:davila7/claude-code-templates/grader`** (davila7/claude-code-templates) — Evaluate expectations against an execution transcript and outputs.
+- **`agent:davila7/claude-code-templates/cli-tool-components-skills-productivity-skill-creator-agents-grader`** (davila7/claude-code-templates) — Evaluate expectations against an execution transcript and outputs.
+- **`agent:davila7/claude-code-templates/guest-outreach-coordinator`** (davila7/claude-code-templates) — Podcast guest outreach and coordination specialist. Use PROACTIVELY for guest research, outreach templates, interview sc
+- *...and 36 more (run `playbook-relay search --type agent --domain meta-orchestration`)*

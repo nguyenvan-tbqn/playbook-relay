@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Blocks pushes that could publish private material. Enable once per clone:  git config core.hooksPath .githooks
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+zero="0000000000000000000000000000000000000000"
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue   # deleting a remote ref
+  case "$local_ref" in
+    *old-history*|*DO-NOT-PUSH*|*private*)
+      echo "pre-push: refusing to push '$local_ref' (marked as private history)." >&2; status=1; continue ;;
+  esac
+  if ! python3 "$ROOT/scripts/check_public.py" --rev "$local_sha"; then
+    echo "pre-push: '$local_ref' ($local_sha) failed the leak check. Nothing was pushed." >&2
+    status=1
+  fi
+done
+exit $status
