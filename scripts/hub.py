@@ -1894,7 +1894,9 @@ def install_global_cli() -> Path | None:
         in_home = candidate_dir == Path.home() / ".local" / "bin"
         if not candidate_dir.exists() and not in_home:
             continue  # never invent /opt/homebrew/bin or /usr/local/bin (a root shell on Linux would create a dead directory)
-        parent = candidate_dir if candidate_dir.exists() else candidate_dir.parent
+        parent = candidate_dir
+        while not parent.exists() and parent != parent.parent:
+            parent = parent.parent  # ~/.local may not exist yet on a fresh account
         if not os.access(parent, os.W_OK):
             continue
         candidate_dir.mkdir(parents=True, exist_ok=True)
@@ -1923,6 +1925,24 @@ def install_global_cli() -> Path | None:
         if linked:
             return linked
     return None
+
+
+def uninstall_global_cli() -> list[Path]:
+    """Remove the PATH links `install_global_cli` made, but only those that point at this checkout."""
+    target = ROOT / "playbook-relay"
+    if relay_private.env("PLAYBOOK_RELAY_HOME", "HUB_HOME"):
+        return []
+    removed = []
+    for directory in (Path("/opt/homebrew/bin"), Path.home() / ".local" / "bin", Path("/usr/local/bin")):
+        for name in ("playbook-relay", "pbr", "hub"):
+            link = directory / name
+            if link.is_symlink() and os.readlink(link) in (str(target), str(ROOT / "hub")):
+                try:
+                    link.unlink()
+                    removed.append(link)
+                except OSError:
+                    pass
+    return removed
 
 
 def _bridge_updates(project_root: Path, targets: list[str]) -> dict[Path, str]:
@@ -2299,11 +2319,16 @@ def cmd_install_global(args: argparse.Namespace) -> None:
     if not args.dry_run and not args.no_cli:
         cli = install_global_cli()
         print(f"Global CLI: {cli} -> {cli.resolve()}" if cli else "Global CLI: not linked onto PATH (try `sudo ln -s`, or it is a rehearsal HOME)")
+        if cli and str(cli.parent) not in os.environ.get("PATH", "").split(os.pathsep):
+            print(f"  {cli.parent} is not on your PATH yet. Add this to your shell profile: export PATH=\"{cli.parent}:$PATH\"")
 
 
 def cmd_uninstall_global(args: argparse.Namespace) -> None:
     import hub_global
     hub_global.cmd_uninstall_global(args)
+    if not getattr(args, "dry_run", False):
+        for link in uninstall_global_cli():
+            print(f"Removed PATH link {link}")
 
 
 def cmd_update(args: argparse.Namespace) -> None:

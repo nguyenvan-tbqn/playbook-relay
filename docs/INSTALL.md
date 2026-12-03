@@ -3,7 +3,22 @@
 ## Requirements
 
 - Python 3.9 or newer and git. No third-party Python packages.
-- macOS or Linux. Windows is not tested yet (see [Support](#support)).
+- macOS or Linux. On Windows use WSL2 (see [Per operating system](#per-operating-system)); native Windows is not supported.
+
+## Per operating system
+
+| | macOS | Linux (Debian/Ubuntu, Fedora, ...) | Windows |
+| :--- | :--- | :--- | :--- |
+| Status | tested daily | tested in a clean `python:3.9-slim` container (install, hooks, cron, uninstall) and by CI on Ubuntu, Python 3.9 and 3.12 | not supported natively; WSL2 should behave like Linux but is untested |
+| Get Python 3.9+ and git | `xcode-select --install` (Command Line Tools include both), or `brew install python git` | `sudo apt install git python3` (Fedora: `sudo dnf install git python3`) | install WSL2 (`wsl --install`), then follow the Linux column inside it |
+| `playbook-relay` on your PATH | linked into `/opt/homebrew/bin`, else `~/.local/bin`, else `/usr/local/bin` | linked into `~/.local/bin` (created if needed); if it is not on your PATH, the installer prints the `export PATH=...` line to add | same as Linux, inside WSL |
+| Weekly update check (`schedule install`) | launchd | cron: install it first (`sudo apt install cron`); without `crontab` the command says so and does nothing | cron inside WSL, only while WSL runs |
+| Claude Code MCP registration | uses the `claude` command | uses the `claude` command; if it is not on PATH the installer prints the one line to run later | same as Linux |
+
+Notes:
+- Install under the same user that runs your AI tools: everything goes to that user's home directory (`~/.claude`, `~/.codex`, ...).
+- Under WSL, an AI tool installed on the Windows side reads the Windows home, not the WSL one. Install the tool inside WSL, or use it from there.
+- Use a shell with `bash` (the launcher script is `bash`); `zsh` and `bash` both work for the commands above.
 
 ## Install once, for every AI tool
 
@@ -78,7 +93,9 @@ playbook-relay hooks remove
 playbook-relay uninstall-global
 ```
 
-Then delete the clone. Nothing else on your machine refers to it.
+`uninstall-global` also removes the `playbook-relay` and `pbr` links it put on your PATH (only those that point at this
+clone). Then delete the clone; nothing else on your machine refers to it. If you also ran `schedule install`, run
+`playbook-relay schedule remove` first.
 
 ## Support
 

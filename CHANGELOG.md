@@ -5,6 +5,15 @@ All notable changes to PlaybookRelay itself (not to upstream skills; those are i
 
 ## Unreleased
 
+### Fixed
+- Linux: `install-global` now creates `~/.local/bin` when it is missing and prints the `export PATH` line when it is not on PATH (it used to link nothing).
+- `uninstall-global` removes the `playbook-relay`/`pbr` PATH links it created (only those pointing at this clone) and stops reporting MCP entries it never had.
+- `hooks remove` deletes a config file that only held our hook instead of leaving `{}` and a backup behind.
+- `schedule install` without `crontab` explains what to install instead of crashing.
+
+### Docs
+- Per-operating-system install guide (macOS, Linux, Windows via WSL2).
+
 ### Added
 - `plan`: one call returns a ready playbook (steps, pitfalls, verification, confidence) for any task; `--detail explicit` for small models.
 - User-level install for Claude Code, Codex, Gemini CLI, Cursor, Copilot, Windsurf and OpenCode: shared symlinks, MCP server, instruction block, PATH commands; fully reversible.

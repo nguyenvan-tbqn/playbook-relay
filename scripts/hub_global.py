@@ -223,7 +223,8 @@ def _load_json(path: Path) -> dict[str, Any]:
     return data
 
 
-def _json_mcp(path: Path, key: str, entry: dict[str, Any] | None) -> None:
+def _json_mcp(path: Path, key: str, entry: dict[str, Any] | None) -> bool:
+    """Write or remove our entry. Returns False when a removal found nothing to remove."""
     data = _load_json(path)  # raises on invalid JSON: never overwrite a config we cannot parse
     servers = data.get(key, {})
     if not isinstance(servers, dict):
@@ -231,7 +232,7 @@ def _json_mcp(path: Path, key: str, entry: dict[str, Any] | None) -> None:
     legacy = [name for name in LEGACY_MCP_NAMES if name in servers]
     if entry is None:
         if MCP_NAME not in servers and not legacy:
-            return
+            return False
         servers.pop(MCP_NAME, None)
     else:
         servers[MCP_NAME] = entry
@@ -244,6 +245,7 @@ def _json_mcp(path: Path, key: str, entry: dict[str, Any] | None) -> None:
             shutil.copy2(path, backup)
     path.parent.mkdir(parents=True, exist_ok=True)
     atomic_write_text(path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    return True
 
 
 def _claude_cli(remove: bool) -> str:
@@ -272,13 +274,18 @@ def register_mcp(tool: str, remove: bool = False) -> str:
         return _claude_cli(remove)
     path = home() / rel
     if kind == "json":
-        _json_mcp(path, "mcpServers", None if remove else _server_entry())
+        changed = _json_mcp(path, "mcpServers", None if remove else _server_entry())
+        if remove and not changed:
+            return "not installed"
     elif kind == "opencode-json":
-        _json_mcp(path, "mcp", None if remove else {"type": "local", "command": [hub_bin(), "mcp"], "enabled": True})
+        changed = _json_mcp(path, "mcp", None if remove else {"type": "local", "command": [hub_bin(), "mcp"], "enabled": True})
+        if remove and not changed:
+            return "not installed"
     elif kind == "toml":
         existing = path.read_text(encoding="utf-8") if path.exists() else ""
         if remove:
-            _remove_text_block(path, TOML_BEGIN, TOML_END)
+            if not _remove_text_block(path, TOML_BEGIN, TOML_END):
+                return "not installed"
         elif "[mcp_servers.playbook_relay]" in existing and TOML_BEGIN not in existing and LEGACY_MARKERS[TOML_BEGIN][0] not in existing:
             return "skipped: an unmanaged [mcp_servers.playbook_relay] entry already exists"
         else:
@@ -449,7 +456,9 @@ def uninstall_global() -> list[str]:
         if doc and _remove_text_block(home() / doc, BEGIN, END):
             out.append(f"  [{tool}] instructions removed from ~/{doc}")
         try:
-            out.append(f"  [{tool}] MCP {register_mcp(tool, remove=True)}")
+            result = register_mcp(tool, remove=True)
+            if not result.startswith(("not installed", "not applicable")):
+                out.append(f"  [{tool}] MCP {result}")
         except (OSError, ValueError, subprocess.SubprocessError) as exc:
             out.append(f"  [{tool}] MCP removal skipped: {exc}")
     import hub_hooks

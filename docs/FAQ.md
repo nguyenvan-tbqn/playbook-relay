@@ -61,5 +61,6 @@ restores the previous pins if a pack would lose items. `update --check` is read-
 
 ## Platforms
 
-macOS is tested. Linux is exercised by CI (unit tests). Windows is not supported yet because symlinks and shell
-scripts need adaptation; see the [roadmap](ROADMAP.md).
+macOS is tested. Linux is tested in a clean container (install, hooks, cron, uninstall) and by CI. Native Windows is not
+supported because symlinks and the shell launcher need adaptation; WSL2 should work like Linux but is untested. See
+[Per operating system](INSTALL.md#per-operating-system) and the [roadmap](ROADMAP.md).

@@ -474,6 +474,16 @@ class ScheduleTests(unittest.TestCase):
             self.assertIn("not changed", hub_schedule.remove()[0])
         run.assert_not_called()
 
+    def test_missing_crontab_gives_a_hint_instead_of_a_crash(self):
+        import hub_schedule
+        env = {k: v for k, v in os.environ.items() if k not in ("PLAYBOOK_RELAY_HOME", "HUB_HOME")}
+        with patch.dict(os.environ, env, clear=True), patch.object(hub_schedule, "_use_launchd", return_value=False), \
+                patch("shutil.which", return_value=None), patch("subprocess.run") as run:
+            self.assertIn("crontab", hub_schedule.install("mon", 9, dry_run=False)[0])
+            self.assertEqual(hub_schedule.status()[0], "scheduled: no")
+            self.assertIn("No schedule", hub_schedule.remove()[0])
+        run.assert_not_called()
+
     def test_bad_day_is_rejected(self):
         import hub_schedule
         with self.assertRaises(ValueError):

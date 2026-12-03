@@ -315,6 +315,9 @@ def remove_one(adapter: Adapter) -> list[str]:
         hooks.pop(adapter.event)
     if not hooks:
         data.pop("hooks")
+    if not data:  # the file held nothing but our hook (we created it): leave no empty file behind
+        path.unlink()
+        return [f"[{adapter.name}] removed (the config file only held this hook, so it was deleted)."]
     _write_json(path, data)
     return [f"[{adapter.name}] removed (your other hooks were left alone)."]
 

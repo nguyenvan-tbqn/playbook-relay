@@ -79,7 +79,13 @@ def _use_launchd() -> bool:
     return sys.platform == "darwin"
 
 
+NO_CRONTAB = ("`crontab` was not found, so no weekly check was scheduled. Install cron (Debian/Ubuntu: `sudo apt install cron`; "
+              "Fedora: `sudo dnf install cronie`) or run `playbook-relay update --check` yourself now and then.")
+
+
 def _crontab() -> str:
+    if not shutil.which("crontab"):
+        return ""
     result = subprocess.run(["crontab", "-l"], capture_output=True, text=True)
     return result.stdout if result.returncode == 0 else ""
 
@@ -105,6 +111,8 @@ def install(day: str, hour: int, dry_run: bool) -> list[str]:
         return ["crontab line:", f"  {line}"]
     if relay_private.env("PLAYBOOK_RELAY_HOME", "HUB_HOME"):
         return ["Rehearsal HOME: the real crontab was not changed.", "crontab line:", f"  {line}"]
+    if not shutil.which("crontab"):
+        return [NO_CRONTAB]
     kept = [l for l in _crontab().splitlines() if not _is_ours(l)]
     subprocess.run(["crontab", "-"], input="\n".join(kept + [line]) + "\n", text=True, check=True)
     return [f"crontab updated (every {day} at {hour:02d}:00)", f"Report is written to {report_path()}"]

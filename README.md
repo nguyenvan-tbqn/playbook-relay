@@ -21,7 +21,7 @@ one playbook that fits the task, as ordered steps a model can follow. (Whether t
 
 ## Quick start
 
-Requirements: Python 3.9+, git. No third-party Python packages.
+Requirements: Python 3.9+, git, macOS or Linux (Windows: WSL2, untested). No third-party Python packages. Details per OS: [docs/INSTALL.md](docs/INSTALL.md#per-operating-system).
 
 ```bash
 git clone https://github.com/nguyenvan-tbqn/playbook-relay.git && cd playbook-relay

@@ -19,7 +19,7 @@ nhất** để model nhỏ cũng làm theo từng bước được.
 
 ## Cài đặt (một lần, cấp user, không đụng project)
 
-Cần Python 3.9+ và git, không cần thư viện Python nào khác.
+Cần Python 3.9+ và git, chạy trên macOS hoặc Linux (Windows: dùng WSL2, chưa kiểm thử), không cần thư viện Python nào khác. Hướng dẫn theo từng hệ điều hành: [docs/INSTALL.md](docs/INSTALL.md#per-operating-system).
 
 ```bash
 git clone https://github.com/nguyenvan-tbqn/playbook-relay.git && cd playbook-relay

@@ -246,7 +246,8 @@ class ClaudeSettingsTests(unittest.TestCase):
         hub_hooks.install_one(hub_hooks.ADAPTERS['claude'])
         self.assertTrue(any("hook-context" in h["command"] for e in json.loads(self.path.read_text())["hooks"]["UserPromptSubmit"] for h in e["hooks"]))
         hub_hooks.remove_one(hub_hooks.ADAPTERS['claude'])
-        self.assertEqual(json.loads(self.path.read_text()), {})
+        self.assertFalse(self.path.exists())  # we created it and it holds nothing else: no empty file, no stray backup
+        self.assertFalse(self.path.with_name("settings.json.playbook-relay.bak").exists())
 
     def test_invalid_settings_are_never_overwritten(self):
         self.path.write_text("{ broken")
