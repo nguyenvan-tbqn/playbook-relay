@@ -11,7 +11,7 @@
       "authority": "official-anthropic",
       "trust_tier": 1,
       "summary": "Anthropic's official Agent Skills (DOCX, PDF, PPTX, XLSX, frontend-design, mcp-builder, skill-creator, claude-api, webapp-testing).",
-      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "license": "none"
     },
     {
@@ -23,7 +23,7 @@
       "authority": "official-anthropic",
       "trust_tier": 1,
       "summary": "Official Anthropic-managed directory of Claude Code plugins, agents, commands, and skills.",
-      "revision": "d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938",
+      "revision": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
       "license": "Apache-2.0"
     },
     {
@@ -35,7 +35,7 @@
       "authority": "official-anthropic",
       "trust_tier": 1,
       "summary": "Official Anthropic enterprise knowledge-work plugins (finance, legal, marketing, sales, product, data, engineering, support, bio-research).",
-      "revision": "0f9465302d18cc503f46846404d270678dc2e971",
+      "revision": "7c79abd1e3d642ae1c56c128d65c9e818d121c33",
       "license": "Apache-2.0"
     },
     {
@@ -53,7 +53,7 @@
         ".claude-plugin"
       ],
       "summary": "Official Claude Code commands, hooks examples, and enterprise configuration presets.",
-      "revision": "73c7bd6fae369805f1298a1c590d9ce16a330850",
+      "revision": "c154b0f86e6c25a5881b5ead2ad883bc33051f6d",
       "license": "custom"
     },
     {
@@ -81,7 +81,7 @@
       "authority": "official-google",
       "trust_tier": 1,
       "summary": "Official Agent Skills for Google products & technologies (GCP, BigQuery, GKE, Cloud Run, AlloyDB, Gemini, Ads, Analytics).",
-      "revision": "68ec117a0c01581e96b1afe948d6548e283f1a91",
+      "revision": "603dd1798b94a7baab1c7b65cd214d9857ed6498",
       "license": "Apache-2.0"
     },
     {
@@ -93,7 +93,7 @@
       "authority": "official-google",
       "trust_tier": 1,
       "summary": "Official Google Gemini API, Gemini Live API, Omni Flash, and Gemini CLI development skills.",
-      "revision": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "revision": "74ef0a6020769b4ed583c8093179850a16ab9f2a",
       "license": "Apache-2.0"
     },
     {
@@ -117,7 +117,7 @@
       "authority": "official-google",
       "trust_tier": 1,
       "summary": "Official Firebase Agent Skills (Auth, Firestore Rules, AI Logic, Remote Config, Analytics).",
-      "revision": "99954a30898bb5ddc8152ee10e124dc3b4106bf7",
+      "revision": "e0a4327f44989e95be6c401ab1bf4cc02f9cf6e8",
       "license": "Apache-2.0"
     },
     {
@@ -205,7 +205,7 @@
         "/README.md"
       ],
       "summary": "Vercel's open agent skills ecosystem CLI & find-skills discovery skill.",
-      "revision": "6de9f49a6025650df82d05dabae7a0a5c3f254ad",
+      "revision": "45c563664dd82f51edc34c4b0dc038a3fd774686",
       "license": "MIT"
     },
     {
@@ -253,7 +253,7 @@
       "authority": "official-openai",
       "trust_tier": 1,
       "summary": "Official OpenAI Agents SDK (Python) plus 18 engineering verification & release workflow skills.",
-      "revision": "923d35eca0b9a52f3c9dc824070d0e608e4167cc",
+      "revision": "e272023f0953a9adb63085f1dde6c3d62eb966de",
       "license": "MIT"
     },
     {
@@ -265,7 +265,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Hugging Face official skills for model training (TRL, LoRA), Transformers.js, papers, and Spaces.",
-      "revision": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+      "revision": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
       "license": "Apache-2.0"
     },
     {
@@ -301,7 +301,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Expo / React Native mobile development, EAS builds, and app store submission skills.",
-      "revision": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
+      "revision": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
       "license": "MIT"
     },
     {
@@ -325,7 +325,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Stripe payment, billing, checkout, and agent toolkit skills.",
-      "revision": "d4b19a989bf12bdbd4d42de1f9bfd3aec56fd9da",
+      "revision": "01bd54e0b118857b88bc6815c636f9e2198d3a06",
       "license": "MIT"
     },
     {
@@ -365,7 +365,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Cloudflare Workers, Pages, Durable Objects, D1, KV, Vectorize, and full-stack edge skills.",
-      "revision": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+      "revision": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
       "license": "Apache-2.0"
     },
     {
@@ -431,7 +431,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Docker skills for optimized Dockerfiles, Compose stacks, sandboxes, and Docker Agents.",
-      "revision": "19943770ff36bcc38582d7df221e9c3679072705",
+      "revision": "c61254bbc09319a9e5832edb36596d313e82e9ac",
       "license": "Apache-2.0"
     },
     {
@@ -455,7 +455,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Prisma ORM, schema design, v7 migration, and Prisma Postgres performance skills.",
-      "revision": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
+      "revision": "8bc720f16102b3acce16e789c027f19b26492e87",
       "license": "MIT"
     },
     {
@@ -467,7 +467,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Neon serverless Postgres skills (branching, query/egress optimization, Neon AI/functions).",
-      "revision": "a41ede6bd5f3d90b7dfd963283675d386558bee7",
+      "revision": "0ee61459945ce5c1009850d5711e0e97550bed22",
       "license": "Apache-2.0"
     },
     {
@@ -491,7 +491,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official AWS Labs plugins & 34 skills for AWS serverless, Lambda, API Gateway, deployment & architecture.",
-      "revision": "c93ce03b9c3e8f1f4c40e3503699ee5555f74827",
+      "revision": "4bbf7c24588b18c02b26beb076d9ea0b670b7b7e",
       "license": "Apache-2.0"
     },
     {
@@ -575,7 +575,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official PostHog product analytics, feature flags, session replay, experiments, and LLM analytics skills.",
-      "revision": "e994f6e143f49c963fe3d7d4a028b0cdced28ddc",
+      "revision": "a80f5e937ace812731674bc5be1ffc3d6e080db6",
       "license": "MIT"
     },
     {
@@ -594,7 +594,7 @@
         "/README.md"
       ],
       "summary": "Official GitHub Awesome Copilot collection: 484 skills & 229 specialist agents across languages, cloud, architecture, and DevOps.",
-      "revision": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
+      "revision": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
       "license": "MIT"
     },
     {
@@ -682,7 +682,7 @@
         "/README.md"
       ],
       "summary": "Browser Use official agent skills for web navigation, live browser automation, scraping, and QA.",
-      "revision": "211fd14d6db10abbe843c2da8b567274776910f0",
+      "revision": "f109c3840bbbc707277928d5ffc0b3d3626f261b",
       "license": "MIT"
     },
     {
@@ -700,7 +700,7 @@
         "/README.md"
       ],
       "summary": "Context7 skills & docs-researcher agent for querying live, up-to-date documentation of any library or technology.",
-      "revision": "51ccead2e791f5276438e7483903351785074cec",
+      "revision": "41dfa8dd375c206810eefdfd5e06f235a729de19",
       "license": "MIT"
     },
     {
@@ -736,7 +736,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "81 structured engineering, deep research, architecture decision, and codebase investigation skills.",
-      "revision": "7980daebd4d04908cbc151e6e196485c1302cb20",
+      "revision": "0bfdbe26671c11cc7fc9ebdf4d6a6cfe0ccad1e7",
       "license": "MIT"
     },
     {
@@ -777,7 +777,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official Unity Technologies skills for C# gameplay scripting, Web/mobile optimization, scenes, and Live Ops.",
-      "revision": "3e285ba9f31edd296d1da992d5d7cf1aa2f3ab7b",
+      "revision": "47e4261e2476dd0302679ad823042b1bc550879e",
       "license": "custom"
     },
     {
@@ -849,7 +849,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "UI/UX Pro Max design intelligence skill suite for web, mobile, banner design, design systems, and styling.",
-      "revision": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
+      "revision": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
       "license": "MIT"
     },
     {
@@ -870,7 +870,7 @@
         "/README.md"
       ],
       "summary": "Knowledge-graph & codebase/docs/SQL/PDF query skills and always-on rules for Claude, Gemini, Codex, and Antigravity.",
-      "revision": "d249de367088771edfe9acbc9613583899cafc89",
+      "revision": "9d5aaf128f36a4b58fdff617434b3fb114dbbd19",
       "license": "Apache-2.0"
     },
     {
@@ -888,7 +888,7 @@
         "/README.md"
       ],
       "summary": "Interactive architecture diagrams, codebase simplification, test-value review, and visual system explanations.",
-      "revision": "601d044fcdd86d034e8af0f22807d086e10f3b82",
+      "revision": "3dccf81688933b5a019b2487c806ccf2c54e840b",
       "license": "Apache-2.0"
     },
     {
@@ -924,7 +924,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Garry Tan's startup & engineering workflow stack (autoplan, QA, design-review, ship, guard, benchmark, devex-review).",
-      "revision": "e394c3f54081e6eeb7b73d5dec6b59f349a9a62b",
+      "revision": "10de133db5a483dbc6210b586a8cc7bdd4272437",
       "license": "MIT"
     },
     {
@@ -960,7 +960,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Production-grade engineering skills by Addy Osmani (Google Chrome) covering architecture, debugging, performance, security, and epistemics.",
-      "revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT"
     },
     {
@@ -990,7 +990,7 @@
         "/README.md"
       ],
       "summary": "928 skills, 433 agents & 348 commands across full-stack engineering, DevOps, AI, database, and performance.",
-      "revision": "c7f288da88abab61042c9f583fb232f039dca877",
+      "revision": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
       "license": "MIT"
     },
     {
@@ -1050,7 +1050,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "61 quantitative finance & algorithmic trading ML skills (leakage-safe backtesting, feature validation).",
-      "revision": "691857537a0c8befc11dc2f2ad7a458b7c7e801c",
+      "revision": "d15f42f23df7a372f241aafe3ad54fda61ada0de",
       "license": "Apache-2.0"
     },
     {
@@ -1062,7 +1062,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "45 quantitative finance, derivatives Greeks, valuation, and portfolio analytics skills.",
-      "revision": "520ee42098a3d85c206df8e7ce711c00aaf70dde",
+      "revision": "7089069293cc35055c2e5a24d968da1ad165ed36",
       "license": "MIT"
     },
     {
@@ -1086,7 +1086,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "12 skills & 9 agents for authorized CTF wargames (web exploitation, pwn, crypto, forensics, reverse engineering).",
-      "revision": "976fa55dca4b9aac0a9a6377954ad80fab1684fc",
+      "revision": "dd4ff9c794958019f3bc20ca0be02580bc813923",
       "license": "MIT"
     },
     {
@@ -1098,7 +1098,7 @@
       "authority": "top-agent-hub",
       "trust_tier": 2,
       "summary": "Complete AI Agency of 300 specialist personas across 18 divisions (engineering, design, marketing, sales, finance, testing, strategy).",
-      "revision": "8ae6164602c95ca78828b148b9052460ee426885",
+      "revision": "6eb926312021d8389d5d5748bc00ff1570cbaf4e",
       "license": "MIT"
     },
     {
@@ -1110,7 +1110,7 @@
       "authority": "top-agent-hub",
       "trust_tier": 2,
       "summary": "Multi-harness plugins, 199 specialist agents, 185 skills, and 103 commands targeting Claude Code, Antigravity, Gemini, Codex, and Cursor.",
-      "revision": "c96b5f6552dba32e4492307493ee613581430715",
+      "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "license": "MIT"
     },
     {
@@ -1165,7 +1165,7 @@
         "/AGENTS.md"
       ],
       "summary": "3,176 reusable community AI agent skills (formerly Antigravity Awesome Skills).",
-      "revision": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+      "revision": "00a4cf931d73804619de50f776cf406a85a77844",
       "license": "MIT"
     },
     {
@@ -1189,7 +1189,7 @@
       "authority": "curated-catalog",
       "trust_tier": 3,
       "summary": "Curated resource registry of top Claude Code hooks, slash commands, workflows, and plugins.",
-      "revision": "b7e89a832153c67e27f6ae74b347614ed366d5e3",
+      "revision": "821a0fa3f129978aaa907de8c35254a28c8f5000",
       "license": "CC-BY-NC"
     },
     {
@@ -1220,7 +1220,7 @@
         "/README.md"
       ],
       "summary": "Persistent cross-session progressive-disclosure memory & token-saving context compressor for coding agents.",
-      "revision": "170de9d6b1d6df27d0cd6affccb950ef4c100dbb",
+      "revision": "09f100c2b428451f40825ee34d482ed892d01634",
       "license": "Apache-2.0"
     },
     {
@@ -1236,7 +1236,7 @@
         "/README.md"
       ],
       "summary": "Free MIT AI gateway across 375 LLM providers (150+ free endpoints) with quota routing, caching & CLI compression skills.",
-      "revision": "cc595e50e1186e5024cd33fe43d7a7ef8b4375dd",
+      "revision": "ea80cd5e9b4a51df09503c19120cdda63d218abc",
       "license": "MIT"
     },
     {
@@ -1265,7 +1265,7 @@
         "/README.md"
       ],
       "summary": "Local proxy & MCP server compressing bulky tool outputs, logs, files & RAG chunks before they reach the LLM.",
-      "revision": "3fc26bae0e49a135eb09870c383af44c6caeba4f",
+      "revision": "fd5e1f5c83481216073d89bcfcda3e2d152fa6dc",
       "license": "Apache-2.0"
     },
     {
@@ -1277,7 +1277,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Pre-indexed code knowledge graph reducing agent token burn and redundant file reads on Claude Code, Codex & Gemini.",
-      "revision": "0abcff93829acf782654abf05681dedf8e392715",
+      "revision": "db6f38f0db95cfcaa7c67ca7060e31aaa60b514a",
       "license": "MIT"
     },
     {
@@ -1289,7 +1289,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Local FTS5/BM25 sandbox keeping giant MCP and terminal payloads outside the coding agent's context window.",
-      "revision": "09fb152ecd1ebb345799c40d6a90dc059fcfb0fa",
+      "revision": "674a984f099dad82ad36760f37ea58044418064d",
       "license": "custom"
     },
     {
@@ -1325,7 +1325,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Packs repositories into AI-friendly compact files with Tree-sitter --compress (~70% token cut) & token counting.",
-      "revision": "3ab8d1f8e8fe5203a7dcb0c21a9da47a7666ae7a",
+      "revision": "a4dbfd8119952283e016805b055735a051c67e09",
       "license": "MIT"
     },
     {
@@ -1337,7 +1337,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Token-Oriented Object Notation (TOON): compact lossless JSON replacement cutting structured LLM payload tokens 30-60%.",
-      "revision": "ee454729acf157d987ddf4b28abf55187a9593f0",
+      "revision": "604e499918f68c60dff0f0b44f31b31db962a0f6",
       "license": "MIT"
     },
     {
@@ -1361,7 +1361,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Usage and token cost analyzer across Claude Code, Codex CLI, and OpenCode sessions.",
-      "revision": "8d483cdcd2fb59d3178ef49681a8053dcd0f41b8",
+      "revision": "b126c67ab3d3f5c473daa5bc513be75ac60b0fc5",
       "license": "MIT"
     },
     {
@@ -1421,7 +1421,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Cross-agent CLI dashboard tracking real-time token consumption and cost across Claude, Codex, Gemini & OpenCode.",
-      "revision": "b265e836c58f085f50a836525aa60b8d45bd8d57",
+      "revision": "255ef3364331ac6e18278f41de56f33f9b70f1ea",
       "license": "MIT"
     },
     {
@@ -1433,7 +1433,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Ghost-token auditor, compaction survival, fleet auditing & context-decay prevention skills for Claude Code & Codex.",
-      "revision": "622ad74584d21e407f6c5b5c67caabb4e988e46a",
+      "revision": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0",
       "license": "custom"
     },
     {
@@ -1457,7 +1457,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Symbol-level AST MCP server fetching exact functions/types & auditing CLAUDE.md token budgets.",
-      "revision": "99fc32b3dfb6a71002b12e32911bc0bd6a9d4b78",
+      "revision": "fd970ff31fc46b9f0c0769cf278362679262a6fd",
       "license": "MIT"
     },
     {
@@ -1510,7 +1510,7 @@
         "/README.md"
       ],
       "summary": "MCP token optimizer & cross-session cache/quota server with Codex/Claude skills.",
-      "revision": "b1d182405b3018495f2f86bfc0ffdef9ac64d3ff",
+      "revision": "ac56f263cba676e9f685896b9913eaea00bf6e5f",
       "license": "MIT"
     },
     {
@@ -1522,7 +1522,7 @@
       "authority": "community",
       "trust_tier": 3,
       "summary": "Provider-neutral reversible schema and context compression for LLMs.",
-      "revision": "4941dcee486f75bcfcb89ff7bab4f718b5f34492",
+      "revision": "8bbea29d24920d2f97251250051ac2ecaec2c11a",
       "license": "Apache-2.0"
     },
     {
@@ -1550,7 +1550,7 @@
         "/README.md"
       ],
       "summary": "Aqua Security Trivy comprehensive vulnerability (CVE), container, Kubernetes, IaC misconfiguration, secret & SBOM scanner.",
-      "revision": "c0c0dd272bb640cf7509dc0d7133653b66191185",
+      "revision": "bf100010f98ef58e75f5657cf9b36ee74fbd0841",
       "license": "Apache-2.0"
     },
     {
@@ -1574,7 +1574,7 @@
       "authority": "top-framework",
       "trust_tier": 2,
       "summary": "Production Claude skills, subagents & commands spanning code review, chaos experiments, CI/CD, security, testing, and system ops.",
-      "revision": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+      "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "license": "MIT"
     },
     {
@@ -1602,7 +1602,7 @@
         "/README.md"
       ],
       "summary": "Static Infrastructure-as-Code (Terraform, Kubernetes, Dockerfile, CloudFormation, GitHub Actions) policy & misconfiguration checker.",
-      "revision": "e03636b3ef721791280ce0770f501e76785f0d08",
+      "revision": "375ed1dc5ea2cf679e6fa60fd4777d62d18ca1cf",
       "license": "Apache-2.0"
     },
     {
@@ -1618,7 +1618,7 @@
         "/README.md"
       ],
       "summary": "Automated property-based API functional & contract testing engine from OpenAPI, GraphQL, and gRPC specifications.",
-      "revision": "a96d88577dd5a08124f3fe7f0f0e004aa78ce33d",
+      "revision": "8e841c90224ea26d48114b0402f2a093ddb58b81",
       "license": "MIT"
     },
     {
@@ -1702,7 +1702,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official CodeRabbit skills, agents & commands for automated AI code review, diff analysis, and PR quality gates.",
-      "revision": "de4b11b778c76e77fc27872e7ae7a656e6943a3b",
+      "revision": "88a7eb3a1d44eb941a7fb7ad3e5aa9473b444c7a",
       "license": "MIT"
     },
     {
@@ -1762,7 +1762,7 @@
       "authority": "community",
       "trust_tier": 3,
       "summary": "Playwright and Cypress E2E functional testing, PR test diff review & failure debugging skills.",
-      "revision": "8b17b440e6d81bcf304b64d962403ed9c9d44bf6",
+      "revision": "c850424bb572cbb0c1d18ee1a277012d6ed0218c",
       "license": "Apache-2.0"
     },
     {
@@ -1802,7 +1802,7 @@
         "/README.md"
       ],
       "summary": "QA plugin marketplace with accessibility, API, load testing, security auditing & bug reproduction skills/agents.",
-      "revision": "3f673f054ac06bb623d8710123801109205d4a77",
+      "revision": "a41d48f6eb15815ca72fb23fb40ce790672a3c45",
       "license": "MIT"
     },
     {
@@ -1814,7 +1814,7 @@
       "authority": "official-tech",
       "trust_tier": 1,
       "summary": "Official GitHub Spec-Driven Development toolkit turning rough ideas into clarified specs, plans, tasks & implementation.",
-      "revision": "5ee5bb425d447f7a9cf126a2ffa59e5dc705871f",
+      "revision": "451edb8cbf4cb12cb2971b4de9a0c316ff1d22c9",
       "license": "MIT"
     },
     {
@@ -1826,7 +1826,7 @@
       "authority": "community",
       "trust_tier": 2,
       "summary": "Spec-driven development framework with 32 agent skills turning brief prompts into structured proposals, specs, designs & tasks.",
-      "revision": "5ef1c351f2e66fff6a15a39d61b352746afd57b0",
+      "revision": "7413e4142d8e1639f03dd718f654b771cc2b874d",
       "license": "MIT"
     },
     {
@@ -1850,7 +1850,7 @@
       "authority": "community",
       "trust_tier": 2,
       "summary": "Open-source modular AI pattern framework including improve_prompt and structured analysis patterns for CLI & MCP.",
-      "revision": "7447622a64a9daf35b10424f6be27075b6f2824c",
+      "revision": "279e56517c26dd8f570eb395216e208e2c90bba5",
       "license": "MIT"
     },
     {
@@ -1862,7 +1862,7 @@
       "authority": "community",
       "trust_tier": 2,
       "summary": "AI prompt optimizer workbench & MCP server rewriting rough user prompts into structured system/user prompts with A/B evaluation.",
-      "revision": "7cca05a8f90ebc4be9bba4c06cf6133bbbc8ca7a",
+      "revision": "36879f09fa63af8b9df52d02a10ba125bcd919e4",
       "license": "AGPL-3.0"
     },
     {
@@ -1886,7 +1886,7 @@
       "authority": "official-tech",
       "trust_tier": 2,
       "summary": "Stanford NLP framework for programmatic LM pipelines and automatic algorithmic prompt compilation/optimization (MIPROv2).",
-      "revision": "bba944560b58d71684ee8a7e953ef4478c55c869",
+      "revision": "58a83e3a2d74e7083b42ea2fcd304b5a4014dc01",
       "license": "MIT"
     },
     {
@@ -1898,7 +1898,7 @@
       "authority": "official-google",
       "trust_tier": 1,
       "summary": "Official Google Labs Agent Skills library including enhance-prompt, design-md, generate-design, React & UI workflows.",
-      "revision": "73941662988b4a04752ad0fe9f44d6a29a42bd3f",
+      "revision": "347cd50212b2a293fadb84f106f5f5b79fabf4d8",
       "license": "Apache-2.0"
     },
     {
@@ -1982,7 +1982,7 @@
       "authority": "community",
       "trust_tier": 2,
       "summary": "GitHub's largest open prompt library and MCP/role-template repository for structuring and discovering prompts.",
-      "revision": "dec8ab52576c3a6fec3b875e4b0ebd0305b96807",
+      "revision": "2273ca6fbbdf10bc3a037bffd5f73c84d0a51e1a",
       "license": "custom"
     },
     {
@@ -2001,7 +2001,7 @@
       ],
       "summary": "HumanLayer agent orchestration platform with design discussion, research-before-coding, and stop-check Claude skills.",
       "license": "Apache-2.0",
-      "revision": "fb899cd8cba767f0392708efc20d00938dec6a87"
+      "revision": "392b260ae52ac40ccaae5f910f6dec12f71035d2"
     },
     {
       "id": "humanlayer/skills",

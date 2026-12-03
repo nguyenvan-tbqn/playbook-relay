@@ -543,7 +543,11 @@ def cmd_uninstall_global(_args) -> None:
 def cmd_update(args) -> None:
     if args.check:
         import hub_update
-        print("\n".join(hub_update.check_upstream()))
+        lines = hub_update.check_upstream()
+        print("\n".join(lines))
+        import hub_schedule
+        with contextlib.suppress(OSError):  # lets `doctor` show when the last check ran, scheduled or by hand
+            hub_schedule.report_path().write_text("\n".join(lines) + "\n", encoding="utf-8")
         return
     for line in refresh_catalog(args.upstream, args.force):
         print(line)

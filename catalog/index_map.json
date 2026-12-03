@@ -1,27 +1,27 @@
 {
   "stats": {
-    "total_items": 15114,
-    "skills": 11836,
+    "total_items": 14868,
+    "skills": 11590,
     "agents": 1779,
     "commands": 1088,
     "rules": 411,
     "repositories": 169,
     "by_domain": {
-      "ai-llm-gemini": 741,
-      "backend-api-data": 1282,
-      "business-growth-agency": 849,
-      "cloud-devops-infra": 1000,
+      "ai-llm-gemini": 714,
+      "backend-api-data": 1250,
+      "business-growth-agency": 843,
+      "cloud-devops-infra": 998,
       "embedded-iot-hardware": 33,
-      "frontend-ui-design": 814,
-      "game-dev": 402,
-      "meta-orchestration": 386,
+      "frontend-ui-design": 779,
+      "game-dev": 404,
+      "meta-orchestration": 384,
       "office-docs-workspace": 278,
       "saas-integrations": 1664,
-      "science-data-quant": 367,
-      "sdlc-engineering": 5151,
-      "search-research": 149,
+      "science-data-quant": 366,
+      "sdlc-engineering": 5022,
+      "search-research": 146,
       "security-audit": 1263,
-      "system-architecture": 735
+      "system-architecture": 724
     },
     "by_repo": {
       "anthropics/skills": {
@@ -73,7 +73,7 @@
         "rules": 0
       },
       "firebase/agent-skills": {
-        "skills": 14,
+        "skills": 15,
         "agents": 1,
         "commands": 0,
         "rules": 0
@@ -145,7 +145,7 @@
         "rules": 0
       },
       "huggingface/skills": {
-        "skills": 20,
+        "skills": 19,
         "agents": 0,
         "commands": 0,
         "rules": 0
@@ -295,7 +295,7 @@
         "rules": 0
       },
       "PostHog/skills": {
-        "skills": 294,
+        "skills": 13,
         "agents": 0,
         "commands": 0,
         "rules": 0
@@ -367,7 +367,7 @@
         "rules": 0
       },
       "Integralist/agent-skills": {
-        "skills": 81,
+        "skills": 82,
         "agents": 2,
         "commands": 0,
         "rules": 0
@@ -385,7 +385,7 @@
         "rules": 0
       },
       "Unity-Technologies/skills": {
-        "skills": 35,
+        "skills": 37,
         "agents": 0,
         "commands": 0,
         "rules": 0
@@ -451,7 +451,7 @@
         "rules": 121
       },
       "garrytan/gstack": {
-        "skills": 63,
+        "skills": 64,
         "agents": 0,
         "commands": 1,
         "rules": 0
@@ -565,7 +565,7 @@
         "rules": 0
       },
       "sickn33/agentic-awesome-skills": {
-        "skills": 3191,
+        "skills": 3221,
         "agents": 0,
         "commands": 98,
         "rules": 0
@@ -757,7 +757,7 @@
         "rules": 0
       },
       "alirezarezvani/claude-skills": {
-        "skills": 433,
+        "skills": 434,
         "agents": 137,
         "commands": 187,
         "rules": 0
@@ -1055,7 +1055,7 @@
   "domains": {
     "search-research": {
       "label": "Search, Web Scraping, Deep Research & Tech Discovery",
-      "count": 149,
+      "count": 146,
       "top_skills": [
         {
           "id": "skill:browser-use/browser-use/browser-use",
@@ -1108,7 +1108,7 @@
     },
     "system-architecture": {
       "label": "System Design, Architecture, Upgrades & Migrations",
-      "count": 735,
+      "count": 724,
       "top_skills": [
         {
           "id": "skill:shadcn-ui/ui/migrate-radix-to-base",
@@ -1161,7 +1161,7 @@
     },
     "science-data-quant": {
       "label": "Science, Bioinformatics, Analytics & Quant Finance",
-      "count": 367,
+      "count": 366,
       "top_skills": [
         {
           "id": "skill:anthropics/knowledge-work-plugins/nextflow-development",
@@ -1214,7 +1214,7 @@
     },
     "ai-llm-gemini": {
       "label": "AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering",
-      "count": 741,
+      "count": 714,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/claude-api",
@@ -1267,7 +1267,7 @@
     },
     "frontend-ui-design": {
       "label": "Frontend, UI/UX, WordPress, Mobile & Video",
-      "count": 814,
+      "count": 779,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/frontend-design",
@@ -1320,7 +1320,7 @@
     },
     "backend-api-data": {
       "label": "Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB)",
-      "count": 1282,
+      "count": 1250,
       "top_skills": [
         {
           "id": "skill:obsidianmd/obsidian-skills/obsidian-bases",
@@ -1373,7 +1373,7 @@
     },
     "cloud-devops-infra": {
       "label": "Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform",
-      "count": 1000,
+      "count": 998,
       "top_skills": [
         {
           "id": "skill:github/awesome-copilot/appinsights-instrumentation",
@@ -1479,7 +1479,7 @@
     },
     "game-dev": {
       "label": "Game Development (Unity, Godot, Unreal, Three.js, Phaser)",
-      "count": 402,
+      "count": 404,
       "top_skills": [
         {
           "id": "skill:github/awesome-copilot/slang-shader-engineer",
@@ -1585,7 +1585,7 @@
     },
     "sdlc-engineering": {
       "label": "SDLC, Code Review, QA Testing, System Checks & Debugging",
-      "count": 5151,
+      "count": 5022,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/academy-guide",
@@ -1691,7 +1691,7 @@
     },
     "business-growth-agency": {
       "label": "Business, Product, Marketing, Analytics & Finance",
-      "count": 849,
+      "count": 843,
       "top_skills": [
         {
           "id": "skill:anthropics/claude-plugins-official/data-consolidate",
@@ -1750,7 +1750,7 @@
     },
     "meta-orchestration": {
       "label": "Token Optimization, Context Engineering & Multi-Agent",
-      "count": 386,
+      "count": 384,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/skill-creator",
