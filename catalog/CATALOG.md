@@ -1,6 +1,6 @@
 # PlaybookRelay — Master Catalog
 
-> **Total indexed:** `14868` canonical items — **11590 Skills**, **1779 Specialist Agents**, **1088 Commands**, **411 Rules** across **169 Repositories**.
+> **Total indexed:** `15801` canonical items — **12504 Skills**, **1779 Specialist Agents**, **1107 Commands**, **411 Rules** across **174 Repositories**.
 
 Use `playbook-relay search <query>` or `playbook-relay recommend "<your task>"` to query any capability in milliseconds.
 
@@ -179,26 +179,31 @@ Each repository is pinned to one commit (`Pinned`): that is exactly the version 
 | [reskywtf/cursor-karpathy-guidelines](https://github.com/reskywtf/cursor-karpathy-guidelines) | `human-in-the-loop` | MIT | [`52f5ce18e`](https://github.com/reskywtf/cursor-karpathy-guidelines/commit/52f5ce18e6947caf648b19cc3035de43f450a174) | 5 | 1 | 0 | 0 | 0 | Cursor Agent skill adapting Karpathy coding guidelines: surface assumptions, ask when uncertain, and make surgical edits. |
 | [buildmoonshot/skillpacks](https://github.com/buildmoonshot/skillpacks) | `human-in-the-loop` | MIT | [`d9832d2af`](https://github.com/buildmoonshot/skillpacks/commit/d9832d2afd8caf50f325df2d1e16372946af1799) | 2 | 21 | 0 | 0 | 0 | Drop-in coding agent skillpacks featuring ask-dont-assume, plan-then-build, read-before-edit, surgical-edits, and verify-before-done. |
 | [nashesc/careful-coding](https://github.com/nashesc/careful-coding) | `human-in-the-loop` | none | [`8cb81ccfa`](https://github.com/nashesc/careful-coding/commit/8cb81ccfab2c3fbad0ea1a813e61cb9d8ee22dd7) | 1 | 1 | 0 | 0 | 0 | Claude skill making agents push back, ask before assuming, and avoid overengineering vague requests. |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `design-engineering` | MIT | [`f2a50de0d`](https://github.com/emilkowalski/skills/commit/f2a50de0df80919bea4a498af1c7d2b38bce5ebf) | 62,278 | 21 | 0 | 0 | 0 | Skills for Designers and Engineers. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `marketing-growth` | MIT | [`68882ca59`](https://github.com/coreyhaines31/marketingskills/commit/68882ca594fc09dccb6385118df4b06ded66a26e) | 64,070 | 53 | 0 | 0 | 0 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | `planning-workflow` | MIT | [`fcd8e8c66`](https://github.com/OthmanAdi/planning-with-files/commit/fcd8e8c6657043b540e92665af2dff56237aa221) | 28,342 | 18 | 0 | 15 | 0 | Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | `review-qa-checks` | Apache-2.0 | [`704e0dc18`](https://github.com/alibaba/open-code-review/commit/704e0dc1856d7c25246963406e6239ae8178dec7) | 57,950 | 4 | 0 | 4 | 0 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | `security-skills` | Apache-2.0 | [`54a798831`](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/commit/54a798831d2266a3ca61ce68a7acb80b81160d57) | 37,075 | 818 | 0 | 0 | 0 | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with |
 
 ## 2. Domain Coverage
 
 | Domain Key | Description | Count |
 | :--- | :--- | ---: |
-| `search-research` | Search, Web Scraping, Deep Research & Tech Discovery | 146 |
-| `system-architecture` | System Design, Architecture, Upgrades & Migrations | 724 |
+| `search-research` | Search, Web Scraping, Deep Research & Tech Discovery | 148 |
+| `system-architecture` | System Design, Architecture, Upgrades & Migrations | 740 |
 | `science-data-quant` | Science, Bioinformatics, Analytics & Quant Finance | 366 |
-| `ai-llm-gemini` | AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering | 714 |
-| `frontend-ui-design` | Frontend, UI/UX, WordPress, Mobile & Video | 779 |
-| `backend-api-data` | Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB) | 1250 |
-| `cloud-devops-infra` | Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform | 998 |
-| `embedded-iot-hardware` | Embedded Firmware (STM32, ESP32, RTOS) & IoT Hardware | 33 |
+| `ai-llm-gemini` | AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering | 725 |
+| `frontend-ui-design` | Frontend, UI/UX, WordPress, Mobile & Video | 805 |
+| `backend-api-data` | Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB) | 1298 |
+| `cloud-devops-infra` | Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform | 1089 |
+| `embedded-iot-hardware` | Embedded Firmware (STM32, ESP32, RTOS) & IoT Hardware | 39 |
 | `game-dev` | Game Development (Unity, Godot, Unreal, Three.js, Phaser) | 404 |
-| `security-audit` | Security Auditing, Pentest/CTF Labs & Guardrails | 1263 |
-| `sdlc-engineering` | SDLC, Code Review, QA Testing, System Checks & Debugging | 5022 |
-| `office-docs-workspace` | Office Documents & Google Workspace | 278 |
-| `business-growth-agency` | Business, Product, Marketing, Analytics & Finance | 843 |
+| `security-audit` | Security Auditing, Pentest/CTF Labs & Guardrails | 1562 |
+| `sdlc-engineering` | SDLC, Code Review, QA Testing, System Checks & Debugging | 5425 |
+| `office-docs-workspace` | Office Documents & Google Workspace | 280 |
+| `business-growth-agency` | Business, Product, Marketing, Analytics & Finance | 871 |
 | `saas-integrations` | SaaS Connectors & App Automation | 1664 |
-| `meta-orchestration` | Token Optimization, Context Engineering & Multi-Agent | 384 |
+| `meta-orchestration` | Token Optimization, Context Engineering & Multi-Agent | 385 |
 
 ## 3. Featured High-Authority Skills by Domain
 

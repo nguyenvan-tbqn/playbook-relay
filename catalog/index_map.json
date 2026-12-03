@@ -1,27 +1,27 @@
 {
   "stats": {
-    "total_items": 14868,
-    "skills": 11590,
+    "total_items": 15801,
+    "skills": 12504,
     "agents": 1779,
-    "commands": 1088,
+    "commands": 1107,
     "rules": 411,
-    "repositories": 169,
+    "repositories": 174,
     "by_domain": {
-      "ai-llm-gemini": 714,
-      "backend-api-data": 1250,
-      "business-growth-agency": 843,
-      "cloud-devops-infra": 998,
-      "embedded-iot-hardware": 33,
-      "frontend-ui-design": 779,
+      "ai-llm-gemini": 725,
+      "backend-api-data": 1298,
+      "business-growth-agency": 871,
+      "cloud-devops-infra": 1089,
+      "embedded-iot-hardware": 39,
+      "frontend-ui-design": 805,
       "game-dev": 404,
-      "meta-orchestration": 384,
-      "office-docs-workspace": 278,
+      "meta-orchestration": 385,
+      "office-docs-workspace": 280,
       "saas-integrations": 1664,
       "science-data-quant": 366,
-      "sdlc-engineering": 5022,
-      "search-research": 146,
-      "security-audit": 1263,
-      "system-architecture": 724
+      "sdlc-engineering": 5425,
+      "search-research": 148,
+      "security-audit": 1562,
+      "system-architecture": 740
     },
     "by_repo": {
       "anthropics/skills": {
@@ -1038,6 +1038,36 @@
         "commands": 0,
         "rules": 0
       },
+      "emilkowalski/skills": {
+        "skills": 21,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "coreyhaines31/marketingskills": {
+        "skills": 53,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
+      "OthmanAdi/planning-with-files": {
+        "skills": 18,
+        "agents": 0,
+        "commands": 15,
+        "rules": 0
+      },
+      "alibaba/open-code-review": {
+        "skills": 4,
+        "agents": 0,
+        "commands": 4,
+        "rules": 0
+      },
+      "mukul975/Anthropic-Cybersecurity-Skills": {
+        "skills": 818,
+        "agents": 0,
+        "commands": 0,
+        "rules": 0
+      },
       "hub/token-suite": {
         "skills": 4,
         "agents": 0,
@@ -1055,7 +1085,7 @@
   "domains": {
     "search-research": {
       "label": "Search, Web Scraping, Deep Research & Tech Discovery",
-      "count": 146,
+      "count": 148,
       "top_skills": [
         {
           "id": "skill:browser-use/browser-use/browser-use",
@@ -1108,7 +1138,7 @@
     },
     "system-architecture": {
       "label": "System Design, Architecture, Upgrades & Migrations",
-      "count": 724,
+      "count": 740,
       "top_skills": [
         {
           "id": "skill:shadcn-ui/ui/migrate-radix-to-base",
@@ -1214,7 +1244,7 @@
     },
     "ai-llm-gemini": {
       "label": "AI, LLM (Gemini, Claude, GPT/Codex) & Agent Engineering",
-      "count": 714,
+      "count": 725,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/claude-api",
@@ -1267,7 +1297,7 @@
     },
     "frontend-ui-design": {
       "label": "Frontend, UI/UX, WordPress, Mobile & Video",
-      "count": 779,
+      "count": 805,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/frontend-design",
@@ -1320,7 +1350,7 @@
     },
     "backend-api-data": {
       "label": "Backend, APIs & Databases (Postgres, MongoDB, Redis, ClickHouse, DuckDB)",
-      "count": 1250,
+      "count": 1298,
       "top_skills": [
         {
           "id": "skill:obsidianmd/obsidian-skills/obsidian-bases",
@@ -1373,7 +1403,7 @@
     },
     "cloud-devops-infra": {
       "label": "Cloud, DevOps, Linux, Kubernetes, Grafana & Terraform",
-      "count": 998,
+      "count": 1089,
       "top_skills": [
         {
           "id": "skill:github/awesome-copilot/appinsights-instrumentation",
@@ -1426,7 +1456,7 @@
     },
     "embedded-iot-hardware": {
       "label": "Embedded Firmware (STM32, ESP32, RTOS) & IoT Hardware",
-      "count": 33,
+      "count": 39,
       "top_skills": [
         {
           "id": "skill:anthropics/claude-plugins-official/m5-onboard",
@@ -1532,7 +1562,7 @@
     },
     "security-audit": {
       "label": "Security Auditing, Pentest/CTF Labs & Guardrails",
-      "count": 1263,
+      "count": 1562,
       "top_skills": [
         {
           "id": "skill:cloudflare/security-audit-skill/security-audit",
@@ -1585,7 +1615,7 @@
     },
     "sdlc-engineering": {
       "label": "SDLC, Code Review, QA Testing, System Checks & Debugging",
-      "count": 5022,
+      "count": 5425,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/academy-guide",
@@ -1638,7 +1668,7 @@
     },
     "office-docs-workspace": {
       "label": "Office Documents & Google Workspace",
-      "count": 278,
+      "count": 280,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/canvas-design",
@@ -1691,7 +1721,7 @@
     },
     "business-growth-agency": {
       "label": "Business, Product, Marketing, Analytics & Finance",
-      "count": 843,
+      "count": 871,
       "top_skills": [
         {
           "id": "skill:anthropics/claude-plugins-official/data-consolidate",
@@ -1750,7 +1780,7 @@
     },
     "meta-orchestration": {
       "label": "Token Optimization, Context Engineering & Multi-Agent",
-      "count": 384,
+      "count": 385,
       "top_skills": [
         {
           "id": "skill:anthropics/skills/skill-creator",

@@ -2146,6 +2146,66 @@
       "summary": "Claude skill making agents push back, ask before assuming, and avoid overengineering vague requests.",
       "license": "none",
       "revision": "8cb81ccfab2c3fbad0ea1a813e61cb9d8ee22dd7"
+    },
+    {
+      "id": "emilkowalski/skills",
+      "group": "design-engineering",
+      "local_path": "sources/design-engineering/emilkowalski-skills",
+      "url": "https://github.com/emilkowalski/skills.git",
+      "stars": 62278,
+      "authority": "community",
+      "trust_tier": 3,
+      "summary": "Skills for Designers and Engineers.",
+      "revision": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT"
+    },
+    {
+      "id": "coreyhaines31/marketingskills",
+      "group": "marketing-growth",
+      "local_path": "sources/marketing-growth/coreyhaines31-marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills.git",
+      "stars": 64070,
+      "authority": "community",
+      "trust_tier": 3,
+      "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "revision": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "license": "MIT"
+    },
+    {
+      "id": "OthmanAdi/planning-with-files",
+      "group": "planning-workflow",
+      "local_path": "sources/planning-workflow/OthmanAdi-planning-with-files",
+      "url": "https://github.com/OthmanAdi/planning-with-files.git",
+      "stars": 28342,
+      "authority": "community",
+      "trust_tier": 3,
+      "summary": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi",
+      "revision": "fcd8e8c6657043b540e92665af2dff56237aa221",
+      "license": "MIT"
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "group": "review-qa-checks",
+      "local_path": "sources/review-qa-checks/alibaba-open-code-review",
+      "url": "https://github.com/alibaba/open-code-review.git",
+      "stars": 57950,
+      "authority": "community",
+      "trust_tier": 3,
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+      "revision": "704e0dc1856d7c25246963406e6239ae8178dec7",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills",
+      "group": "security-skills",
+      "local_path": "sources/security-skills/mukul975-cybersecurity-skills",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git",
+      "stars": 37075,
+      "authority": "community",
+      "trust_tier": 3,
+      "summary": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with",
+      "revision": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+      "license": "Apache-2.0"
     }
   ]
 }

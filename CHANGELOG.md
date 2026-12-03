@@ -5,6 +5,9 @@ All notable changes to PlaybookRelay itself (not to upstream skills; those are i
 
 ## Unreleased
 
+### Added sources
+- Five community repositories, all tier 3 (unvetted, in no pack, never auto-suggested by the hook): emilkowalski/skills (MIT), coreyhaines31/marketingskills (MIT), OthmanAdi/planning-with-files (MIT), alibaba/open-code-review (Apache-2.0), mukul975/Anthropic-Cybersecurity-Skills (Apache-2.0). Content scan: no hidden instructions; matches were defensive prompt-injection examples and vendor installer commands. Retrieval benchmark unchanged (9/25).
+
 ### Fixed
 - Linux: `install-global` now creates `~/.local/bin` when it is missing and prints the `export PATH` line when it is not on PATH (it used to link nothing).
 - `uninstall-global` removes the `playbook-relay`/`pbr` PATH links it created (only those pointing at this clone) and stops reporting MCP entries it never had.
